@@ -84,7 +84,7 @@ export function Header({ onStartProject }: HeaderProps) {
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const [activeNav, setActiveNav] = useState<ActiveNavKey>("home");
 
-  const navContainerRef = useRef<HTMLDivElement | null>(null);
+  const headerRef = useRef<HTMLElement | null>(null);
   const servicesTriggerRef = useRef<HTMLButtonElement | null>(null);
   const prefersReducedMotion = useReducedMotion();
 
@@ -126,8 +126,8 @@ export function Header({ onStartProject }: HeaderProps) {
   useEffect(() => {
     function handleOutsideClick(event: MouseEvent) {
       if (
-        navContainerRef.current &&
-        !navContainerRef.current.contains(event.target as Node)
+        headerRef.current &&
+        !headerRef.current.contains(event.target as Node)
       ) {
         setServicesOpen(false);
         setMobileMenuOpen(false);
@@ -167,26 +167,25 @@ export function Header({ onStartProject }: HeaderProps) {
     onStartProject();
   }
 
-  const pillLinkClass = (isActive: boolean) =>
-    `px-3.5 py-2 rounded-full font-label text-label-md lg:text-label-lg transition-colors duration-state-change whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
+  const navLinkClass = (isActive: boolean) =>
+    `relative py-2 font-label text-label-lg transition-colors duration-state-change whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm ${
       isActive
-        ? "bg-primary text-on-primary"
-        : "text-on-surface-variant hover:text-primary hover:bg-green-tint/70"
+        ? "text-primary font-semibold"
+        : "text-on-surface-variant hover:text-primary"
     }`;
 
   return (
-    <header className="sticky top-0 z-40 pt-3 md:pt-4 px-page-margin md:px-gutter-lg pointer-events-none">
-      <div
-        ref={navContainerRef}
-        className="relative max-w-6xl mx-auto pointer-events-auto"
-      >
-        {/* Floating Ivory Pill Bar */}
-        <div className="relative flex items-center justify-between gap-2 md:gap-4 px-3.5 sm:px-4 md:px-5 py-2 rounded-full bg-surface/95 backdrop-blur-md border border-outline-variant/85 shadow-[0_10px_30px_rgba(0,46,39,0.09)]">
-          {/* Brand */}
+    <header
+      ref={headerRef}
+      className="sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-outline-variant/65"
+    >
+      <div className="relative max-w-7xl mx-auto px-page-margin md:px-gutter-lg">
+        <div className="flex items-center justify-between gap-4 h-16 md:h-20">
+          {/* Left: Brand Logo */}
           <a
             href="#top"
             onClick={() => handleNavigateSection("home")}
-            className="flex items-center gap-2 pl-1 group whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-full"
+            className="flex items-center gap-2 group whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm"
           >
             <span
               className="w-2.5 h-2.5 rounded-full bg-secondary-container transition-transform duration-state-change group-hover:scale-125"
@@ -197,16 +196,16 @@ export function Header({ onStartProject }: HeaderProps) {
             </span>
           </a>
 
-          {/* Desktop Pill Tabs */}
+          {/* Center: Clean Classic Links */}
           <nav
             aria-label="Primary navigation"
-            className="hidden lg:flex items-center gap-1"
+            className="hidden lg:flex items-center gap-8"
           >
             <a
               href="#top"
               aria-current={activeNav === "home" ? "page" : undefined}
               onClick={() => handleNavigateSection("home")}
-              className={pillLinkClass(activeNav === "home")}
+              className={navLinkClass(activeNav === "home")}
             >
               Home
             </a>
@@ -218,10 +217,10 @@ export function Header({ onStartProject }: HeaderProps) {
               aria-expanded={servicesOpen}
               aria-haspopup="true"
               aria-controls="services-dropdown"
-              className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full font-label text-label-md lg:text-label-lg transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
+              className={`inline-flex items-center gap-1.5 py-2 font-label text-label-lg transition-colors duration-state-change whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm ${
                 servicesOpen || activeNav === "services"
-                  ? "bg-primary text-on-primary"
-                  : "text-on-surface-variant hover:text-primary hover:bg-green-tint/70"
+                  ? "text-primary font-semibold"
+                  : "text-on-surface-variant hover:text-primary"
               }`}
             >
               <span>Services</span>
@@ -249,7 +248,7 @@ export function Header({ onStartProject }: HeaderProps) {
               href="#work"
               aria-current={activeNav === "projects" ? "location" : undefined}
               onClick={() => handleNavigateSection("projects")}
-              className={pillLinkClass(activeNav === "projects")}
+              className={navLinkClass(activeNav === "projects")}
             >
               Projects
             </a>
@@ -258,19 +257,19 @@ export function Header({ onStartProject }: HeaderProps) {
               href="#contact"
               aria-current={activeNav === "contact" ? "location" : undefined}
               onClick={() => handleNavigateSection("contact")}
-              className={pillLinkClass(activeNav === "contact")}
+              className={navLinkClass(activeNav === "contact")}
             >
               Contact
             </a>
           </nav>
 
-          {/* Right CTA (Desktop Only) & Mobile Menu Toggle */}
+          {/* Right: Coral CTA (Desktop Only) & Mobile Menu Toggle */}
           <div className="flex items-center gap-2 shrink-0">
             <MagneticLink
               href="#contact"
               onClick={handleStartProjectClick}
               strength={0.18}
-              className="hidden lg:inline-flex items-center justify-center px-5 py-2.5 min-h-[40px] rounded-full bg-secondary-container text-on-secondary-container font-label text-label-lg hover:opacity-95 hover:shadow-md transition-all duration-state-change whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary-container"
+              className="hidden lg:inline-flex items-center justify-center px-5 py-2.5 min-h-[42px] rounded-full bg-secondary-container text-on-secondary-container font-label text-label-lg hover:opacity-95 hover:shadow-md transition-all duration-state-change whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary-container"
             >
               <span>Start a Project</span>
             </MagneticLink>
@@ -291,22 +290,9 @@ export function Header({ onStartProject }: HeaderProps) {
               </span>
             </button>
           </div>
-
-          {/* Subtle scroll-progress bar clipped cleanly inside bottom edge */}
-          {!prefersReducedMotion ? (
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute left-8 right-8 bottom-0 h-[2px] overflow-hidden rounded-full"
-            >
-              <motion.div
-                style={{ scaleX }}
-                className="h-full w-full bg-secondary-container/75 origin-left"
-              />
-            </div>
-          ) : null}
         </div>
 
-        {/* Desktop 'Services' Mega Dropdown Card */}
+        {/* Desktop 'Services' Dropdown Card (10 Core Service Pages) */}
         <AnimatePresence>
           {servicesOpen ? (
             <motion.div
@@ -316,16 +302,16 @@ export function Header({ onStartProject }: HeaderProps) {
               initial={
                 prefersReducedMotion
                   ? { opacity: 1 }
-                  : { opacity: 0, y: -10, scale: 0.985 }
+                  : { opacity: 0, y: -8, scale: 0.99 }
               }
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={
                 prefersReducedMotion
                   ? { opacity: 0 }
-                  : { opacity: 0, y: -8, scale: 0.985 }
+                  : { opacity: 0, y: -6, scale: 0.99 }
               }
               transition={{ duration: 0.2, ease: EDITORIAL_EASE }}
-              className="hidden lg:block absolute left-0 right-0 top-full mt-3 rounded-xl bg-surface border border-outline-variant shadow-[0_24px_60px_rgba(0,46,39,0.16)] p-6 xl:p-7"
+              className="hidden lg:block absolute left-page-margin right-page-margin md:left-gutter-lg md:right-gutter-lg top-full mt-2 rounded-xl bg-surface border border-outline-variant shadow-[0_24px_60px_rgba(0,46,39,0.16)] p-6 xl:p-7"
             >
               <div className="grid grid-cols-12 gap-6 items-stretch">
                 <div className="col-span-8 flex flex-col gap-4">
@@ -410,23 +396,23 @@ export function Header({ onStartProject }: HeaderProps) {
               initial={
                 prefersReducedMotion
                   ? { opacity: 1 }
-                  : { opacity: 0, y: -10, scale: 0.985 }
+                  : { opacity: 0, y: -8 }
               }
-              animate={{ opacity: 1, y: 0, scale: 1 }}
+              animate={{ opacity: 1, y: 0 }}
               exit={
                 prefersReducedMotion
                   ? { opacity: 0 }
-                  : { opacity: 0, y: -8, scale: 0.985 }
+                  : { opacity: 0, y: -6 }
               }
-              transition={{ duration: 0.22, ease: EDITORIAL_EASE }}
-              className="lg:hidden mt-2.5 rounded-xl bg-surface border border-outline-variant shadow-[0_20px_50px_rgba(0,46,39,0.16)] p-3.5 max-h-[calc(100dvh-84px)] overflow-y-auto overflow-x-hidden"
+              transition={{ duration: 0.2, ease: EDITORIAL_EASE }}
+              className="lg:hidden pb-4 pt-2 border-t border-outline-variant/60 max-h-[calc(100dvh-72px)] overflow-y-auto overflow-x-hidden"
             >
               <div className="flex flex-col gap-1.5">
                 <a
                   href="#top"
                   aria-current={activeNav === "home" ? "page" : undefined}
                   onClick={() => handleNavigateSection("home")}
-                  className={`px-4 py-2.5 rounded-lg font-label text-label-lg transition-colors ${
+                  className={`px-3.5 py-2.5 rounded-lg font-label text-label-lg transition-colors ${
                     activeNav === "home"
                       ? "bg-primary text-on-primary"
                       : "text-primary hover:bg-green-tint/70"
@@ -435,14 +421,14 @@ export function Header({ onStartProject }: HeaderProps) {
                   Home
                 </a>
 
-                {/* Expandable 'Services' list */}
-                <div className="rounded-lg border border-outline-variant/80 bg-green-tint/45 overflow-hidden">
+                {/* Expandable 'Services' list (10 Core Service Pages) */}
+                <div className="rounded-lg border border-outline-variant/75 bg-green-tint/40 overflow-hidden">
                   <button
                     type="button"
                     onClick={() => setMobileServicesOpen((prev) => !prev)}
                     aria-expanded={mobileServicesOpen}
                     aria-controls="mobile-services-list"
-                    className="w-full flex items-center justify-between px-4 py-2.5 font-label text-label-lg text-primary cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                    className="w-full flex items-center justify-between px-3.5 py-2.5 font-label text-label-lg text-primary cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                   >
                     <span>Services</span>
                     <svg
@@ -517,7 +503,7 @@ export function Header({ onStartProject }: HeaderProps) {
                   href="#work"
                   aria-current={activeNav === "projects" ? "location" : undefined}
                   onClick={() => handleNavigateSection("projects")}
-                  className={`px-4 py-2.5 rounded-lg font-label text-label-lg transition-colors ${
+                  className={`px-3.5 py-2.5 rounded-lg font-label text-label-lg transition-colors ${
                     activeNav === "projects"
                       ? "bg-primary text-on-primary"
                       : "text-primary hover:bg-green-tint/70"
@@ -530,7 +516,7 @@ export function Header({ onStartProject }: HeaderProps) {
                   href="#contact"
                   aria-current={activeNav === "contact" ? "location" : undefined}
                   onClick={() => handleNavigateSection("contact")}
-                  className={`px-4 py-2.5 rounded-lg font-label text-label-lg transition-colors ${
+                  className={`px-3.5 py-2.5 rounded-lg font-label text-label-lg transition-colors ${
                     activeNav === "contact"
                       ? "bg-primary text-on-primary"
                       : "text-primary hover:bg-green-tint/70"
@@ -539,7 +525,7 @@ export function Header({ onStartProject }: HeaderProps) {
                   Contact
                 </a>
 
-                <div className="pt-2 mt-1 border-t border-outline-variant/60">
+                <div className="pt-2.5 mt-1 border-t border-outline-variant/60">
                   <a
                     href="#contact"
                     onClick={handleStartProjectClick}
@@ -553,6 +539,19 @@ export function Header({ onStartProject }: HeaderProps) {
           ) : null}
         </AnimatePresence>
       </div>
+
+      {/* Subtle scroll-progress bar along bottom edge */}
+      {!prefersReducedMotion ? (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute left-0 right-0 bottom-0 h-[2px] overflow-hidden"
+        >
+          <motion.div
+            style={{ scaleX }}
+            className="h-full w-full bg-secondary-container/75 origin-left"
+          />
+        </div>
+      ) : null}
     </header>
   );
 }

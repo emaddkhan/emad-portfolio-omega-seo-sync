@@ -98,49 +98,48 @@
       @media (min-width: 768px) { .container { padding: 0 28px; } }
       @media (min-width: 1024px) { .container { padding: 0 32px; } }
 
+      /* Classic Simple Full-Width Header */
       .site-header {
         position: sticky;
         top: 0;
         z-index: 50;
-        padding: 10px 14px 0;
-        pointer-events: none;
+        background: rgba(253, 249, 243, 0.96);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.65);
       }
-      @media (min-width: 768px) { .site-header { padding: 16px 28px 0; } }
-      .nav-shell {
+      .header-inner {
         position: relative;
         width: 100%;
-        max-width: 1152px;
+        max-width: 1200px;
         margin: 0 auto;
-        pointer-events: auto;
+        padding: 0 16px;
       }
-      .pill-bar {
+      @media (min-width: 640px) { .header-inner { padding: 0 24px; } }
+      @media (min-width: 768px) { .header-inner { padding: 0 28px; } }
+      @media (min-width: 1024px) { .header-inner { padding: 0 32px; } }
+
+      .header-row {
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 10px;
-        padding: 7px 10px 7px 14px;
-        border-radius: 9999px;
-        background: rgba(253, 249, 243, 0.96);
-        backdrop-filter: blur(12px);
-        border: 1px solid rgba(192, 200, 197, 0.9);
-        box-shadow: 0 10px 30px rgba(0, 46, 39, 0.09);
-        max-width: 100%;
+        gap: 16px;
+        height: 64px;
       }
-      @media (min-width: 768px) { .pill-bar { padding: 8px 18px; gap: 16px; } }
+      @media (min-width: 768px) { .header-row { height: 76px; } }
+
       .brand {
         display: inline-flex;
         align-items: center;
         gap: 8px;
-        padding-left: 2px;
         font-family: var(--font-display);
-        font-size: 1.15rem;
+        font-size: 1.2rem;
         font-weight: 700;
         color: var(--green);
         letter-spacing: -0.02em;
         white-space: nowrap;
         flex-shrink: 0;
       }
-      @media (min-width: 768px) { .brand { font-size: 1.25rem; padding-left: 4px; } }
+      @media (min-width: 768px) { .brand { font-size: 1.32rem; } }
       .brand-dot {
         width: 10px;
         height: 10px;
@@ -149,72 +148,46 @@
         display: inline-block;
         flex-shrink: 0;
       }
-      .pill-nav {
+
+      .main-nav {
         display: none;
         align-items: center;
-        gap: 4px;
+        gap: 32px;
       }
-      @media (min-width: 1024px) { .pill-nav { display: flex; } }
-      .pill-link {
+      @media (min-width: 1024px) { .main-nav { display: flex; } }
+
+      .nav-link {
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        padding: 8px 14px;
-        border-radius: 9999px;
+        padding: 8px 0;
         font-family: var(--font-body);
-        font-size: 0.875rem;
-        font-weight: 600;
+        font-size: 0.92rem;
+        font-weight: 500;
         color: var(--muted);
         white-space: nowrap;
-        border: 1px solid transparent;
+        border: 0;
         background: transparent;
         cursor: pointer;
-        transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+        transition: color 180ms ease;
       }
-      .pill-link:hover {
+      .nav-link:hover,
+      .nav-link.is-active-tab,
+      .nav-link[aria-expanded="true"] {
         color: var(--green);
-        background: rgba(234, 243, 239, 0.8);
+        font-weight: 600;
       }
-      .pill-link.is-active-tab {
-        background: var(--green);
-        color: #ffffff;
-        border-color: var(--green);
-      }
-      .pill-link.is-active-tab:hover {
-        background: var(--green-mid);
-        color: #ffffff;
-      }
-      .pill-link.is-coral-soft {
-        background: var(--coral-tint);
-        color: var(--coral-tint-ink);
-        border-color: rgba(255, 109, 83, 0.42);
-      }
-      .pill-link.is-coral-soft:hover {
-        background: rgba(255, 109, 83, 0.24);
-        color: var(--coral-ink);
-      }
-      .pill-link.is-coral-tab,
-      .pill-link.is-coral-soft[aria-expanded="true"] {
-        background: var(--coral);
-        color: var(--coral-ink);
-        border-color: var(--coral);
-        box-shadow: 0 4px 12px rgba(255, 109, 83, 0.24);
-      }
-      .pill-link.is-coral-tab:hover {
-        opacity: 0.94;
-        background: var(--coral);
-        color: var(--coral-ink);
-      }
-      .pill-chevron {
+      .nav-chevron {
         width: 14px;
         height: 14px;
         transition: transform 200ms ease;
         flex-shrink: 0;
       }
-      .pill-link[aria-expanded="true"] .pill-chevron,
-      .mobile-expand-btn[aria-expanded="true"] .pill-chevron {
+      .nav-link[aria-expanded="true"] .nav-chevron,
+      .mobile-expand-btn[aria-expanded="true"] .nav-chevron {
         transform: rotate(180deg);
       }
+
       .nav-actions {
         display: flex;
         align-items: center;
@@ -259,44 +232,49 @@
       @media (min-width: 640px) {
         .btn { padding: 12px 24px; font-size: 0.9rem; white-space: nowrap; }
       }
+      .btn-coral { background: var(--coral); color: var(--coral-ink); }
+      .btn-coral:hover { opacity: 0.94; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(255, 109, 83, 0.28); }
+      .btn-primary { background: var(--green); color: #ffffff; }
+      .btn-primary:hover { background: var(--green-mid); transform: translateY(-1px); }
+      .btn-outline { border: 1.5px solid var(--green); color: var(--green); background: transparent; }
+      .btn-outline:hover { background: var(--green-tint); }
+      .btn-light-outline { border: 1.5px solid rgba(255, 255, 255, 0.45); color: #ffffff; background: transparent; }
+      .btn-light-outline:hover { background: rgba(255, 255, 255, 0.12); border-color: #ffffff; }
+
+      /* Desktop-only header CTA (MUST stay after .btn) */
       .btn.nav-cta-desktop {
         display: none;
         padding: 10px 20px;
         min-height: 40px;
-        font-size: 0.875rem;
+        font-size: 0.88rem;
         white-space: nowrap;
       }
-      @media (min-width: 1024px) { .btn.nav-cta-desktop { display: inline-flex; } }
-      .btn:focus-visible, a:focus-visible, summary:focus-visible, button:focus-visible {
-        outline: 2px solid var(--green);
-        outline-offset: 3px;
+      @media (min-width: 1024px) {
+        .btn.nav-cta-desktop { display: inline-flex; }
       }
-      .btn-primary { background: var(--green); color: #ffffff; border: 1px solid var(--green); }
-      .btn-primary:hover { background: var(--green-mid); transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 46, 39, 0.16); }
-      .btn-coral { background: var(--coral); color: var(--coral-ink); border: 1px solid var(--coral); }
-      .btn-coral:hover { opacity: 0.94; transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.22); }
-      .btn-outline { background: var(--surface-card); color: var(--green); border: 1px solid var(--border); }
-      .btn-outline:hover { border-color: var(--green); background: var(--green-tint); transform: translateY(-2px); }
-      .btn-light-outline { background: transparent; color: #ffffff; border: 1px solid rgba(201, 251, 239, 0.45); }
-      .btn-light-outline:hover { background: var(--green-mid); border-color: var(--green-light); transform: translateY(-2px); }
 
+      /* Services Mega Dropdown */
       .mega-dropdown {
         display: none;
         position: absolute;
-        left: 0;
-        right: 0;
-        top: calc(100% + 12px);
+        left: 16px;
+        right: 16px;
+        top: calc(100% + 8px);
         background: var(--ivory);
         border: 1px solid var(--border);
-        border-radius: 26px;
-        padding: 24px;
+        border-radius: 24px;
         box-shadow: 0 24px 60px rgba(0, 46, 39, 0.16);
+        padding: 24px;
+        z-index: 60;
       }
-      .mega-dropdown.is-open { display: block; }
-      @media (max-width: 1023px) { .mega-dropdown.is-open { display: none; } }
+      @media (min-width: 768px) { .mega-dropdown { left: 28px; right: 28px; } }
+      @media (min-width: 1024px) {
+        .mega-dropdown { left: 32px; right: 32px; }
+        .mega-dropdown.is-open { display: block; }
+      }
       .mega-grid {
         display: grid;
-        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
         gap: 24px;
         align-items: stretch;
       }
@@ -305,23 +283,22 @@
         align-items: center;
         justify-content: space-between;
         gap: 12px;
-        margin: 0 0 14px 8px;
+        margin: 0 0 12px 6px;
       }
       .mega-label {
         display: block;
-        font-size: 0.75rem;
-        font-weight: 600;
-        letter-spacing: 0.09em;
+        font-size: 0.74rem;
+        font-weight: 700;
         text-transform: uppercase;
+        letter-spacing: 0.08em;
         color: var(--coral-text);
-        margin: 0;
       }
       .mega-sublink {
-        font-size: 0.75rem;
+        font-size: 0.78rem;
         font-weight: 600;
         color: var(--green);
         text-decoration: underline;
-        text-underline-offset: 4px;
+        text-underline-offset: 3px;
       }
       .mega-sublink:hover { color: var(--coral-text); }
       .niche-grid {
@@ -332,12 +309,11 @@
       .niche-row {
         display: flex;
         align-items: flex-start;
-        gap: 10px;
+        gap: 12px;
         padding: 10px 12px;
         border-radius: 14px;
-        color: var(--ink);
-        min-width: 0;
         transition: background-color 180ms ease, color 180ms ease;
+        min-width: 0;
       }
       .niche-row:hover,
       .niche-row.is-current {
@@ -345,14 +321,13 @@
         color: var(--ivory);
       }
       .niche-num {
-        width: 26px;
-        height: 26px;
+        width: 28px;
+        height: 28px;
         border-radius: 9999px;
-        background: var(--coral-tint);
-        color: var(--coral-tint-ink);
+        background: var(--green-tint);
+        color: var(--green);
         font-size: 0.75rem;
         font-weight: 700;
-        font-variant-numeric: tabular-nums;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -360,90 +335,75 @@
         margin-top: 2px;
         transition: background-color 180ms ease, color 180ms ease;
       }
-      .niche-num.is-green {
-        background: var(--green-tint);
-        color: var(--green);
-      }
-      @media (min-width: 1024px) { .niche-num { width: 28px; height: 28px; } }
       .niche-row:hover .niche-num,
       .niche-row.is-current .niche-num {
         background: var(--coral);
         color: var(--coral-ink);
       }
-      .niche-copy {
-        display: flex;
-        flex-direction: column;
-        min-width: 0;
-        flex: 1;
-      }
+      .niche-copy { display: flex; flex-direction: column; min-width: 0; }
       .niche-name {
-        font-size: 0.875rem;
+        font-size: 0.9rem;
         font-weight: 600;
         color: var(--green);
         line-height: 1.3;
         overflow-wrap: break-word;
-        transition: color 180ms ease;
       }
       .niche-desc {
         font-size: 0.78rem;
         color: var(--muted);
         line-height: 1.35;
         overflow-wrap: break-word;
-        transition: color 180ms ease;
       }
       .niche-row:hover .niche-name,
       .niche-row.is-current .niche-name { color: var(--ivory); }
       .niche-row:hover .niche-desc,
       .niche-row.is-current .niche-desc { color: var(--green-light); }
+
       .mega-feature {
+        border-radius: 18px;
         background: var(--green);
         color: #ffffff;
-        border-radius: 18px;
         padding: 24px;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        gap: 20px;
+        gap: 18px;
       }
       .mega-feature-kicker {
-        font-size: 0.7rem;
-        font-weight: 600;
+        font-size: 0.72rem;
+        font-weight: 700;
         text-transform: uppercase;
-        letter-spacing: 0.09em;
+        letter-spacing: 0.08em;
         color: var(--coral);
         display: block;
         margin-bottom: 8px;
       }
       .mega-feature h3 {
         font-family: var(--font-display);
-        font-size: 1.4rem;
+        font-size: 1.45rem;
         line-height: 1.25;
-        color: #ffffff;
         margin: 0 0 10px;
+        color: #ffffff;
       }
       .mega-feature p {
-        font-size: 0.84rem;
-        color: var(--green-light);
         margin: 0;
+        font-size: 0.85rem;
+        color: var(--green-light);
+        line-height: 1.55;
       }
 
+      /* Mobile Navigation Drawer */
       .mobile-panel {
         display: none;
-        width: 100%;
-        max-width: 100%;
-        margin-top: 10px;
-        background: var(--ivory);
-        border: 1px solid var(--border);
-        border-radius: 20px;
-        padding: 12px;
-        box-shadow: 0 20px 50px rgba(0, 46, 39, 0.16);
-        max-height: calc(100dvh - 84px);
+        padding: 10px 0 16px;
+        border-top: 1px solid rgba(192, 200, 197, 0.65);
+        max-height: calc(100dvh - 70px);
         overflow-y: auto;
         overflow-x: hidden;
       }
       .mobile-panel.is-open { display: block; }
       @media (min-width: 1024px) { .mobile-panel.is-open { display: none; } }
-      .mobile-stack { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+      .mobile-stack { display: flex; flex-direction: column; gap: 6px; }
       .mobile-link {
         display: block;
         padding: 10px 14px;
@@ -454,65 +414,60 @@
       }
       .mobile-link:hover { background: var(--green-tint); }
       .mobile-expand-box {
-        border: 1px solid rgba(255, 109, 83, 0.45);
-        background: var(--coral-tint);
         border-radius: 14px;
+        border: 1px solid rgba(192, 200, 197, 0.85);
+        background: rgba(234, 243, 239, 0.45);
         overflow: hidden;
-      }
-      .mobile-expand-box.is-services {
-        border-color: rgba(192, 200, 197, 0.9);
-        background: var(--green-tint);
       }
       .mobile-expand-btn {
         width: 100%;
         display: flex;
         align-items: center;
         justify-content: space-between;
-        padding: 11px 14px;
+        padding: 10px 14px;
         border: 0;
         background: transparent;
         font-family: var(--font-body);
         font-size: 0.92rem;
         font-weight: 600;
-        color: var(--coral-tint-ink);
+        color: var(--green);
         cursor: pointer;
       }
-      .mobile-expand-box.is-services .mobile-expand-btn { color: var(--green); }
       .mobile-niche-list {
         display: none;
-        background: var(--ivory);
-        border-top: 1px solid rgba(255, 109, 83, 0.28);
         padding: 8px;
+        border-top: 1px solid rgba(192, 200, 197, 0.6);
+        background: var(--ivory);
         flex-direction: column;
         gap: 4px;
-      }
-      .mobile-expand-box.is-services .mobile-niche-list {
-        border-top-color: rgba(192, 200, 197, 0.7);
       }
       .mobile-niche-list.is-open { display: flex; }
       .mobile-cta-wrap {
         padding-top: 10px;
-        margin-top: 4px;
+        margin-top: 6px;
         border-top: 1px solid rgba(192, 200, 197, 0.6);
       }
 
+      /* Page Layout & Content Sections */
+      section { padding: 48px 0; }
+      @media (min-width: 768px) { section { padding: 72px 0; } }
+      @media (min-width: 1024px) { section { padding: 84px 0; } }
+      .band-low { background: var(--surface-low); }
+
       .micro-label {
         display: inline-block;
-        font-size: 0.72rem;
+        font-size: 0.74rem;
         font-weight: 600;
-        letter-spacing: 0.09em;
         text-transform: uppercase;
+        letter-spacing: 0.08em;
         color: var(--coral-text);
-        margin-bottom: 8px;
+        margin-bottom: 10px;
       }
-      @media (min-width: 768px) { .micro-label { font-size: 0.75rem; margin-bottom: 10px; } }
+      @media (min-width: 768px) { .micro-label { font-size: 0.78rem; margin-bottom: 12px; } }
 
-      .hero {
-        padding: 36px 0 48px;
-        background: linear-gradient(135deg, var(--ivory) 0%, rgba(255, 237, 233, 0.45) 55%, rgba(234, 243, 239, 0.65) 100%);
-        border-bottom: 1px solid rgba(192, 200, 197, 0.65);
-      }
-      @media (min-width: 768px) { .hero { padding: 88px 0 96px; } }
+      .hero { padding: 36px 0 48px; }
+      @media (min-width: 768px) { .hero { padding: 56px 0 72px; } }
+      @media (min-width: 1024px) { .hero { padding: 72px 0 88px; } }
       .hero-grid {
         display: grid;
         grid-template-columns: minmax(0, 1fr);
@@ -520,51 +475,63 @@
         align-items: center;
       }
       @media (min-width: 960px) {
-        .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr); gap: 48px; }
+        .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr); gap: 48px; }
       }
-      .hero h1 {
+      h1 {
         font-family: var(--font-display);
-        font-size: clamp(1.85rem, 7.6vw, 2.5rem);
+        font-size: clamp(1.9rem, 8.2vw, 2.55rem);
         line-height: 1.12;
         letter-spacing: -0.02em;
         color: var(--green);
-        margin: 0 0 14px;
+        margin: 0 0 16px;
         overflow-wrap: break-word;
-        text-wrap: balance;
+        word-break: normal;
       }
       @media (min-width: 768px) {
-        .hero h1 { font-size: clamp(2.5rem, 4.8vw, 4rem); line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 20px; }
+        h1 { font-size: clamp(2.5rem, 4.5vw, 3.65rem); line-height: 1.08; margin: 0 0 20px; }
       }
       .hero-intro {
-        font-size: 0.95rem;
+        font-size: 0.98rem;
         color: var(--muted);
         max-width: 62ch;
-        margin: 0 0 22px;
+        margin: 0 0 24px;
       }
-      @media (min-width: 768px) { .hero-intro { font-size: 1.05rem; margin: 0 0 28px; } }
-      .hero-actions { display: flex; flex-direction: column; gap: 10px; }
+      @media (min-width: 768px) {
+        .hero-intro { font-size: 1.08rem; margin: 0 0 28px; }
+      }
+      .hero-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
       .hero-actions .btn { width: 100%; }
       @media (min-width: 640px) {
         .hero-actions { flex-direction: row; flex-wrap: wrap; gap: 12px; }
         .hero-actions .btn { width: auto; }
       }
+
       .hero-card {
         background: var(--surface-card);
-        border: 1px solid var(--border);
-        border-radius: 20px;
+        border: 1px solid rgba(192, 200, 197, 0.75);
+        border-radius: 22px;
         padding: 20px;
+        box-shadow: 0 18px 40px rgba(0, 46, 39, 0.06);
         min-width: 0;
-        box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05);
       }
-      @media (min-width: 768px) { .hero-card { border-radius: 24px; padding: 28px; } }
-      .hero-card-title { font-family: var(--font-display); font-size: 1.2rem; color: var(--green); margin: 0 0 12px; }
-      @media (min-width: 768px) { .hero-card-title { font-size: 1.35rem; margin: 0 0 14px; } }
-      .checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
-      @media (min-width: 768px) { .checklist { gap: 12px; } }
-      .checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.88rem; color: var(--muted); min-width: 0; }
-      @media (min-width: 768px) { .checklist li { font-size: 0.92rem; } }
+      @media (min-width: 768px) {
+        .hero-card { border-radius: 26px; padding: 28px; }
+      }
+      .hero-card-title {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        color: var(--green);
+        margin: 0 0 14px;
+      }
+      @media (min-width: 768px) { .hero-card-title { font-size: 1.35rem; margin: 0 0 16px; } }
+      .checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 11px; }
+      .checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.9rem; color: var(--muted); min-width: 0; }
+      @media (min-width: 768px) { .checklist li { font-size: 0.94rem; } }
       .check-dot {
-        flex-shrink: 0;
         width: 22px;
         height: 22px;
         border-radius: 9999px;
@@ -573,125 +540,116 @@
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        font-size: 0.78rem;
+        font-size: 0.75rem;
         font-weight: 700;
+        flex-shrink: 0;
         margin-top: 2px;
       }
 
-      section { padding: 44px 0; }
-      @media (min-width: 768px) { section { padding: 84px 0; } }
-      .band-low {
-        background: var(--surface-low);
-        border-top: 1px solid rgba(192, 200, 197, 0.55);
-        border-bottom: 1px solid rgba(192, 200, 197, 0.55);
-      }
-      .section-head { max-width: 680px; margin-bottom: 24px; }
-      @media (min-width: 768px) { .section-head { margin-bottom: 36px; } }
+      .section-head { max-width: 680px; margin-bottom: 26px; }
+      @media (min-width: 768px) { .section-head { margin-bottom: 40px; } }
       .section-head h2 {
         font-family: var(--font-display);
-        font-size: clamp(1.48rem, 6vw, 2rem);
+        font-size: clamp(1.55rem, 6.2vw, 2.05rem);
         line-height: 1.18;
-        letter-spacing: -0.02em;
         color: var(--green);
         margin: 0 0 10px;
         overflow-wrap: break-word;
-        text-wrap: balance;
       }
       @media (min-width: 768px) {
-        .section-head h2 { font-size: clamp(1.9rem, 3.2vw, 2.75rem); line-height: 1.15; margin: 0 0 12px; }
+        .section-head h2 { font-size: clamp(1.85rem, 3.2vw, 2.6rem); line-height: 1.15; margin: 0 0 12px; }
       }
-      .section-head p { margin: 0; color: var(--muted); font-size: 0.92rem; }
-      @media (min-width: 768px) { .section-head p { font-size: 0.98rem; } }
+      .section-head p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+      @media (min-width: 768px) { .section-head p { font-size: 1rem; } }
 
       .grid-3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
-      @media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
+      @media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
 
       .grid-2-3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
-      @media (min-width: 680px) { .grid-2-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
-      @media (min-width: 1024px) { .grid-2-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
+      @media (min-width: 680px) { .grid-2-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+      @media (min-width: 1024px) { .grid-2-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
 
-      .grid-4 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      .grid-4 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
       @media (min-width: 640px) { .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
       @media (min-width: 1024px) { .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
 
       .card {
         background: var(--surface-card);
-        border: 1px solid var(--border);
-        border-radius: 18px;
+        border: 1px solid rgba(192, 200, 197, 0.7);
+        border-radius: 20px;
         padding: 20px;
         display: flex;
         flex-direction: column;
         gap: 10px;
-        height: 100%;
         min-width: 0;
-        transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
       }
-      @media (min-width: 768px) { .card { border-radius: 22px; padding: 26px; gap: 12px; } }
-      .card:hover { transform: translateY(-3px); border-color: rgba(0, 46, 39, 0.35); box-shadow: 0 10px 24px rgba(0, 46, 39, 0.06); }
-      .card h3 { font-family: var(--font-display); font-size: 1.18rem; line-height: 1.25; color: var(--green); margin: 0; overflow-wrap: break-word; }
-      @media (min-width: 768px) { .card h3 { font-size: 1.3rem; } }
-      .card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
-      @media (min-width: 768px) { .card p { font-size: 0.93rem; } }
+      @media (min-width: 768px) { .card { border-radius: 22px; padding: 26px; } }
+      .card h3 {
+        font-family: var(--font-display);
+        font-size: 1.18rem;
+        line-height: 1.28;
+        color: var(--green);
+        margin: 0;
+        overflow-wrap: break-word;
+      }
+      @media (min-width: 768px) { .card h3 { font-size: 1.25rem; } }
+      .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+      @media (min-width: 768px) { .card p { font-size: 0.94rem; } }
+
       .badge-num {
-        width: 38px;
-        height: 38px;
-        border-radius: 9999px;
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        font-size: 0.82rem;
         font-weight: 700;
-        font-variant-numeric: tabular-nums;
-        flex-shrink: 0;
+        font-size: 0.82rem;
+        margin-bottom: 2px;
       }
-      @media (min-width: 768px) { .badge-num { width: 40px; height: 40px; font-size: 0.85rem; } }
       .tone-coral { background: var(--coral-tint); color: var(--coral-tint-ink); }
       .tone-green { background: var(--green-tint); color: var(--green); }
 
       .pricing-box {
         background: var(--surface-card);
-        border: 1px solid var(--border);
-        border-radius: 22px;
-        padding: 20px;
+        border: 1.5px solid rgba(0, 46, 39, 0.16);
+        border-radius: 24px;
+        padding: 22px 18px;
         display: grid;
         grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
+        gap: 24px;
         align-items: center;
-        box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05);
       }
-      @media (min-width: 640px) { .pricing-box { padding: 28px; border-radius: 26px; gap: 24px; } }
+      @media (min-width: 640px) { .pricing-box { padding: 28px 24px; border-radius: 26px; } }
       @media (min-width: 860px) {
-        .pricing-box { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); padding: 44px; border-radius: 28px; gap: 40px; }
+        .pricing-box { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr); padding: 44px; border-radius: 28px; gap: 28px; }
       }
       .price-figure {
         font-family: var(--font-display);
-        font-size: clamp(1.6rem, 6.8vw, 2.2rem);
-        font-weight: 700;
+        font-size: clamp(1.65rem, 6.8vw, 2.25rem);
+        line-height: 1.14;
         color: var(--green);
-        line-height: 1.12;
-        margin: 0 0 10px;
-        font-variant-numeric: tabular-nums;
+        margin: 0 0 12px;
         overflow-wrap: break-word;
       }
-      @media (min-width: 768px) { .price-figure { font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.1; } }
+      @media (min-width: 768px) { .price-figure { font-size: clamp(2rem, 4vw, 2.85rem); line-height: 1.1; } }
       .price-panel {
-        background: var(--green-tint);
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 18px;
+        background: var(--surface-low);
+        border-radius: 20px;
+        padding: 20px 18px;
         display: flex;
         flex-direction: column;
-        gap: 12px;
+        gap: 14px;
         min-width: 0;
       }
-      @media (min-width: 768px) { .price-panel { border-radius: 20px; padding: 24px; gap: 16px; } }
+      @media (min-width: 768px) { .price-panel { border-radius: 22px; padding: 28px; gap: 16px; } }
       .rate-list {
         list-style: none;
         padding: 0;
         margin: 0;
         display: flex;
         flex-direction: column;
-        gap: 8px;
+        gap: 10px;
       }
       .rate-row {
         display: flex;
@@ -699,39 +657,58 @@
         justify-content: space-between;
         gap: 12px;
         padding-bottom: 8px;
-        border-bottom: 1px solid rgba(192, 200, 197, 0.65);
-        font-size: 0.88rem;
+        border-bottom: 1px dashed rgba(112, 121, 118, 0.35);
+        font-size: 0.9rem;
       }
       .rate-row:last-child { border-bottom: 0; padding-bottom: 0; }
       .rate-label { color: var(--muted); }
-      .rate-val { font-weight: 600; color: var(--green); font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .rate-val { font-weight: 700; color: var(--green); white-space: nowrap; }
 
-      .faq-list { max-width: 820px; display: flex; flex-direction: column; gap: 12px; }
+      .faq-list { display: grid; gap: 12px; max-width: 820px; }
       @media (min-width: 768px) { .faq-list { gap: 14px; } }
-      .faq-item { background: var(--surface-card); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; min-width: 0; }
-      @media (min-width: 768px) { .faq-item { border-radius: 18px; padding: 20px 24px; } }
-      .faq-item summary {
+      details.faq-item {
+        background: var(--surface-card);
+        border: 1px solid rgba(192, 200, 197, 0.75);
+        border-radius: 18px;
+        padding: 16px 18px;
+      }
+      @media (min-width: 768px) { details.faq-item { border-radius: 20px; padding: 20px 24px; } }
+      details.faq-item summary {
         list-style: none;
         cursor: pointer;
+        font-family: var(--font-display);
+        font-size: 1.05rem;
         font-weight: 600;
-        font-size: 0.94rem;
         color: var(--green);
         display: flex;
         align-items: center;
         justify-content: space-between;
         gap: 12px;
       }
-      @media (min-width: 768px) { .faq-item summary { font-size: 1.02rem; gap: 16px; } }
-      .faq-item summary::-webkit-details-marker { display: none; }
-      .faq-plus { color: var(--coral-text); font-size: 1.35rem; line-height: 1; transition: transform 180ms ease; flex-shrink: 0; }
-      .faq-item[open] .faq-plus { transform: rotate(45deg); }
-      .faq-item p { margin: 12px 0 0; color: var(--muted); font-size: 0.89rem; }
-      @media (min-width: 768px) { .faq-item p { margin: 14px 0 0; font-size: 0.94rem; } }
+      @media (min-width: 768px) { details.faq-item summary { font-size: 1.12rem; gap: 16px; } }
+      details.faq-item summary::-webkit-details-marker { display: none; }
+      .faq-plus {
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: var(--surface-low);
+        color: var(--green);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-body);
+        font-weight: 600;
+        flex-shrink: 0;
+        transition: transform 180ms ease;
+      }
+      details.faq-item[open] .faq-plus { transform: rotate(45deg); background: var(--coral-tint); color: var(--coral-tint-ink); }
+      details.faq-item p { margin: 12px 0 0; color: var(--muted); font-size: 0.92rem; }
+      @media (min-width: 768px) { details.faq-item p { font-size: 0.95rem; } }
 
       .cta-banner {
         background: var(--green);
         color: #ffffff;
-        border-radius: 22px;
+        border-radius: 24px;
         padding: 26px 20px;
         display: flex;
         flex-direction: column;
@@ -768,31 +745,31 @@
     </style>
   </head>
   <body>
-    <header class="site-header">
-      <div class="nav-shell" id="pill-nav-shell">
-        <div class="pill-bar">
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <div class="header-row">
           <a href="/" class="brand">
             <span class="brand-dot" aria-hidden="true"></span>
             <span>Emad Khan</span>
           </a>
 
-          <nav class="pill-nav" aria-label="Primary navigation">
-            <a href="/" class="pill-link">Home</a>
+          <nav class="main-nav" aria-label="Primary navigation">
+            <a href="/" class="nav-link">Home</a>
             <button
               type="button"
               id="services-trigger"
-              class="pill-link is-active-tab"
+              class="nav-link is-active-tab"
               aria-expanded="false"
               aria-haspopup="true"
               aria-controls="services-dropdown"
             >
               <span>Services</span>
-              <svg class="pill-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                 <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </button>
-            <a href="/#work" class="pill-link">Projects</a>
-            <a href="/#contact" class="pill-link">Contact</a>
+            <a href="/#work" class="nav-link">Projects</a>
+            <a href="/#contact" class="nav-link">Contact</a>
           </nav>
 
           <div class="nav-actions">
@@ -824,70 +801,70 @@
               </div>
               <div class="niche-grid">
               <a href="/hire-react-developer" class="niche-row">
-                <span class="niche-num is-green">1</span>
+                <span class="niche-num">1</span>
                 <span class="niche-copy">
                   <span class="niche-name">Hire React Developer</span>
                   <span class="niche-desc">custom React web apps and UI</span>
                 </span>
               </a>
               <a href="/hire-remote-react-developer" class="niche-row">
-                <span class="niche-num is-green">2</span>
+                <span class="niche-num">2</span>
                 <span class="niche-copy">
                   <span class="niche-name">Hire Remote React Developer</span>
                   <span class="niche-desc">async remote product builds</span>
                 </span>
               </a>
               <a href="/remote-frontend-developer" class="niche-row">
-                <span class="niche-num is-green">3</span>
+                <span class="niche-num">3</span>
                 <span class="niche-copy">
                   <span class="niche-name">Remote Frontend Developer</span>
                   <span class="niche-desc">responsive websites and UI polish</span>
                 </span>
               </a>
               <a href="/frontend-developer-in-karachi" class="niche-row">
-                <span class="niche-num is-green">4</span>
+                <span class="niche-num">4</span>
                 <span class="niche-copy">
                   <span class="niche-name">Frontend Developer in Karachi</span>
                   <span class="niche-desc">local and worldwide web builds</span>
                 </span>
               </a>
               <a href="/react-dashboard-development" class="niche-row">
-                <span class="niche-num is-green">5</span>
+                <span class="niche-num">5</span>
                 <span class="niche-copy">
                   <span class="niche-name">React Dashboard Development</span>
                   <span class="niche-desc">admin panels from $420</span>
                 </span>
               </a>
               <a href="/landing-page-design" class="niche-row">
-                <span class="niche-num is-green">6</span>
+                <span class="niche-num">6</span>
                 <span class="niche-copy">
                   <span class="niche-name">Landing Page Design</span>
                   <span class="niche-desc">focused pages from $100</span>
                 </span>
               </a>
               <a href="/website-redesign" class="niche-row">
-                <span class="niche-num is-green">7</span>
+                <span class="niche-num">7</span>
                 <span class="niche-copy">
                   <span class="niche-name">Website Redesign</span>
                   <span class="niche-desc">modernize your site from $150</span>
                 </span>
               </a>
               <a href="/business-website-development" class="niche-row is-current" aria-current="page">
-                <span class="niche-num is-green">8</span>
+                <span class="niche-num">8</span>
                 <span class="niche-copy">
                   <span class="niche-name">Business Website Development</span>
                   <span class="niche-desc">multi-page sites from $200</span>
                 </span>
               </a>
               <a href="/remote-web-developer-for-startups" class="niche-row">
-                <span class="niche-num is-green">9</span>
+                <span class="niche-num">9</span>
                 <span class="niche-copy">
                   <span class="niche-name">Remote Web Developer for Startups</span>
                   <span class="niche-desc">fast MVP and launch websites</span>
                 </span>
               </a>
               <a href="/hire-remote-developer-in-pakistan" class="niche-row">
-                <span class="niche-num is-green">10</span>
+                <span class="niche-num">10</span>
                 <span class="niche-copy">
                   <span class="niche-name">Hire Remote Developer in Pakistan</span>
                   <span class="niche-desc">direct collaboration from $15/hr</span>
@@ -909,7 +886,7 @@
         <nav id="mobile-nav-panel" class="mobile-panel" aria-label="Mobile navigation">
           <div class="mobile-stack">
             <a href="/" class="mobile-link">Home</a>
-            <div class="mobile-expand-box is-services">
+            <div class="mobile-expand-box">
               <button
                 type="button"
                 id="mobile-services-trigger"
@@ -918,77 +895,77 @@
                 aria-controls="mobile-services-list"
               >
                 <span>Services</span>
-                <svg class="pill-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                   <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </button>
               <div id="mobile-services-list" class="mobile-niche-list">
                 <span class="mega-label" style="margin: 4px 8px 6px;">DEVELOPMENT SERVICES &amp; HIRING</span>
               <a href="/hire-react-developer" class="niche-row">
-                <span class="niche-num is-green">1</span>
+                <span class="niche-num">1</span>
                 <span class="niche-copy">
                   <span class="niche-name">Hire React Developer</span>
                   <span class="niche-desc">custom React web apps and UI</span>
                 </span>
               </a>
               <a href="/hire-remote-react-developer" class="niche-row">
-                <span class="niche-num is-green">2</span>
+                <span class="niche-num">2</span>
                 <span class="niche-copy">
                   <span class="niche-name">Hire Remote React Developer</span>
                   <span class="niche-desc">async remote product builds</span>
                 </span>
               </a>
               <a href="/remote-frontend-developer" class="niche-row">
-                <span class="niche-num is-green">3</span>
+                <span class="niche-num">3</span>
                 <span class="niche-copy">
                   <span class="niche-name">Remote Frontend Developer</span>
                   <span class="niche-desc">responsive websites and UI polish</span>
                 </span>
               </a>
               <a href="/frontend-developer-in-karachi" class="niche-row">
-                <span class="niche-num is-green">4</span>
+                <span class="niche-num">4</span>
                 <span class="niche-copy">
                   <span class="niche-name">Frontend Developer in Karachi</span>
                   <span class="niche-desc">local and worldwide web builds</span>
                 </span>
               </a>
               <a href="/react-dashboard-development" class="niche-row">
-                <span class="niche-num is-green">5</span>
+                <span class="niche-num">5</span>
                 <span class="niche-copy">
                   <span class="niche-name">React Dashboard Development</span>
                   <span class="niche-desc">admin panels from $420</span>
                 </span>
               </a>
               <a href="/landing-page-design" class="niche-row">
-                <span class="niche-num is-green">6</span>
+                <span class="niche-num">6</span>
                 <span class="niche-copy">
                   <span class="niche-name">Landing Page Design</span>
                   <span class="niche-desc">focused pages from $100</span>
                 </span>
               </a>
               <a href="/website-redesign" class="niche-row">
-                <span class="niche-num is-green">7</span>
+                <span class="niche-num">7</span>
                 <span class="niche-copy">
                   <span class="niche-name">Website Redesign</span>
                   <span class="niche-desc">modernize your site from $150</span>
                 </span>
               </a>
               <a href="/business-website-development" class="niche-row is-current" aria-current="page">
-                <span class="niche-num is-green">8</span>
+                <span class="niche-num">8</span>
                 <span class="niche-copy">
                   <span class="niche-name">Business Website Development</span>
                   <span class="niche-desc">multi-page sites from $200</span>
                 </span>
               </a>
               <a href="/remote-web-developer-for-startups" class="niche-row">
-                <span class="niche-num is-green">9</span>
+                <span class="niche-num">9</span>
                 <span class="niche-copy">
                   <span class="niche-name">Remote Web Developer for Startups</span>
                   <span class="niche-desc">fast MVP and launch websites</span>
                 </span>
               </a>
               <a href="/hire-remote-developer-in-pakistan" class="niche-row">
-                <span class="niche-num is-green">10</span>
+                <span class="niche-num">10</span>
                 <span class="niche-copy">
                   <span class="niche-name">Hire Remote Developer in Pakistan</span>
                   <span class="niche-desc">direct collaboration from $15/hr</span>
@@ -1297,7 +1274,7 @@
 
     <script>
       (function () {
-        var shell = document.getElementById("pill-nav-shell");
+        var header = document.getElementById("site-header");
         var servicesBtn = document.getElementById("services-trigger");
         var servicesMenu = document.getElementById("services-dropdown");
         var mobileTrigger = document.getElementById("mobile-menu-trigger");
@@ -1352,7 +1329,7 @@
         }
 
         document.addEventListener("click", function (event) {
-          if (shell && !shell.contains(event.target)) {
+          if (header && !header.contains(event.target)) {
             setServicesMenu(false);
             setMobile(false);
           }

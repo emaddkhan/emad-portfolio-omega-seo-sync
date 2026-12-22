@@ -1,0 +1,1349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Speed Optimization | Emad Khan</title>
+    <meta name="description" content="Practical website speed optimization by Emad Khan, a Karachi-based frontend developer working remotely. Faster mobile loads and cleaner Core Web Vitals from $15/hr." />
+    <link rel="canonical" href="https://emad-portfolio-omega.vercel.app/website-speed-optimization" />
+    <meta property="og:title" content="Website Speed Optimization | Emad Khan" />
+    <meta property="og:description" content="Practical website speed optimization by Emad Khan, a Karachi-based frontend developer working remotely. Faster mobile loads and cleaner Core Web Vitals from $15/hr." />
+    <meta property="og:url" content="https://emad-portfolio-omega.vercel.app/website-speed-optimization" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Emad Khan" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Website Speed Optimization | Emad Khan" />
+    <meta name="twitter:description" content="Practical website speed optimization by Emad Khan, a Karachi-based frontend developer working remotely. Faster mobile loads and cleaner Core Web Vitals from $15/hr." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does website speed optimization cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Targeted frontend speed optimization is billed at $15/hr, so small sites with image and script issues can be cleaned up affordably. If a legacy template is too bloated to salvage, a fast clean-code redesign starts from $150."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does website speed optimization take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most small business websites or React landing pages can be audited and optimized within 1 to 3 days. Larger sites with dozens of pages and heavy media libraries are prioritized page by page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will speed optimization change how my website looks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, your visual design stays intact while underlying assets get much lighter. We compress and resize images properly, clean up script loading, and stop layout shifts so the site looks sharper and loads faster."
+      }
+    }
+  ]
+}
+    </script>
+    <style>
+      :root {
+        --ivory: #fdf9f3;
+        --surface-low: #f7f3ed;
+        --surface-card: #ffffff;
+        --green: #002e27;
+        --green-mid: #14453d;
+        --green-light: #c9fbef;
+        --green-tint: #eaf3ef;
+        --coral: #ff6d53;
+        --coral-text: #ad321e;
+        --coral-ink: #3f0300;
+        --coral-tint: #ffede9;
+        --coral-tint-ink: #650900;
+        --ink: #1c1c18;
+        --muted: #404846;
+        --outline: #707976;
+        --border: #c0c8c5;
+        --font-display: "Playfair Display", Georgia, serif;
+        --font-body: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; overflow-x: clip; }
+      body {
+        margin: 0;
+        background: var(--ivory);
+        color: var(--ink);
+        font-family: var(--font-body);
+        line-height: 1.65;
+        overflow-x: clip;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; text-decoration: none; }
+      img { max-width: 100%; display: block; }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+      @media (min-width: 640px) { .container { padding: 0 24px; } }
+      @media (min-width: 768px) { .container { padding: 0 28px; } }
+      @media (min-width: 1024px) { .container { padding: 0 32px; } }
+
+      /* Classic Simple Full-Width Header */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(253, 249, 243, 0.96);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.65);
+      }
+      .header-inner {
+        position: relative;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+      @media (min-width: 640px) { .header-inner { padding: 0 24px; } }
+      @media (min-width: 768px) { .header-inner { padding: 0 28px; } }
+      @media (min-width: 1024px) { .header-inner { padding: 0 32px; } }
+
+      .header-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        height: 64px;
+      }
+      @media (min-width: 768px) { .header-row { height: 76px; } }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--green);
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      @media (min-width: 768px) { .brand { font-size: 1.32rem; } }
+      .brand-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 9999px;
+        background: var(--coral);
+        display: inline-block;
+        flex-shrink: 0;
+      }
+
+      .main-nav {
+        display: none;
+        align-items: center;
+        gap: 32px;
+      }
+      @media (min-width: 1024px) { .main-nav { display: flex; } }
+
+      .nav-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 0;
+        font-family: var(--font-body);
+        font-size: 0.92rem;
+        font-weight: 500;
+        color: var(--muted);
+        white-space: nowrap;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+        transition: color 180ms ease;
+      }
+      .nav-link:hover,
+      .nav-link.is-active-tab,
+      .nav-link[aria-expanded="true"] {
+        color: var(--green);
+        font-weight: 600;
+      }
+      .nav-chevron {
+        width: 14px;
+        height: 14px;
+        transition: transform 200ms ease;
+        flex-shrink: 0;
+      }
+      .nav-link[aria-expanded="true"] .nav-chevron,
+      .mobile-expand-btn[aria-expanded="true"] .nav-chevron {
+        transform: rotate(180deg);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 9999px;
+        border: 1px solid rgba(192, 200, 197, 0.7);
+        background: var(--surface-low);
+        color: var(--green);
+        cursor: pointer;
+        transition: background-color 180ms ease;
+        flex-shrink: 0;
+      }
+      .mobile-menu-btn:hover { background: var(--green-tint); }
+      @media (min-width: 1024px) { .mobile-menu-btn { display: none; } }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 18px;
+        min-height: 44px;
+        max-width: 100%;
+        border-radius: 9999px;
+        font-family: var(--font-body);
+        font-size: 0.88rem;
+        font-weight: 600;
+        line-height: 1.3;
+        text-align: center;
+        white-space: normal;
+        transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+        cursor: pointer;
+      }
+      @media (min-width: 640px) {
+        .btn { padding: 12px 24px; font-size: 0.9rem; white-space: nowrap; }
+      }
+      .btn-coral { background: var(--coral); color: var(--coral-ink); }
+      .btn-coral:hover { opacity: 0.94; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(255, 109, 83, 0.28); }
+      .btn-primary { background: var(--green); color: #ffffff; }
+      .btn-primary:hover { background: var(--green-mid); transform: translateY(-1px); }
+      .btn-outline { border: 1.5px solid var(--green); color: var(--green); background: transparent; }
+      .btn-outline:hover { background: var(--green-tint); }
+      .btn-light-outline { border: 1.5px solid rgba(255, 255, 255, 0.45); color: #ffffff; background: transparent; }
+      .btn-light-outline:hover { background: rgba(255, 255, 255, 0.12); border-color: #ffffff; }
+
+      /* Desktop-only header CTA (MUST stay after .btn) */
+      .btn.nav-cta-desktop {
+        display: none;
+        padding: 10px 20px;
+        min-height: 40px;
+        font-size: 0.88rem;
+        white-space: nowrap;
+      }
+      @media (min-width: 1024px) {
+        .btn.nav-cta-desktop { display: inline-flex; }
+      }
+
+      /* Services Mega Dropdown */
+      .mega-dropdown {
+        display: none;
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        top: calc(100% + 8px);
+        background: var(--ivory);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        box-shadow: 0 24px 60px rgba(0, 46, 39, 0.16);
+        padding: 24px;
+        z-index: 60;
+      }
+      @media (min-width: 768px) { .mega-dropdown { left: 28px; right: 28px; } }
+      @media (min-width: 1024px) {
+        .mega-dropdown { left: 32px; right: 32px; }
+        .mega-dropdown.is-open { display: block; }
+      }
+      .mega-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+        gap: 24px;
+        align-items: stretch;
+      }
+      .mega-top-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 0 0 12px 6px;
+      }
+      .mega-label {
+        display: block;
+        font-size: 0.74rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--coral-text);
+      }
+      .mega-sublink {
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: var(--green);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .mega-sublink:hover { color: var(--coral-text); }
+      .niche-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px 12px;
+      }
+      .niche-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 10px 12px;
+        border-radius: 14px;
+        transition: background-color 180ms ease, color 180ms ease;
+        min-width: 0;
+      }
+      .niche-row:hover,
+      .niche-row.is-current {
+        background: var(--green);
+        color: var(--ivory);
+      }
+      .niche-num {
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: var(--green-tint);
+        color: var(--green);
+        font-size: 0.75rem;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-top: 2px;
+        transition: background-color 180ms ease, color 180ms ease;
+      }
+      .niche-row:hover .niche-num,
+      .niche-row.is-current .niche-num {
+        background: var(--coral);
+        color: var(--coral-ink);
+      }
+      .niche-copy { display: flex; flex-direction: column; min-width: 0; }
+      .niche-name {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--green);
+        line-height: 1.3;
+        overflow-wrap: break-word;
+      }
+      .niche-desc {
+        font-size: 0.78rem;
+        color: var(--muted);
+        line-height: 1.35;
+        overflow-wrap: break-word;
+      }
+      .niche-row:hover .niche-name,
+      .niche-row.is-current .niche-name { color: var(--ivory); }
+      .niche-row:hover .niche-desc,
+      .niche-row.is-current .niche-desc { color: var(--green-light); }
+
+      .mega-feature {
+        border-radius: 18px;
+        background: var(--green);
+        color: #ffffff;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 18px;
+      }
+      .mega-feature-kicker {
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--coral);
+        display: block;
+        margin-bottom: 8px;
+      }
+      .mega-feature h3 {
+        font-family: var(--font-display);
+        font-size: 1.45rem;
+        line-height: 1.25;
+        margin: 0 0 10px;
+        color: #ffffff;
+      }
+      .mega-feature p {
+        margin: 0;
+        font-size: 0.85rem;
+        color: var(--green-light);
+        line-height: 1.55;
+      }
+
+      /* Mobile Navigation Drawer */
+      .mobile-panel {
+        display: none;
+        padding: 10px 0 16px;
+        border-top: 1px solid rgba(192, 200, 197, 0.65);
+        max-height: calc(100dvh - 70px);
+        overflow-y: auto;
+        overflow-x: hidden;
+      }
+      .mobile-panel.is-open { display: block; }
+      @media (min-width: 1024px) { .mobile-panel.is-open { display: none; } }
+      .mobile-stack { display: flex; flex-direction: column; gap: 6px; }
+      .mobile-link {
+        display: block;
+        padding: 10px 14px;
+        border-radius: 12px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--green);
+      }
+      .mobile-link:hover { background: var(--green-tint); }
+      .mobile-expand-box {
+        border-radius: 14px;
+        border: 1px solid rgba(192, 200, 197, 0.85);
+        background: rgba(234, 243, 239, 0.45);
+        overflow: hidden;
+      }
+      .mobile-expand-btn {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 14px;
+        border: 0;
+        background: transparent;
+        font-family: var(--font-body);
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--green);
+        cursor: pointer;
+      }
+      .mobile-niche-list {
+        display: none;
+        padding: 8px;
+        border-top: 1px solid rgba(192, 200, 197, 0.6);
+        background: var(--ivory);
+        flex-direction: column;
+        gap: 4px;
+      }
+      .mobile-niche-list.is-open { display: flex; }
+      .mobile-cta-wrap {
+        padding-top: 10px;
+        margin-top: 6px;
+        border-top: 1px solid rgba(192, 200, 197, 0.6);
+      }
+
+      /* Page Layout & Content Sections */
+      section { padding: 48px 0; }
+      @media (min-width: 768px) { section { padding: 72px 0; } }
+      @media (min-width: 1024px) { section { padding: 84px 0; } }
+      .band-low { background: var(--surface-low); }
+
+      .micro-label {
+        display: inline-block;
+        font-size: 0.74rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--coral-text);
+        margin-bottom: 10px;
+      }
+      @media (min-width: 768px) { .micro-label { font-size: 0.78rem; margin-bottom: 12px; } }
+
+      .hero { padding: 36px 0 48px; }
+      @media (min-width: 768px) { .hero { padding: 56px 0 72px; } }
+      @media (min-width: 1024px) { .hero { padding: 72px 0 88px; } }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        align-items: center;
+      }
+      @media (min-width: 960px) {
+        .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr); gap: 48px; }
+      }
+      h1 {
+        font-family: var(--font-display);
+        font-size: clamp(1.9rem, 8.2vw, 2.55rem);
+        line-height: 1.12;
+        letter-spacing: -0.02em;
+        color: var(--green);
+        margin: 0 0 16px;
+        overflow-wrap: break-word;
+        word-break: normal;
+      }
+      @media (min-width: 768px) {
+        h1 { font-size: clamp(2.5rem, 4.5vw, 3.65rem); line-height: 1.08; margin: 0 0 20px; }
+      }
+      .hero-intro {
+        font-size: 0.98rem;
+        color: var(--muted);
+        max-width: 62ch;
+        margin: 0 0 24px;
+      }
+      @media (min-width: 768px) {
+        .hero-intro { font-size: 1.08rem; margin: 0 0 28px; }
+      }
+      .hero-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .hero-actions .btn { width: 100%; }
+      @media (min-width: 640px) {
+        .hero-actions { flex-direction: row; flex-wrap: wrap; gap: 12px; }
+        .hero-actions .btn { width: auto; }
+      }
+
+      .hero-card {
+        background: var(--surface-card);
+        border: 1px solid rgba(192, 200, 197, 0.75);
+        border-radius: 22px;
+        padding: 20px;
+        box-shadow: 0 18px 40px rgba(0, 46, 39, 0.06);
+        min-width: 0;
+      }
+      @media (min-width: 768px) {
+        .hero-card { border-radius: 26px; padding: 28px; }
+      }
+      .hero-card-title {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        color: var(--green);
+        margin: 0 0 14px;
+      }
+      @media (min-width: 768px) { .hero-card-title { font-size: 1.35rem; margin: 0 0 16px; } }
+      .checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 11px; }
+      .checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.9rem; color: var(--muted); min-width: 0; }
+      @media (min-width: 768px) { .checklist li { font-size: 0.94rem; } }
+      .check-dot {
+        width: 22px;
+        height: 22px;
+        border-radius: 9999px;
+        background: var(--green-tint);
+        color: var(--green);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.75rem;
+        font-weight: 700;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+
+      .section-head { max-width: 680px; margin-bottom: 26px; }
+      @media (min-width: 768px) { .section-head { margin-bottom: 40px; } }
+      .section-head h2 {
+        font-family: var(--font-display);
+        font-size: clamp(1.55rem, 6.2vw, 2.05rem);
+        line-height: 1.18;
+        color: var(--green);
+        margin: 0 0 10px;
+        overflow-wrap: break-word;
+      }
+      @media (min-width: 768px) {
+        .section-head h2 { font-size: clamp(1.85rem, 3.2vw, 2.6rem); line-height: 1.15; margin: 0 0 12px; }
+      }
+      .section-head p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+      @media (min-width: 768px) { .section-head p { font-size: 1rem; } }
+
+      .grid-3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      @media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
+
+      .grid-2-3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      @media (min-width: 680px) { .grid-2-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+      @media (min-width: 1024px) { .grid-2-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
+
+      .grid-4 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      @media (min-width: 640px) { .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+      @media (min-width: 1024px) { .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
+
+      .card {
+        background: var(--surface-card);
+        border: 1px solid rgba(192, 200, 197, 0.7);
+        border-radius: 20px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        min-width: 0;
+      }
+      @media (min-width: 768px) { .card { border-radius: 22px; padding: 26px; } }
+      .card h3 {
+        font-family: var(--font-display);
+        font-size: 1.18rem;
+        line-height: 1.28;
+        color: var(--green);
+        margin: 0;
+        overflow-wrap: break-word;
+      }
+      @media (min-width: 768px) { .card h3 { font-size: 1.25rem; } }
+      .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+      @media (min-width: 768px) { .card p { font-size: 0.94rem; } }
+
+      .badge-num {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 0.82rem;
+        margin-bottom: 2px;
+      }
+      .tone-coral { background: var(--coral-tint); color: var(--coral-tint-ink); }
+      .tone-green { background: var(--green-tint); color: var(--green); }
+
+      .pricing-box {
+        background: var(--surface-card);
+        border: 1.5px solid rgba(0, 46, 39, 0.16);
+        border-radius: 24px;
+        padding: 22px 18px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        align-items: center;
+      }
+      @media (min-width: 640px) { .pricing-box { padding: 28px 24px; border-radius: 26px; } }
+      @media (min-width: 860px) {
+        .pricing-box { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr); padding: 44px; border-radius: 28px; gap: 28px; }
+      }
+      .price-figure {
+        font-family: var(--font-display);
+        font-size: clamp(1.65rem, 6.8vw, 2.25rem);
+        line-height: 1.14;
+        color: var(--green);
+        margin: 0 0 12px;
+        overflow-wrap: break-word;
+      }
+      @media (min-width: 768px) { .price-figure { font-size: clamp(2rem, 4vw, 2.85rem); line-height: 1.1; } }
+      .price-panel {
+        background: var(--surface-low);
+        border-radius: 20px;
+        padding: 20px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        min-width: 0;
+      }
+      @media (min-width: 768px) { .price-panel { border-radius: 22px; padding: 28px; gap: 16px; } }
+      .rate-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .rate-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 8px;
+        border-bottom: 1px dashed rgba(112, 121, 118, 0.35);
+        font-size: 0.9rem;
+      }
+      .rate-row:last-child { border-bottom: 0; padding-bottom: 0; }
+      .rate-label { color: var(--muted); }
+      .rate-val { font-weight: 700; color: var(--green); white-space: nowrap; }
+
+      .faq-list { display: grid; gap: 12px; max-width: 820px; }
+      @media (min-width: 768px) { .faq-list { gap: 14px; } }
+      details.faq-item {
+        background: var(--surface-card);
+        border: 1px solid rgba(192, 200, 197, 0.75);
+        border-radius: 18px;
+        padding: 16px 18px;
+      }
+      @media (min-width: 768px) { details.faq-item { border-radius: 20px; padding: 20px 24px; } }
+      details.faq-item summary {
+        list-style: none;
+        cursor: pointer;
+        font-family: var(--font-display);
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: var(--green);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      @media (min-width: 768px) { details.faq-item summary { font-size: 1.12rem; gap: 16px; } }
+      details.faq-item summary::-webkit-details-marker { display: none; }
+      .faq-plus {
+        width: 28px;
+        height: 28px;
+        border-radius: 9999px;
+        background: var(--surface-low);
+        color: var(--green);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-body);
+        font-weight: 600;
+        flex-shrink: 0;
+        transition: transform 180ms ease;
+      }
+      details.faq-item[open] .faq-plus { transform: rotate(45deg); background: var(--coral-tint); color: var(--coral-tint-ink); }
+      details.faq-item p { margin: 12px 0 0; color: var(--muted); font-size: 0.92rem; }
+      @media (min-width: 768px) { details.faq-item p { font-size: 0.95rem; } }
+
+      .cta-banner {
+        background: var(--green);
+        color: #ffffff;
+        border-radius: 24px;
+        padding: 26px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      @media (min-width: 640px) { .cta-banner { padding: 34px 28px; border-radius: 26px; } }
+      @media (min-width: 860px) {
+        .cta-banner { flex-direction: row; align-items: center; justify-content: space-between; padding: 48px; border-radius: 28px; gap: 24px; }
+      }
+      .cta-banner h2 { font-family: var(--font-display); font-size: clamp(1.45rem, 5.8vw, 1.95rem); line-height: 1.2; margin: 0 0 8px; color: #ffffff; overflow-wrap: break-word; }
+      @media (min-width: 768px) { .cta-banner h2 { font-size: clamp(1.65rem, 3vw, 2.35rem); line-height: 1.18; margin: 0 0 10px; } }
+      .cta-banner p { margin: 0; color: var(--green-light); max-width: 56ch; font-size: 0.92rem; }
+      @media (min-width: 768px) { .cta-banner p { font-size: 0.96rem; } }
+      .cta-actions { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+      .cta-actions .btn { width: 100%; }
+      @media (min-width: 640px) {
+        .cta-actions { flex-direction: row; flex-wrap: wrap; gap: 12px; width: auto; flex-shrink: 0; }
+        .cta-actions .btn { width: auto; }
+      }
+
+      .site-footer { background: var(--green); color: #ffffff; padding: 40px 0 32px; margin-top: 16px; }
+      @media (min-width: 768px) { .site-footer { padding: 52px 0 40px; margin-top: 24px; } }
+      .footer-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding-bottom: 28px; border-bottom: 1px solid var(--green-mid); }
+      @media (min-width: 768px) { .footer-top { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); gap: 28px; padding-bottom: 32px; } }
+      .footer-title { font-family: var(--font-display); font-size: 1.3rem; margin: 0 0 8px; }
+      .footer-muted { color: var(--green-light); font-size: 0.88rem; margin: 0; }
+      @media (min-width: 768px) { .footer-title { font-size: 1.35rem; } .footer-muted { font-size: 0.9rem; } }
+      .footer-col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+      .footer-col-label { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); margin-bottom: 4px; }
+      .footer-col a { font-size: 0.9rem; color: #ffffff; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+      .footer-col a:hover { color: var(--coral); }
+      .footer-bottom { padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 0.82rem; color: var(--green-light); }
+      @media (min-width: 768px) { .footer-bottom { padding-top: 24px; font-size: 0.84rem; gap: 12px; } }
+    </style>
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <div class="header-row">
+          <a href="/" class="brand">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span>Emad Khan</span>
+          </a>
+
+          <nav class="main-nav" aria-label="Primary navigation">
+            <a href="/" class="nav-link">Home</a>
+            <button
+              type="button"
+              id="services-trigger"
+              class="nav-link"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="services-dropdown"
+            >
+              <span>Services</span>
+              <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <a href="/#work" class="nav-link">Projects</a>
+            <a href="/#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <div class="nav-actions">
+            <a href="/#contact" class="btn btn-coral nav-cta-desktop">Start a Project</a>
+            <button
+              type="button"
+              id="mobile-menu-trigger"
+              class="mobile-menu-btn"
+              aria-label="Toggle navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-nav-panel"
+            >
+              <svg id="mobile-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <svg id="mobile-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:none;">
+                <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="services-dropdown" class="mega-dropdown" role="region" aria-label="Development services and hiring">
+          <div class="mega-grid">
+            <div>
+              <div class="mega-top-row">
+                <span class="mega-label">DEVELOPMENT SERVICES &amp; HIRING</span>
+                <a href="/#services" class="mega-sublink">Overview on homepage</a>
+              </div>
+              <div class="niche-grid">
+              <a href="/hire-react-developer" class="niche-row">
+                <span class="niche-num">1</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire React Developer</span>
+                  <span class="niche-desc">custom React web apps and UI</span>
+                </span>
+              </a>
+              <a href="/hire-remote-react-developer" class="niche-row">
+                <span class="niche-num">2</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire Remote React Developer</span>
+                  <span class="niche-desc">async remote product builds</span>
+                </span>
+              </a>
+              <a href="/remote-frontend-developer" class="niche-row">
+                <span class="niche-num">3</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Remote Frontend Developer</span>
+                  <span class="niche-desc">responsive websites and UI polish</span>
+                </span>
+              </a>
+              <a href="/frontend-developer-in-karachi" class="niche-row">
+                <span class="niche-num">4</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Frontend Developer in Karachi</span>
+                  <span class="niche-desc">local and worldwide web builds</span>
+                </span>
+              </a>
+              <a href="/react-dashboard-development" class="niche-row">
+                <span class="niche-num">5</span>
+                <span class="niche-copy">
+                  <span class="niche-name">React Dashboard Development</span>
+                  <span class="niche-desc">admin panels from $420</span>
+                </span>
+              </a>
+              <a href="/landing-page-design" class="niche-row">
+                <span class="niche-num">6</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Landing Page Design</span>
+                  <span class="niche-desc">focused pages from $100</span>
+                </span>
+              </a>
+              <a href="/website-redesign" class="niche-row">
+                <span class="niche-num">7</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Website Redesign</span>
+                  <span class="niche-desc">modernize your site from $150</span>
+                </span>
+              </a>
+              <a href="/business-website-development" class="niche-row">
+                <span class="niche-num">8</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Business Website Development</span>
+                  <span class="niche-desc">multi-page sites from $200</span>
+                </span>
+              </a>
+              <a href="/remote-web-developer-for-startups" class="niche-row">
+                <span class="niche-num">9</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Remote Web Developer for Startups</span>
+                  <span class="niche-desc">fast MVP and launch websites</span>
+                </span>
+              </a>
+              <a href="/hire-remote-developer-in-pakistan" class="niche-row">
+                <span class="niche-num">10</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire Remote Developer in Pakistan</span>
+                  <span class="niche-desc">direct collaboration from $15/hr</span>
+                </span>
+              </a>
+              </div>
+            </div>
+            <div class="mega-feature">
+              <div>
+                <span class="mega-feature-kicker">Direct &amp; Remote</span>
+                <h3>Have a project or role in mind?</h3>
+                <p>Fixed-scope websites from $100, React dashboards from $420, or remote hourly support at $15/hr.</p>
+              </div>
+              <a href="/#contact" class="btn btn-coral" style="width: 100%;">Start a Project</a>
+            </div>
+          </div>
+        </div>
+
+        <nav id="mobile-nav-panel" class="mobile-panel" aria-label="Mobile navigation">
+          <div class="mobile-stack">
+            <a href="/" class="mobile-link">Home</a>
+            <div class="mobile-expand-box">
+              <button
+                type="button"
+                id="mobile-services-trigger"
+                class="mobile-expand-btn"
+                aria-expanded="false"
+                aria-controls="mobile-services-list"
+              >
+                <span>Services</span>
+                <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div id="mobile-services-list" class="mobile-niche-list">
+                <span class="mega-label" style="margin: 4px 8px 6px;">DEVELOPMENT SERVICES &amp; HIRING</span>
+              <a href="/hire-react-developer" class="niche-row">
+                <span class="niche-num">1</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire React Developer</span>
+                  <span class="niche-desc">custom React web apps and UI</span>
+                </span>
+              </a>
+              <a href="/hire-remote-react-developer" class="niche-row">
+                <span class="niche-num">2</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire Remote React Developer</span>
+                  <span class="niche-desc">async remote product builds</span>
+                </span>
+              </a>
+              <a href="/remote-frontend-developer" class="niche-row">
+                <span class="niche-num">3</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Remote Frontend Developer</span>
+                  <span class="niche-desc">responsive websites and UI polish</span>
+                </span>
+              </a>
+              <a href="/frontend-developer-in-karachi" class="niche-row">
+                <span class="niche-num">4</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Frontend Developer in Karachi</span>
+                  <span class="niche-desc">local and worldwide web builds</span>
+                </span>
+              </a>
+              <a href="/react-dashboard-development" class="niche-row">
+                <span class="niche-num">5</span>
+                <span class="niche-copy">
+                  <span class="niche-name">React Dashboard Development</span>
+                  <span class="niche-desc">admin panels from $420</span>
+                </span>
+              </a>
+              <a href="/landing-page-design" class="niche-row">
+                <span class="niche-num">6</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Landing Page Design</span>
+                  <span class="niche-desc">focused pages from $100</span>
+                </span>
+              </a>
+              <a href="/website-redesign" class="niche-row">
+                <span class="niche-num">7</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Website Redesign</span>
+                  <span class="niche-desc">modernize your site from $150</span>
+                </span>
+              </a>
+              <a href="/business-website-development" class="niche-row">
+                <span class="niche-num">8</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Business Website Development</span>
+                  <span class="niche-desc">multi-page sites from $200</span>
+                </span>
+              </a>
+              <a href="/remote-web-developer-for-startups" class="niche-row">
+                <span class="niche-num">9</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Remote Web Developer for Startups</span>
+                  <span class="niche-desc">fast MVP and launch websites</span>
+                </span>
+              </a>
+              <a href="/hire-remote-developer-in-pakistan" class="niche-row">
+                <span class="niche-num">10</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire Remote Developer in Pakistan</span>
+                  <span class="niche-desc">direct collaboration from $15/hr</span>
+                </span>
+              </a>
+              </div>
+            </div>
+            <a href="/#work" class="mobile-link">Projects</a>
+            <a href="/#contact" class="mobile-link">Contact</a>
+            <div class="mobile-cta-wrap">
+              <a href="/#contact" class="btn btn-coral" style="width: 100%;">Start a Project</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="micro-label">Performance &amp; Core Web Vitals</span>
+            <h1>Website Speed Optimization</h1>
+            <p class="hero-intro">I'm Emad Khan, a Karachi-based frontend and React developer working remotely with website owners to diagnose slow load times, trim heavy assets, fix layout shifts, and make existing websites feel crisp on mobile and desktop.</p>
+            <div class="hero-actions">
+              <a href="/#contact" class="btn btn-primary">Speed Up Your Website</a>
+              <a href="#details" class="btn btn-outline">See What I Optimize</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Key highlights">
+            <h2 class="hero-card-title">Faster pages for real visitors and Google</h2>
+            <ul class="checklist">
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Image compression, modern WebP sizing, and lazy loading below the fold</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Eliminating render-blocking scripts, unused CSS, and bloated font weights</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Fixing Cumulative Layout Shift (CLS) so pages stop jumping while loading</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Honest before-and-after checks focused on real mobile performance</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="details">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Optimization Areas</span>
+            <h2>Target the real bottlenecks slowing your pages down.</h2>
+            <p>Instead of risky hacks, I clean up the underlying frontend assets, markup, and loading sequence.</p>
+          </div>
+
+          <div class="grid-2-3">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Image &amp; Media Cleanup</h3>
+              <p>Resize oversized hero banners, convert heavy PNG/JPGs to WebP, and add explicit dimensions to stop layout jumps.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Font Loading Polish</h3>
+              <p>Trim unused font weights, add preconnect hints, and ensure text stays readable immediately while custom fonts load.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Script &amp; Bundle Trimming</h3>
+              <p>Defer non-critical scripts, remove redundant libraries, and code-split React routes so initial loads stay lean.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>CSS &amp; Render Path Cleanup</h3>
+              <p>Strip dead stylesheet rules and heavy animations that choke mid-range smartphones.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">05</span>
+              <h3>Core Web Vitals Focus</h3>
+              <p>Directly improve Largest Contentful Paint (LCP), Interaction readiness, and visual stability (CLS).</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">06</span>
+              <h3>Clean Static &amp; Caching Headers</h3>
+              <p>Ensure static assets load efficiently with clean structure across modern hosting platforms.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="highlights" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Why Speed Matters</span>
+            <h2>Slow sites quietly cost you leads and rankings.</h2>
+            <p>Visitors on mobile networks rarely wait five seconds for a homepage to appear.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <span class="badge-num tone-green">01</span>
+              <h3>Mobile bounce before reading</h3>
+              <p>When hero images and scripts stall on 4G connections, potential customers tap back to Google before seeing your offer.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">02</span>
+              <h3>Jumping buttons and text</h3>
+              <p>Unstable layouts that shift mid-tap frustrate mobile users and hurt Core Web Vitals signals.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">03</span>
+              <h3>Heavy redesign alternative</h3>
+              <p>If a site's foundation is too messy to patch cleanly, a fresh redesign from $150 often delivers even better speed.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <div class="container">
+          <div class="pricing-box">
+            <div>
+              <span class="micro-label">Transparent Pricing</span>
+              <h2 class="price-figure">Speed Optimization at $15/hr</h2>
+              <p style="margin: 0 0 18px; color: var(--muted);">Targeted website speed optimization is available hourly at $15/hr, or paired with a full clean-code website redesign starting from $150.</p>
+              <ul class="checklist">
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Hourly frontend performance audit and optimization at $15/hr</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Full clean-code website redesign from $150 if your template is too bloated</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Clear summary of every bottleneck fixed and assets cleaned up</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Available directly or with tracked hours on Upwork</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="price-panel">
+              <span class="micro-label" style="margin-bottom: 0;">Standard Rate Reference</span>
+              <ul class="rate-list">
+                <li class="rate-row">
+                  <span class="rate-label">Hourly Speed Optimization</span>
+                  <span class="rate-val">$15 / hr</span>
+                </li>
+                <li class="rate-row">
+                  <span class="rate-label">Clean-Code Redesign</span>
+                  <span class="rate-val">from $150</span>
+                </li>
+                <li class="rate-row">
+                  <span class="rate-label">New Fast Business Site</span>
+                  <span class="rate-val">from $200</span>
+                </li>
+              </ul>
+              <a href="/#contact" class="btn btn-primary" style="width: 100%;">Request a Speed Check</a>
+              <a href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%;">View Profile on Upwork</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">How We Work</span>
+            <h2>Four practical steps to a faster website.</h2>
+            <p>Clear diagnostics before any code changes are made.</p>
+          </div>
+
+          <div class="grid-4">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Discover</h3>
+              <p>I inspect your live URL across mobile and desktop tools to pinpoint the exact heavy images, scripts, or layout shifts.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Design</h3>
+              <p>We review a plain-English action list and decide whether targeted hourly cleanup or a clean rebuild makes more sense.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Develop</h3>
+              <p>I optimize images, fonts, bundles, and markup carefully on a staging branch without breaking existing design.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Launch</h3>
+              <p>After verifying load speed and responsiveness across devices, we push the faster version live.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">FAQ</span>
+            <h2>Common questions about website speed optimization.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>How much does website speed optimization cost?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>Targeted frontend speed optimization is billed at $15/hr, so small sites with image and script issues can be cleaned up affordably. If a legacy template is too bloated to salvage, a fast clean-code redesign starts from $150.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How long does website speed optimization take?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>Most small business websites or React landing pages can be audited and optimized within 1 to 3 days. Larger sites with dozens of pages and heavy media libraries are prioritized page by page.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Will speed optimization change how my website looks?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>No, your visual design stays intact while underlying assets get much lighter. We compress and resize images properly, clean up script loading, and stop layout shifts so the site looks sharper and loads faster.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding-top: 16px;">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <h2>Want your website to load noticeably faster on phones?</h2>
+              <p>Send your live URL for an honest look at what is slowing it down — or hire me hourly on Upwork.</p>
+            </div>
+            <div class="cta-actions">
+              <a href="/#contact" class="btn btn-light-outline">Contact Me</a>
+              <a href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e" target="_blank" rel="noopener noreferrer" class="btn btn-coral">Hire me on Upwork</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <p class="footer-title">Emad Khan</p>
+            <p class="footer-muted">
+              Frontend &amp; React developer based in Karachi, Pakistan —
+              building business websites, web apps, and dashboards for clients
+              worldwide.
+            </p>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Portfolio</span>
+            <a href="/">Home</a>
+            <a href="/#work">Selected Work</a>
+            <a href="/#services">Services</a>
+            <a href="/#contact">Contact</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Direct</span>
+            <a href="mailto:emadkhan.yousufzai@gmail.com">emadkhan.yousufzai@gmail.com</a>
+            <a href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e" target="_blank" rel="noopener noreferrer">Upwork Profile</a>
+            <a href="https://www.linkedin.com/in/emaddkhan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/emaddkhan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Emad Khan. All rights reserved.</span>
+          <span>Website Speed Optimization</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var header = document.getElementById("site-header");
+        var servicesBtn = document.getElementById("services-trigger");
+        var servicesMenu = document.getElementById("services-dropdown");
+        var mobileTrigger = document.getElementById("mobile-menu-trigger");
+        var mobilePanel = document.getElementById("mobile-nav-panel");
+        var mobileIconOpen = document.getElementById("mobile-icon-open");
+        var mobileIconClose = document.getElementById("mobile-icon-close");
+        var mobileServicesBtn = document.getElementById("mobile-services-trigger");
+        var mobileServicesList = document.getElementById("mobile-services-list");
+
+        function setServicesMenu(open) {
+          if (!servicesBtn || !servicesMenu) return;
+          servicesBtn.setAttribute("aria-expanded", open ? "true" : "false");
+          servicesMenu.classList.toggle("is-open", open);
+        }
+
+        function setMobile(open) {
+          if (!mobileTrigger || !mobilePanel) return;
+          mobileTrigger.setAttribute("aria-expanded", open ? "true" : "false");
+          mobilePanel.classList.toggle("is-open", open);
+          if (mobileIconOpen) mobileIconOpen.style.display = open ? "none" : "block";
+          if (mobileIconClose) mobileIconClose.style.display = open ? "block" : "none";
+        }
+
+        function setMobileServices(open) {
+          if (!mobileServicesBtn || !mobileServicesList) return;
+          mobileServicesBtn.setAttribute("aria-expanded", open ? "true" : "false");
+          mobileServicesList.classList.toggle("is-open", open);
+        }
+
+        if (servicesBtn && servicesMenu) {
+          servicesBtn.addEventListener("click", function () {
+            setServicesMenu(!servicesMenu.classList.contains("is-open"));
+          });
+          servicesMenu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () { setServicesMenu(false); });
+          });
+        }
+
+        if (mobileTrigger && mobilePanel) {
+          mobileTrigger.addEventListener("click", function () {
+            setMobile(!mobilePanel.classList.contains("is-open"));
+          });
+          mobilePanel.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () { setMobile(false); });
+          });
+        }
+
+        if (mobileServicesBtn && mobileServicesList) {
+          mobileServicesBtn.addEventListener("click", function () {
+            setMobileServices(!mobileServicesList.classList.contains("is-open"));
+          });
+        }
+
+        document.addEventListener("click", function (event) {
+          if (header && !header.contains(event.target)) {
+            setServicesMenu(false);
+            setMobile(false);
+          }
+        });
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") {
+            if (servicesMenu && servicesMenu.classList.contains("is-open")) {
+              setServicesMenu(false);
+              if (servicesBtn) servicesBtn.focus();
+            }
+            if (mobilePanel && mobilePanel.classList.contains("is-open")) {
+              setMobile(false);
+              if (mobileTrigger) mobileTrigger.focus();
+            }
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
