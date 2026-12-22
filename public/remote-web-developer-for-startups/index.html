@@ -1,0 +1,1606 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Remote Web Developer for Startups | Emad Khan</title>
+    <meta name="description" content="Hire a remote web developer for startups. Emad Khan builds fast launch landing pages ($100), product websites ($200), and React MVP dashboards ($420) or $15/hr." />
+    <link rel="canonical" href="https://emad-portfolio-omega.vercel.app/remote-web-developer-for-startups" />
+    <meta property="og:title" content="Remote Web Developer for Startups | Emad Khan" />
+    <meta property="og:description" content="Hire a remote web developer for startups. Emad Khan builds fast launch landing pages ($100), product websites ($200), and React MVP dashboards ($420) or $15/hr." />
+    <meta property="og:url" content="https://emad-portfolio-omega.vercel.app/remote-web-developer-for-startups" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Emad Khan" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Remote Web Developer for Startups | Emad Khan" />
+    <meta name="twitter:description" content="Hire a remote web developer for startups. Emad Khan builds fast launch landing pages ($100), product websites ($200), and React MVP dashboards ($420) or $15/hr." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can you build both our startup marketing site and our React web app UI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Many early-stage founders use one consistent visual system across both their public landing site and their logged-in React app or dashboard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How fast can you ship a waitlist or launch page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A focused startup landing page takes around 3 days starting from $100 once we align on your headline, key value points, and signup flow."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you work inside our existing GitHub repo and pull-request workflow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. I am comfortable working directly with Git branches, clean commits, and reviewable pull requests alongside your backend engineers."
+      }
+    }
+  ]
+}
+    </script>
+    <style>
+      :root {
+        --ivory: #fdf9f3;
+        --surface-low: #f7f3ed;
+        --surface-card: #ffffff;
+        --green: #002e27;
+        --green-mid: #14453d;
+        --green-light: #c9fbef;
+        --green-tint: #eaf3ef;
+        --coral: #ff6d53;
+        --coral-text: #ad321e;
+        --coral-ink: #3f0300;
+        --coral-tint: #ffede9;
+        --coral-tint-ink: #650900;
+        --ink: #1c1c18;
+        --muted: #404846;
+        --outline: #707976;
+        --border: #c0c8c5;
+        --font-display: "Playfair Display", Georgia, serif;
+        --font-body: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; overflow-x: clip; }
+      body {
+        margin: 0;
+        background: var(--ivory);
+        color: var(--ink);
+        font-family: var(--font-body);
+        line-height: 1.65;
+        overflow-x: clip;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; text-decoration: none; }
+      img { max-width: 100%; display: block; }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+      @media (min-width: 640px) { .container { padding: 0 24px; } }
+      @media (min-width: 768px) { .container { padding: 0 28px; } }
+      @media (min-width: 1024px) { .container { padding: 0 32px; } }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        padding: 10px 14px 0;
+        pointer-events: none;
+      }
+      @media (min-width: 768px) { .site-header { padding: 16px 28px 0; } }
+      .nav-shell {
+        position: relative;
+        width: 100%;
+        max-width: 1152px;
+        margin: 0 auto;
+        pointer-events: auto;
+      }
+      .pill-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 7px 10px 7px 14px;
+        border-radius: 9999px;
+        background: rgba(253, 249, 243, 0.96);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(192, 200, 197, 0.9);
+        box-shadow: 0 10px 30px rgba(0, 46, 39, 0.09);
+        max-width: 100%;
+      }
+      @media (min-width: 768px) { .pill-bar { padding: 8px 18px; gap: 16px; } }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding-left: 2px;
+        font-family: var(--font-display);
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--green);
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      @media (min-width: 768px) { .brand { font-size: 1.25rem; padding-left: 4px; } }
+      .brand-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 9999px;
+        background: var(--coral);
+        display: inline-block;
+        flex-shrink: 0;
+      }
+      .pill-nav {
+        display: none;
+        align-items: center;
+        gap: 4px;
+      }
+      @media (min-width: 1024px) { .pill-nav { display: flex; } }
+      .pill-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 14px;
+        border-radius: 9999px;
+        font-family: var(--font-body);
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--muted);
+        white-space: nowrap;
+        border: 1px solid transparent;
+        background: transparent;
+        cursor: pointer;
+        transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+      }
+      .pill-link:hover {
+        color: var(--green);
+        background: rgba(234, 243, 239, 0.8);
+      }
+      .pill-link.is-active-tab {
+        background: var(--green);
+        color: #ffffff;
+        border-color: var(--green);
+      }
+      .pill-link.is-active-tab:hover {
+        background: var(--green-mid);
+        color: #ffffff;
+      }
+      .pill-link.is-coral-soft {
+        background: var(--coral-tint);
+        color: var(--coral-tint-ink);
+        border-color: rgba(255, 109, 83, 0.42);
+      }
+      .pill-link.is-coral-soft:hover {
+        background: rgba(255, 109, 83, 0.24);
+        color: var(--coral-ink);
+      }
+      .pill-link.is-coral-tab,
+      .pill-link.is-coral-soft[aria-expanded="true"] {
+        background: var(--coral);
+        color: var(--coral-ink);
+        border-color: var(--coral);
+        box-shadow: 0 4px 12px rgba(255, 109, 83, 0.24);
+      }
+      .pill-link.is-coral-tab:hover {
+        opacity: 0.94;
+        background: var(--coral);
+        color: var(--coral-ink);
+      }
+      .pill-chevron {
+        width: 14px;
+        height: 14px;
+        transition: transform 200ms ease;
+        flex-shrink: 0;
+      }
+      .pill-link[aria-expanded="true"] .pill-chevron,
+      .mobile-expand-btn[aria-expanded="true"] .pill-chevron {
+        transform: rotate(180deg);
+      }
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 9999px;
+        border: 1px solid rgba(192, 200, 197, 0.7);
+        background: var(--surface-low);
+        color: var(--green);
+        cursor: pointer;
+        transition: background-color 180ms ease;
+        flex-shrink: 0;
+      }
+      .mobile-menu-btn:hover { background: var(--green-tint); }
+      @media (min-width: 1024px) { .mobile-menu-btn { display: none; } }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 18px;
+        min-height: 44px;
+        max-width: 100%;
+        border-radius: 9999px;
+        font-family: var(--font-body);
+        font-size: 0.88rem;
+        font-weight: 600;
+        line-height: 1.3;
+        text-align: center;
+        white-space: normal;
+        transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+        cursor: pointer;
+      }
+      @media (min-width: 640px) {
+        .btn { padding: 12px 24px; font-size: 0.9rem; white-space: nowrap; }
+      }
+      .btn.nav-cta-desktop {
+        display: none;
+        padding: 10px 20px;
+        min-height: 40px;
+        font-size: 0.875rem;
+        white-space: nowrap;
+      }
+      @media (min-width: 1024px) { .btn.nav-cta-desktop { display: inline-flex; } }
+      .btn:focus-visible, a:focus-visible, summary:focus-visible, button:focus-visible {
+        outline: 2px solid var(--green);
+        outline-offset: 3px;
+      }
+      .btn-primary { background: var(--green); color: #ffffff; border: 1px solid var(--green); }
+      .btn-primary:hover { background: var(--green-mid); transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 46, 39, 0.16); }
+      .btn-coral { background: var(--coral); color: var(--coral-ink); border: 1px solid var(--coral); }
+      .btn-coral:hover { opacity: 0.94; transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.22); }
+      .btn-outline { background: var(--surface-card); color: var(--green); border: 1px solid var(--border); }
+      .btn-outline:hover { border-color: var(--green); background: var(--green-tint); transform: translateY(-2px); }
+      .btn-light-outline { background: transparent; color: #ffffff; border: 1px solid rgba(201, 251, 239, 0.45); }
+      .btn-light-outline:hover { background: var(--green-mid); border-color: var(--green-light); transform: translateY(-2px); }
+
+      .mega-dropdown {
+        display: none;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: calc(100% + 12px);
+        background: var(--ivory);
+        border: 1px solid var(--border);
+        border-radius: 26px;
+        padding: 24px;
+        box-shadow: 0 24px 60px rgba(0, 46, 39, 0.16);
+      }
+      .mega-dropdown.is-open { display: block; }
+      @media (max-width: 1023px) { .mega-dropdown.is-open { display: none; } }
+      .mega-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        gap: 24px;
+        align-items: stretch;
+      }
+      .mega-top-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 0 0 14px 8px;
+      }
+      .mega-label {
+        display: block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--coral-text);
+        margin: 0;
+      }
+      .mega-sublink {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--green);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+      .mega-sublink:hover { color: var(--coral-text); }
+      .niche-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px 12px;
+      }
+      .niche-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: 14px;
+        color: var(--ink);
+        min-width: 0;
+        transition: background-color 180ms ease, color 180ms ease;
+      }
+      .niche-row:hover,
+      .niche-row.is-current {
+        background: var(--green);
+        color: var(--ivory);
+      }
+      .niche-num {
+        width: 26px;
+        height: 26px;
+        border-radius: 9999px;
+        background: var(--coral-tint);
+        color: var(--coral-tint-ink);
+        font-size: 0.75rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-top: 2px;
+        transition: background-color 180ms ease, color 180ms ease;
+      }
+      .niche-num.is-green {
+        background: var(--green-tint);
+        color: var(--green);
+      }
+      @media (min-width: 1024px) { .niche-num { width: 28px; height: 28px; } }
+      .niche-row:hover .niche-num,
+      .niche-row.is-current .niche-num {
+        background: var(--coral);
+        color: var(--coral-ink);
+      }
+      .niche-copy {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        flex: 1;
+      }
+      .niche-name {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--green);
+        line-height: 1.3;
+        overflow-wrap: break-word;
+        transition: color 180ms ease;
+      }
+      .niche-desc {
+        font-size: 0.78rem;
+        color: var(--muted);
+        line-height: 1.35;
+        overflow-wrap: break-word;
+        transition: color 180ms ease;
+      }
+      .niche-row:hover .niche-name,
+      .niche-row.is-current .niche-name { color: var(--ivory); }
+      .niche-row:hover .niche-desc,
+      .niche-row.is-current .niche-desc { color: var(--green-light); }
+      .mega-feature {
+        background: var(--green);
+        color: #ffffff;
+        border-radius: 18px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .mega-feature-kicker {
+        font-size: 0.7rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.09em;
+        color: var(--coral);
+        display: block;
+        margin-bottom: 8px;
+      }
+      .mega-feature h3 {
+        font-family: var(--font-display);
+        font-size: 1.4rem;
+        line-height: 1.25;
+        color: #ffffff;
+        margin: 0 0 10px;
+      }
+      .mega-feature p {
+        font-size: 0.84rem;
+        color: var(--green-light);
+        margin: 0;
+      }
+
+      .mobile-panel {
+        display: none;
+        width: 100%;
+        max-width: 100%;
+        margin-top: 10px;
+        background: var(--ivory);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 12px;
+        box-shadow: 0 20px 50px rgba(0, 46, 39, 0.16);
+        max-height: calc(100dvh - 84px);
+        overflow-y: auto;
+        overflow-x: hidden;
+      }
+      .mobile-panel.is-open { display: block; }
+      @media (min-width: 1024px) { .mobile-panel.is-open { display: none; } }
+      .mobile-stack { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+      .mobile-link {
+        display: block;
+        padding: 10px 14px;
+        border-radius: 12px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--green);
+      }
+      .mobile-link:hover { background: var(--green-tint); }
+      .mobile-expand-box {
+        border: 1px solid rgba(255, 109, 83, 0.45);
+        background: var(--coral-tint);
+        border-radius: 14px;
+        overflow: hidden;
+      }
+      .mobile-expand-box.is-services {
+        border-color: rgba(192, 200, 197, 0.9);
+        background: var(--green-tint);
+      }
+      .mobile-expand-btn {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 11px 14px;
+        border: 0;
+        background: transparent;
+        font-family: var(--font-body);
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--coral-tint-ink);
+        cursor: pointer;
+      }
+      .mobile-expand-box.is-services .mobile-expand-btn { color: var(--green); }
+      .mobile-niche-list {
+        display: none;
+        background: var(--ivory);
+        border-top: 1px solid rgba(255, 109, 83, 0.28);
+        padding: 8px;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .mobile-expand-box.is-services .mobile-niche-list {
+        border-top-color: rgba(192, 200, 197, 0.7);
+      }
+      .mobile-niche-list.is-open { display: flex; }
+      .mobile-cta-wrap {
+        padding-top: 10px;
+        margin-top: 4px;
+        border-top: 1px solid rgba(192, 200, 197, 0.6);
+      }
+
+      .micro-label {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--coral-text);
+        margin-bottom: 8px;
+      }
+      @media (min-width: 768px) { .micro-label { font-size: 0.75rem; margin-bottom: 10px; } }
+
+      .hero {
+        padding: 36px 0 48px;
+        background: linear-gradient(135deg, var(--ivory) 0%, rgba(255, 237, 233, 0.45) 55%, rgba(234, 243, 239, 0.65) 100%);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.65);
+      }
+      @media (min-width: 768px) { .hero { padding: 88px 0 96px; } }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        align-items: center;
+      }
+      @media (min-width: 960px) {
+        .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr); gap: 48px; }
+      }
+      .hero h1 {
+        font-family: var(--font-display);
+        font-size: clamp(1.85rem, 7.6vw, 2.5rem);
+        line-height: 1.12;
+        letter-spacing: -0.02em;
+        color: var(--green);
+        margin: 0 0 14px;
+        overflow-wrap: break-word;
+        text-wrap: balance;
+      }
+      @media (min-width: 768px) {
+        .hero h1 { font-size: clamp(2.5rem, 4.8vw, 4rem); line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 20px; }
+      }
+      .hero-intro {
+        font-size: 0.95rem;
+        color: var(--muted);
+        max-width: 62ch;
+        margin: 0 0 22px;
+      }
+      @media (min-width: 768px) { .hero-intro { font-size: 1.05rem; margin: 0 0 28px; } }
+      .hero-actions { display: flex; flex-direction: column; gap: 10px; }
+      .hero-actions .btn { width: 100%; }
+      @media (min-width: 640px) {
+        .hero-actions { flex-direction: row; flex-wrap: wrap; gap: 12px; }
+        .hero-actions .btn { width: auto; }
+      }
+      .hero-card {
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 20px;
+        min-width: 0;
+        box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05);
+      }
+      @media (min-width: 768px) { .hero-card { border-radius: 24px; padding: 28px; } }
+      .hero-card-title { font-family: var(--font-display); font-size: 1.2rem; color: var(--green); margin: 0 0 12px; }
+      @media (min-width: 768px) { .hero-card-title { font-size: 1.35rem; margin: 0 0 14px; } }
+      .checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+      @media (min-width: 768px) { .checklist { gap: 12px; } }
+      .checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.88rem; color: var(--muted); min-width: 0; }
+      @media (min-width: 768px) { .checklist li { font-size: 0.92rem; } }
+      .check-dot {
+        flex-shrink: 0;
+        width: 22px;
+        height: 22px;
+        border-radius: 9999px;
+        background: var(--green-tint);
+        color: var(--green);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.78rem;
+        font-weight: 700;
+        margin-top: 2px;
+      }
+
+      section { padding: 44px 0; }
+      @media (min-width: 768px) { section { padding: 84px 0; } }
+      .band-low {
+        background: var(--surface-low);
+        border-top: 1px solid rgba(192, 200, 197, 0.55);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.55);
+      }
+      .section-head { max-width: 680px; margin-bottom: 24px; }
+      @media (min-width: 768px) { .section-head { margin-bottom: 36px; } }
+      .section-head h2 {
+        font-family: var(--font-display);
+        font-size: clamp(1.48rem, 6vw, 2rem);
+        line-height: 1.18;
+        letter-spacing: -0.02em;
+        color: var(--green);
+        margin: 0 0 10px;
+        overflow-wrap: break-word;
+        text-wrap: balance;
+      }
+      @media (min-width: 768px) {
+        .section-head h2 { font-size: clamp(1.9rem, 3.2vw, 2.75rem); line-height: 1.15; margin: 0 0 12px; }
+      }
+      .section-head p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+      @media (min-width: 768px) { .section-head p { font-size: 0.98rem; } }
+
+      .grid-3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      @media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
+
+      .grid-2-3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      @media (min-width: 680px) { .grid-2-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+      @media (min-width: 1024px) { .grid-2-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
+
+      .grid-4 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      @media (min-width: 640px) { .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+      @media (min-width: 1024px) { .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
+
+      .card {
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        height: 100%;
+        min-width: 0;
+        transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+      }
+      @media (min-width: 768px) { .card { border-radius: 22px; padding: 26px; gap: 12px; } }
+      .card:hover { transform: translateY(-3px); border-color: rgba(0, 46, 39, 0.35); box-shadow: 0 10px 24px rgba(0, 46, 39, 0.06); }
+      .card h3 { font-family: var(--font-display); font-size: 1.18rem; line-height: 1.25; color: var(--green); margin: 0; overflow-wrap: break-word; }
+      @media (min-width: 768px) { .card h3 { font-size: 1.3rem; } }
+      .card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+      @media (min-width: 768px) { .card p { font-size: 0.93rem; } }
+      .badge-num {
+        width: 38px;
+        height: 38px;
+        border-radius: 9999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.82rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        flex-shrink: 0;
+      }
+      @media (min-width: 768px) { .badge-num { width: 40px; height: 40px; font-size: 0.85rem; } }
+      .tone-coral { background: var(--coral-tint); color: var(--coral-tint-ink); }
+      .tone-green { background: var(--green-tint); color: var(--green); }
+
+      .pricing-box {
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        align-items: center;
+        box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05);
+      }
+      @media (min-width: 640px) { .pricing-box { padding: 28px; border-radius: 26px; gap: 24px; } }
+      @media (min-width: 860px) {
+        .pricing-box { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); padding: 44px; border-radius: 28px; gap: 40px; }
+      }
+      .price-figure {
+        font-family: var(--font-display);
+        font-size: clamp(1.6rem, 6.8vw, 2.2rem);
+        font-weight: 700;
+        color: var(--green);
+        line-height: 1.12;
+        margin: 0 0 10px;
+        font-variant-numeric: tabular-nums;
+        overflow-wrap: break-word;
+      }
+      @media (min-width: 768px) { .price-figure { font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.1; } }
+      .price-panel {
+        background: var(--green-tint);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        min-width: 0;
+      }
+      @media (min-width: 768px) { .price-panel { border-radius: 20px; padding: 24px; gap: 16px; } }
+      .rate-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .rate-row {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid rgba(192, 200, 197, 0.65);
+        font-size: 0.88rem;
+      }
+      .rate-row:last-child { border-bottom: 0; padding-bottom: 0; }
+      .rate-label { color: var(--muted); }
+      .rate-val { font-weight: 600; color: var(--green); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+      .faq-list { max-width: 820px; display: flex; flex-direction: column; gap: 12px; }
+      @media (min-width: 768px) { .faq-list { gap: 14px; } }
+      .faq-item { background: var(--surface-card); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; min-width: 0; }
+      @media (min-width: 768px) { .faq-item { border-radius: 18px; padding: 20px 24px; } }
+      .faq-item summary {
+        list-style: none;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 0.94rem;
+        color: var(--green);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      @media (min-width: 768px) { .faq-item summary { font-size: 1.02rem; gap: 16px; } }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-plus { color: var(--coral-text); font-size: 1.35rem; line-height: 1; transition: transform 180ms ease; flex-shrink: 0; }
+      .faq-item[open] .faq-plus { transform: rotate(45deg); }
+      .faq-item p { margin: 12px 0 0; color: var(--muted); font-size: 0.89rem; }
+      @media (min-width: 768px) { .faq-item p { margin: 14px 0 0; font-size: 0.94rem; } }
+
+      .cta-banner {
+        background: var(--green);
+        color: #ffffff;
+        border-radius: 22px;
+        padding: 26px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      @media (min-width: 640px) { .cta-banner { padding: 34px 28px; border-radius: 26px; } }
+      @media (min-width: 860px) {
+        .cta-banner { flex-direction: row; align-items: center; justify-content: space-between; padding: 48px; border-radius: 28px; gap: 24px; }
+      }
+      .cta-banner h2 { font-family: var(--font-display); font-size: clamp(1.45rem, 5.8vw, 1.95rem); line-height: 1.2; margin: 0 0 8px; color: #ffffff; overflow-wrap: break-word; }
+      @media (min-width: 768px) { .cta-banner h2 { font-size: clamp(1.65rem, 3vw, 2.35rem); line-height: 1.18; margin: 0 0 10px; } }
+      .cta-banner p { margin: 0; color: var(--green-light); max-width: 56ch; font-size: 0.92rem; }
+      @media (min-width: 768px) { .cta-banner p { font-size: 0.96rem; } }
+      .cta-actions { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+      .cta-actions .btn { width: 100%; }
+      @media (min-width: 640px) {
+        .cta-actions { flex-direction: row; flex-wrap: wrap; gap: 12px; width: auto; flex-shrink: 0; }
+        .cta-actions .btn { width: auto; }
+      }
+
+      .site-footer { background: var(--green); color: #ffffff; padding: 40px 0 32px; margin-top: 16px; }
+      @media (min-width: 768px) { .site-footer { padding: 52px 0 40px; margin-top: 24px; } }
+      .footer-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding-bottom: 28px; border-bottom: 1px solid var(--green-mid); }
+      @media (min-width: 768px) { .footer-top { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); gap: 28px; padding-bottom: 32px; } }
+      .footer-title { font-family: var(--font-display); font-size: 1.3rem; margin: 0 0 8px; }
+      .footer-muted { color: var(--green-light); font-size: 0.88rem; margin: 0; }
+      @media (min-width: 768px) { .footer-title { font-size: 1.35rem; } .footer-muted { font-size: 0.9rem; } }
+      .footer-col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+      .footer-col-label { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); margin-bottom: 4px; }
+      .footer-col a { font-size: 0.9rem; color: #ffffff; width: fit-content; max-width: 100%; overflow-wrap: anywhere; }
+      .footer-col a:hover { color: var(--coral); }
+      .footer-bottom { padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 0.82rem; color: var(--green-light); }
+      @media (min-width: 768px) { .footer-bottom { padding-top: 24px; font-size: 0.84rem; gap: 12px; } }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-shell" id="pill-nav-shell">
+        <div class="pill-bar">
+          <a href="/" class="brand">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span>Emad Khan</span>
+          </a>
+
+          <nav class="pill-nav" aria-label="Primary navigation">
+            <a href="/" class="pill-link">Home</a>
+            <button
+              type="button"
+              id="services-trigger"
+              class="pill-link is-active-tab"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="services-dropdown"
+            >
+              <span>Services</span>
+              <svg class="pill-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              id="websites-for-trigger"
+              class="pill-link is-coral-soft"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="websites-for-dropdown"
+            >
+              <span>Websites for</span>
+              <svg class="pill-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <a href="/#work" class="pill-link">Projects</a>
+            <a href="/#contact" class="pill-link">Contact</a>
+          </nav>
+
+          <div class="nav-actions">
+            <a href="/#contact" class="btn btn-coral nav-cta-desktop">Start a Project</a>
+            <button
+              type="button"
+              id="mobile-menu-trigger"
+              class="mobile-menu-btn"
+              aria-label="Toggle navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-nav-panel"
+            >
+              <svg id="mobile-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <svg id="mobile-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:none;">
+                <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="services-dropdown" class="mega-dropdown" role="region" aria-label="Development services and hiring">
+          <div class="mega-grid">
+            <div>
+              <div class="mega-top-row">
+                <span class="mega-label">DEVELOPMENT SERVICES &amp; HIRING</span>
+                <a href="/#services" class="mega-sublink">Overview on homepage</a>
+              </div>
+              <div class="niche-grid">
+              <a href="/hire-react-developer" class="niche-row">
+                <span class="niche-num is-green">1</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire React Developer</span>
+                  <span class="niche-desc">custom React web apps and UI</span>
+                </span>
+              </a>
+              <a href="/hire-remote-react-developer" class="niche-row">
+                <span class="niche-num is-green">2</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire Remote React Developer</span>
+                  <span class="niche-desc">async remote product builds</span>
+                </span>
+              </a>
+              <a href="/remote-frontend-developer" class="niche-row">
+                <span class="niche-num is-green">3</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Remote Frontend Developer</span>
+                  <span class="niche-desc">responsive websites and UI polish</span>
+                </span>
+              </a>
+              <a href="/frontend-developer-in-karachi" class="niche-row">
+                <span class="niche-num is-green">4</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Frontend Developer in Karachi</span>
+                  <span class="niche-desc">local and worldwide web builds</span>
+                </span>
+              </a>
+              <a href="/react-dashboard-development" class="niche-row">
+                <span class="niche-num is-green">5</span>
+                <span class="niche-copy">
+                  <span class="niche-name">React Dashboard Development</span>
+                  <span class="niche-desc">admin panels from $420</span>
+                </span>
+              </a>
+              <a href="/landing-page-design" class="niche-row">
+                <span class="niche-num is-green">6</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Landing Page Design</span>
+                  <span class="niche-desc">focused pages from $100</span>
+                </span>
+              </a>
+              <a href="/website-redesign" class="niche-row">
+                <span class="niche-num is-green">7</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Website Redesign</span>
+                  <span class="niche-desc">modernize your site from $150</span>
+                </span>
+              </a>
+              <a href="/business-website-development" class="niche-row">
+                <span class="niche-num is-green">8</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Business Website Development</span>
+                  <span class="niche-desc">multi-page sites from $200</span>
+                </span>
+              </a>
+              <a href="/remote-web-developer-for-startups" class="niche-row is-current" aria-current="page">
+                <span class="niche-num is-green">9</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Remote Web Developer for Startups</span>
+                  <span class="niche-desc">fast MVP and launch websites</span>
+                </span>
+              </a>
+              <a href="/hire-remote-developer-in-pakistan" class="niche-row">
+                <span class="niche-num is-green">10</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire Remote Developer in Pakistan</span>
+                  <span class="niche-desc">direct collaboration from $15/hr</span>
+                </span>
+              </a>
+              </div>
+            </div>
+            <div class="mega-feature">
+              <div>
+                <span class="mega-feature-kicker">Direct &amp; Remote</span>
+                <h3>Have a project or role in mind?</h3>
+                <p>Fixed-scope websites from $100, React dashboards from $420, or remote hourly support at $15/hr.</p>
+              </div>
+              <a href="/#contact" class="btn btn-coral" style="width: 100%;">Start a Project</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="websites-for-dropdown" class="mega-dropdown" role="region" aria-label="Websites for every business">
+          <div class="mega-grid">
+            <div>
+              <div class="mega-top-row">
+                <span class="mega-label">WEBSITES FOR EVERY BUSINESS</span>
+              </div>
+              <div class="niche-grid">
+              <a href="/websites-for-dentists" class="niche-row">
+                <span class="niche-num">1</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Dentists</span>
+                  <span class="niche-desc">online appointment booking</span>
+                </span>
+              </a>
+              <a href="/websites-for-clinics" class="niche-row">
+                <span class="niche-num">2</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Clinics</span>
+                  <span class="niche-desc">doctor profiles and booking</span>
+                </span>
+              </a>
+              <a href="/websites-for-real-estate-agents" class="niche-row">
+                <span class="niche-num">3</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Real Estate Agents</span>
+                  <span class="niche-desc">property listings and search</span>
+                </span>
+              </a>
+              <a href="/websites-for-law-firms" class="niche-row">
+                <span class="niche-num">4</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Law Firms</span>
+                  <span class="niche-desc">practice areas and consultation</span>
+                </span>
+              </a>
+              <a href="/websites-for-restaurants" class="niche-row">
+                <span class="niche-num">5</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Restaurants</span>
+                  <span class="niche-desc">menu and reservations</span>
+                </span>
+              </a>
+              <a href="/websites-for-salons-and-spas" class="niche-row">
+                <span class="niche-num">6</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Salons &amp; Spas</span>
+                  <span class="niche-desc">services and booking</span>
+                </span>
+              </a>
+              <a href="/websites-for-coffee-shops" class="niche-row">
+                <span class="niche-num">7</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Coffee Shops</span>
+                  <span class="niche-desc">menu, location and orders</span>
+                </span>
+              </a>
+              <a href="/websites-for-gyms-and-fitness-coaches" class="niche-row">
+                <span class="niche-num">8</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Gyms &amp; Fitness Coaches</span>
+                  <span class="niche-desc">memberships and class schedules</span>
+                </span>
+              </a>
+              <a href="/websites-for-photographers" class="niche-row">
+                <span class="niche-num">9</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Photographers</span>
+                  <span class="niche-desc">galleries and packages</span>
+                </span>
+              </a>
+              <a href="/websites-for-plumbers-and-hvac-companies" class="niche-row">
+                <span class="niche-num">10</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Plumbers &amp; HVAC Companies</span>
+                  <span class="niche-desc">emergency calls and quotes</span>
+                </span>
+              </a>
+              </div>
+            </div>
+            <div class="mega-feature">
+              <div>
+                <span class="mega-feature-kicker">Custom Scope</span>
+                <h3>Not sure? Tell me about your business</h3>
+                <p>Share your goals, pages, and timeline — I’ll reply with a clear plan and honest quote for your website.</p>
+              </div>
+              <a href="/#contact" class="btn btn-coral" style="width: 100%;">Start a Project</a>
+            </div>
+          </div>
+        </div>
+
+        <nav id="mobile-nav-panel" class="mobile-panel" aria-label="Mobile navigation">
+          <div class="mobile-stack">
+            <a href="/" class="mobile-link">Home</a>
+            <div class="mobile-expand-box is-services">
+              <button
+                type="button"
+                id="mobile-services-trigger"
+                class="mobile-expand-btn"
+                aria-expanded="false"
+                aria-controls="mobile-services-list"
+              >
+                <span>Services</span>
+                <svg class="pill-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div id="mobile-services-list" class="mobile-niche-list">
+                <span class="mega-label" style="margin: 4px 8px 6px;">DEVELOPMENT SERVICES &amp; HIRING</span>
+              <a href="/hire-react-developer" class="niche-row">
+                <span class="niche-num is-green">1</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire React Developer</span>
+                  <span class="niche-desc">custom React web apps and UI</span>
+                </span>
+              </a>
+              <a href="/hire-remote-react-developer" class="niche-row">
+                <span class="niche-num is-green">2</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire Remote React Developer</span>
+                  <span class="niche-desc">async remote product builds</span>
+                </span>
+              </a>
+              <a href="/remote-frontend-developer" class="niche-row">
+                <span class="niche-num is-green">3</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Remote Frontend Developer</span>
+                  <span class="niche-desc">responsive websites and UI polish</span>
+                </span>
+              </a>
+              <a href="/frontend-developer-in-karachi" class="niche-row">
+                <span class="niche-num is-green">4</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Frontend Developer in Karachi</span>
+                  <span class="niche-desc">local and worldwide web builds</span>
+                </span>
+              </a>
+              <a href="/react-dashboard-development" class="niche-row">
+                <span class="niche-num is-green">5</span>
+                <span class="niche-copy">
+                  <span class="niche-name">React Dashboard Development</span>
+                  <span class="niche-desc">admin panels from $420</span>
+                </span>
+              </a>
+              <a href="/landing-page-design" class="niche-row">
+                <span class="niche-num is-green">6</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Landing Page Design</span>
+                  <span class="niche-desc">focused pages from $100</span>
+                </span>
+              </a>
+              <a href="/website-redesign" class="niche-row">
+                <span class="niche-num is-green">7</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Website Redesign</span>
+                  <span class="niche-desc">modernize your site from $150</span>
+                </span>
+              </a>
+              <a href="/business-website-development" class="niche-row">
+                <span class="niche-num is-green">8</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Business Website Development</span>
+                  <span class="niche-desc">multi-page sites from $200</span>
+                </span>
+              </a>
+              <a href="/remote-web-developer-for-startups" class="niche-row is-current" aria-current="page">
+                <span class="niche-num is-green">9</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Remote Web Developer for Startups</span>
+                  <span class="niche-desc">fast MVP and launch websites</span>
+                </span>
+              </a>
+              <a href="/hire-remote-developer-in-pakistan" class="niche-row">
+                <span class="niche-num is-green">10</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Hire Remote Developer in Pakistan</span>
+                  <span class="niche-desc">direct collaboration from $15/hr</span>
+                </span>
+              </a>
+              </div>
+            </div>
+            <div class="mobile-expand-box">
+              <button
+                type="button"
+                id="mobile-niches-trigger"
+                class="mobile-expand-btn"
+                aria-expanded="false"
+                aria-controls="mobile-niches-list"
+              >
+                <span>Websites for</span>
+                <svg class="pill-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5.5 7.75L10 12.25L14.5 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div id="mobile-niches-list" class="mobile-niche-list">
+                <span class="mega-label" style="margin: 4px 8px 6px;">WEBSITES FOR EVERY BUSINESS</span>
+              <a href="/websites-for-dentists" class="niche-row">
+                <span class="niche-num">1</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Dentists</span>
+                  <span class="niche-desc">online appointment booking</span>
+                </span>
+              </a>
+              <a href="/websites-for-clinics" class="niche-row">
+                <span class="niche-num">2</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Clinics</span>
+                  <span class="niche-desc">doctor profiles and booking</span>
+                </span>
+              </a>
+              <a href="/websites-for-real-estate-agents" class="niche-row">
+                <span class="niche-num">3</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Real Estate Agents</span>
+                  <span class="niche-desc">property listings and search</span>
+                </span>
+              </a>
+              <a href="/websites-for-law-firms" class="niche-row">
+                <span class="niche-num">4</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Law Firms</span>
+                  <span class="niche-desc">practice areas and consultation</span>
+                </span>
+              </a>
+              <a href="/websites-for-restaurants" class="niche-row">
+                <span class="niche-num">5</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Restaurants</span>
+                  <span class="niche-desc">menu and reservations</span>
+                </span>
+              </a>
+              <a href="/websites-for-salons-and-spas" class="niche-row">
+                <span class="niche-num">6</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Salons &amp; Spas</span>
+                  <span class="niche-desc">services and booking</span>
+                </span>
+              </a>
+              <a href="/websites-for-coffee-shops" class="niche-row">
+                <span class="niche-num">7</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Coffee Shops</span>
+                  <span class="niche-desc">menu, location and orders</span>
+                </span>
+              </a>
+              <a href="/websites-for-gyms-and-fitness-coaches" class="niche-row">
+                <span class="niche-num">8</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Gyms &amp; Fitness Coaches</span>
+                  <span class="niche-desc">memberships and class schedules</span>
+                </span>
+              </a>
+              <a href="/websites-for-photographers" class="niche-row">
+                <span class="niche-num">9</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Photographers</span>
+                  <span class="niche-desc">galleries and packages</span>
+                </span>
+              </a>
+              <a href="/websites-for-plumbers-and-hvac-companies" class="niche-row">
+                <span class="niche-num">10</span>
+                <span class="niche-copy">
+                  <span class="niche-name">Plumbers &amp; HVAC Companies</span>
+                  <span class="niche-desc">emergency calls and quotes</span>
+                </span>
+              </a>
+              </div>
+            </div>
+            <a href="/#work" class="mobile-link">Projects</a>
+            <a href="/#contact" class="mobile-link">Contact</a>
+            <div class="mobile-cta-wrap">
+              <a href="/#contact" class="btn btn-coral" style="width: 100%;">Start a Project</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="micro-label">Startup MVPs &amp; Launch Sites</span>
+            <h1>Remote Web Developer for Startups</h1>
+            <p class="hero-intro">I'm Emad Khan, a remote web developer for startups based in Karachi—designing and developing clean launch pages, marketing sites, and React MVP frontends so lean teams can ship fast without burning runway on heavy agency retainers.</p>
+            <div class="hero-actions">
+              <a href="/#contact" class="btn btn-primary">Scope Your Startup Build</a>
+              <a href="#skills" class="btn btn-outline">See Services &amp; Scope</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Key highlights">
+            <h2 class="hero-card-title">Built for lean startup speed</h2>
+            <ul class="checklist">
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Ship launch landing pages in 3 days to validate positioning</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Build React MVP web apps and dashboards with clean component code</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Connect cleanly to your backend REST APIs or Node.js + MongoDB</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Async updates, Git PRs, and transparent fixed or $15/hr pricing</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">How I Help Early-Stage Teams</span>
+            <h2>Flexible web execution from pre-launch to v1.</h2>
+            <p>Startups need clean, adaptable code that gets in front of real users quickly and stays easy to iterate on.</p>
+          </div>
+
+          <div class="grid-2-3">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Launch &amp; Waitlist Pages</h3>
+              <p>Focused pages built in 3 days to explain your product clearly and collect early signups or demo calls.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>React MVP Frontends</h3>
+              <p>Interactive web app views, onboarding flows, and role-based dashboards connected to your APIs.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Product Marketing Sites</h3>
+              <p>Multi-page websites covering product features, pricing tiers, FAQs, and documentation links.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Rapid UI Iteration</h3>
+              <p>Shipping layout improvements, new landing experiments, and responsive fixes cleanly as feedback rolls in.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">05</span>
+              <h3>Node.js &amp; Firebase Wiring</h3>
+              <p>Full-stack support with Node.js, Express, MongoDB, or Firebase when your prototype needs quick persistence.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">06</span>
+              <h3>Clean Handoff to Future Hires</h3>
+              <p>Readable React and Tailwind CSS structure so future engineers can extend the codebase effortlessly.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="why-hire-me" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Why Founders Work With Me</span>
+            <h2>High craft at early-stage friendly rates.</h2>
+            <p>Work directly with a developer who understands both design clarity and clean frontend architecture.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <span class="badge-num tone-green">01</span>
+              <h3>Runway-Friendly Pricing</h3>
+              <p>Fixed scopes starting at $100 for launch pages and $420 for React dashboards, plus $15/hr hourly flexibility as priorities shift.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">02</span>
+              <h3>Design + Engineering Combined</h3>
+              <p>No waiting weeks for separate design handoffs—I shape clean interfaces and ship working React code in one loop.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">03</span>
+              <h3>Zero Fluff, Real Velocity</h3>
+              <p>Frequent staging previews let founders test pages on real phones and adjust copy before launch day.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <div class="container">
+          <div class="pricing-box">
+            <div>
+              <span class="micro-label">Transparent Pricing</span>
+              <h2 class="price-figure">Startup Builds from $100 · $15/hr</h2>
+              <p style="margin: 0 0 18px; color: var(--muted);">Pick a fixed launch scope or flexible remote hourly support tailored to your current stage.</p>
+              <ul class="checklist">
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Launch Landing Page from $100 (3 days)</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Startup Marketing Website from $200 (7 days)</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>React MVP Dashboard from $420 (14 days)</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Ongoing remote frontend support at $15/hr</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="price-panel">
+              <span class="micro-label" style="margin-bottom: 0;">Startup Rate Guide</span>
+              <ul class="rate-list">
+                <li class="rate-row">
+                  <span class="rate-label">Launch Landing Page</span>
+                  <span class="rate-val">from $100 · 3 days</span>
+                </li>
+                <li class="rate-row">
+                  <span class="rate-label">Marketing Website</span>
+                  <span class="rate-val">from $200 · 7 days</span>
+                </li>
+                <li class="rate-row">
+                  <span class="rate-label">React MVP Dashboard</span>
+                  <span class="rate-val">from $420 · 14 days</span>
+                </li>
+                <li class="rate-row">
+                  <span class="rate-label">Flexible Hourly</span>
+                  <span class="rate-val">$15 / hr</span>
+                </li>
+              </ul>
+              <a href="/#contact" class="btn btn-primary" style="width: 100%;">Discuss Your Startup Scope</a>
+              <a href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%;">View Profile on Upwork</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">How I Work</span>
+            <h2>Four clear steps from brief to launch.</h2>
+            <p>Fast, structured iterations built for startup timelines.</p>
+          </div>
+
+          <div class="grid-4">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Discover</h3>
+              <p>We cut scope down to what matters most for your upcoming launch, demo, or user test.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Design</h3>
+              <p>I lock in clean product hierarchy, responsive screens, and clear signup or app workflows.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Develop</h3>
+              <p>Built iteratively in React or lean HTML/CSS with live preview links pushed regularly.</p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Launch</h3>
+              <p>Verified on mobile and desktop, deployed cleanly, and handed over in your Git repository.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">FAQ</span>
+            <h2>Common questions before we start.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>Can you build both our startup marketing site and our React web app UI?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>Yes. Many early-stage founders use one consistent visual system across both their public landing site and their logged-in React app or dashboard.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How fast can you ship a waitlist or launch page?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>A focused startup landing page takes around 3 days starting from $100 once we align on your headline, key value points, and signup flow.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can you work inside our existing GitHub repo and pull-request workflow?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>Yes. I am comfortable working directly with Git branches, clean commits, and reviewable pull requests alongside your backend engineers.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding-top: 16px;">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <h2>Shipping a startup website or React MVP?</h2>
+              <p>Send your brief or product link for an honest scope and timeline — or start securely on Upwork.</p>
+            </div>
+            <div class="cta-actions">
+              <a href="/#contact" class="btn btn-light-outline">Contact Me</a>
+              <a href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e" target="_blank" rel="noopener noreferrer" class="btn btn-coral">Hire me on Upwork</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <p class="footer-title">Emad Khan</p>
+            <p class="footer-muted">
+              Frontend &amp; React developer based in Karachi, Pakistan —
+              building business websites, web apps, and dashboards for clients
+              worldwide.
+            </p>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Portfolio</span>
+            <a href="/">Home</a>
+            <a href="/#work">Selected Work</a>
+            <a href="/#services">Services</a>
+            <a href="/#contact">Contact</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Direct</span>
+            <a href="mailto:emadkhan.yousufzai@gmail.com">emadkhan.yousufzai@gmail.com</a>
+            <a href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e" target="_blank" rel="noopener noreferrer">Upwork Profile</a>
+            <a href="https://www.linkedin.com/in/emaddkhan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/emaddkhan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Emad Khan. All rights reserved.</span>
+          <span>Remote Web Developer for Startups</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var shell = document.getElementById("pill-nav-shell");
+        var servicesBtn = document.getElementById("services-trigger");
+        var servicesMenu = document.getElementById("services-dropdown");
+        var websitesBtn = document.getElementById("websites-for-trigger");
+        var websitesMenu = document.getElementById("websites-for-dropdown");
+        var mobileTrigger = document.getElementById("mobile-menu-trigger");
+        var mobilePanel = document.getElementById("mobile-nav-panel");
+        var mobileIconOpen = document.getElementById("mobile-icon-open");
+        var mobileIconClose = document.getElementById("mobile-icon-close");
+        var mobileServicesBtn = document.getElementById("mobile-services-trigger");
+        var mobileServicesList = document.getElementById("mobile-services-list");
+        var mobileNichesBtn = document.getElementById("mobile-niches-trigger");
+        var mobileNichesList = document.getElementById("mobile-niches-list");
+
+        function setDesktopMenu(which) {
+          var sOpen = which === "services";
+          var wOpen = which === "websites";
+          if (servicesBtn && servicesMenu) {
+            servicesBtn.setAttribute("aria-expanded", sOpen ? "true" : "false");
+            servicesMenu.classList.toggle("is-open", sOpen);
+          }
+          if (websitesBtn && websitesMenu) {
+            websitesBtn.setAttribute("aria-expanded", wOpen ? "true" : "false");
+            websitesMenu.classList.toggle("is-open", wOpen);
+          }
+        }
+
+        function setMobile(open) {
+          if (!mobileTrigger || !mobilePanel) return;
+          mobileTrigger.setAttribute("aria-expanded", open ? "true" : "false");
+          mobilePanel.classList.toggle("is-open", open);
+          if (mobileIconOpen) mobileIconOpen.style.display = open ? "none" : "block";
+          if (mobileIconClose) mobileIconClose.style.display = open ? "block" : "none";
+        }
+
+        function setMobileSection(which) {
+          var sOpen = which === "services";
+          var wOpen = which === "websites";
+          if (mobileServicesBtn && mobileServicesList) {
+            mobileServicesBtn.setAttribute("aria-expanded", sOpen ? "true" : "false");
+            mobileServicesList.classList.toggle("is-open", sOpen);
+          }
+          if (mobileNichesBtn && mobileNichesList) {
+            mobileNichesBtn.setAttribute("aria-expanded", wOpen ? "true" : "false");
+            mobileNichesList.classList.toggle("is-open", wOpen);
+          }
+        }
+
+        if (servicesBtn && servicesMenu) {
+          servicesBtn.addEventListener("click", function () {
+            var isOpen = servicesMenu.classList.contains("is-open");
+            setDesktopMenu(isOpen ? null : "services");
+          });
+          servicesMenu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () { setDesktopMenu(null); });
+          });
+        }
+
+        if (websitesBtn && websitesMenu) {
+          websitesBtn.addEventListener("click", function () {
+            var isOpen = websitesMenu.classList.contains("is-open");
+            setDesktopMenu(isOpen ? null : "websites");
+          });
+          websitesMenu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () { setDesktopMenu(null); });
+          });
+        }
+
+        if (mobileTrigger && mobilePanel) {
+          mobileTrigger.addEventListener("click", function () {
+            setMobile(!mobilePanel.classList.contains("is-open"));
+          });
+          mobilePanel.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () { setMobile(false); });
+          });
+        }
+
+        if (mobileServicesBtn && mobileServicesList) {
+          mobileServicesBtn.addEventListener("click", function () {
+            var isOpen = mobileServicesList.classList.contains("is-open");
+            setMobileSection(isOpen ? null : "services");
+          });
+        }
+
+        if (mobileNichesBtn && mobileNichesList) {
+          mobileNichesBtn.addEventListener("click", function () {
+            var isOpen = mobileNichesList.classList.contains("is-open");
+            setMobileSection(isOpen ? null : "websites");
+          });
+        }
+
+        document.addEventListener("click", function (event) {
+          if (shell && !shell.contains(event.target)) {
+            setDesktopMenu(null);
+            setMobile(false);
+          }
+        });
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") {
+            if (servicesMenu && servicesMenu.classList.contains("is-open")) {
+              setDesktopMenu(null);
+              if (servicesBtn) servicesBtn.focus();
+            } else if (websitesMenu && websitesMenu.classList.contains("is-open")) {
+              setDesktopMenu(null);
+              if (websitesBtn) websitesBtn.focus();
+            }
+            if (mobilePanel && mobilePanel.classList.contains("is-open")) {
+              setMobile(false);
+              if (mobileTrigger) mobileTrigger.focus();
+            }
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
