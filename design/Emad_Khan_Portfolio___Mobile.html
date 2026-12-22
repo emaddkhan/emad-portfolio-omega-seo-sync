@@ -1,0 +1,546 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emad Khan — Mobile Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="86940c3ecd12f6c7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#002E27',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#14453D',
+        'on-primary-container': '#C9FBEF',
+        'secondary': '#AD321E',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FF6D53',
+        'on-secondary-container': '#3F0300',
+        'coral-tint': '#FFEDE9',
+        'on-coral-tint': '#650900',
+        'green-tint': '#EAF3EF',
+        'on-green-tint': '#002E27',
+        'tertiary': '#421D12',
+        'on-tertiary': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'background': '#FDF9F3',
+        'on-background': '#1C1C18',
+        'surface': '#FDF9F3',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3ED',
+        'surface-container': '#F1EDE7',
+        'surface-container-high': '#EBE8E2',
+        'surface-container-highest': '#E6E2DC',
+        'on-surface': '#1C1C18',
+        'on-surface-variant': '#404846',
+        'outline': '#707976',
+        'outline-variant': '#C0C8C5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['80px', { lineHeight: '84px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,600;0,700;1,600&amp;family=Poppins:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-coral-tint selection:text-on-coral-tint">
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- Sticky Mobile Navigation -->
+    <header class="sticky top-0 z-30 bg-surface/95 border-b border-outline-variant">
+      <div class="px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <span class="w-2.5 h-2.5 rounded-full bg-secondary-container" aria-hidden="true"></span>
+          <span class="font-headline text-headline-sm text-primary" data-design-text-token="headline-sm">Emad Khan</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-2 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Start a Project</span>
+          </a>
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Collapsible Mobile Menu -->
+      <nav id="mobile-menu" aria-label="Mobile navigation" hidden class="px-page-margin pb-gutter-md border-t border-outline-variant bg-surface-container-low flex flex-col gap-gutter-sm pt-gutter-sm">
+        <a href="#work" class="py-1 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Selected Work</a>
+        <a href="#services" class="py-1 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Services</a>
+        <a href="#process" class="py-1 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Process</a>
+        <a href="#packages" class="py-1 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Packages</a>
+        <a href="#faq" class="py-1 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">FAQ</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Mobile Hero -->
+      <section class="bg-gradient-to-br from-surface via-coral-tint/40 to-green-tint/60 px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-surface-container-lowest text-on-green-tint border border-outline-variant">
+          <span class="w-2 h-2 rounded-full bg-secondary-container" aria-hidden="true"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Available for client projects</span>
+        </span>
+
+        <h1 class="font-display text-display-xl-mobile text-primary text-balance" data-design-text-token="display-xl-mobile">
+          Websites &amp; React apps built to win clients.
+        </h1>
+
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          I’m Emad Khan, a frontend &amp; React developer in Karachi building fast websites, web apps, and dashboards for businesses.
+        </p>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Start a Project</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </a>
+          <a href="#work" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center w-full py-3.5 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-label text-label-lg">
+            <span data-design-text-token="label-lg">Explore Selected Work</span>
+          </a>
+        </div>
+
+        <div class="rounded-xl bg-surface-container-lowest p-gutter-sm border border-outline-variant shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7IQenTyP989aylImI52NubhuDwNjHT6dxXTkMOcAEFm5XB2gF5OO9k-5GPRSa0gXZuFcA2srH6sBfn1qfQYzwyIn8EnRyyrdH7zl7SZozyO3vmfJyNyQxgGsyRYwxIHM1WXBd5jPNH9pNPWwrntYkjohUxiLbrF9McSylEz7QBGJUuGRoHlhP7CJjnyEqncGRd7jDO_WU5-NG465igE427NV7mbdJgoxJIT00gvQ4C8EYwZmS" alt="Portrait of Emad Khan, Frontend and React Developer in Karachi" class="w-full h-72 object-cover rounded-lg" data-stitch-original-src="73f1ae2499937ede===../../images/emad_portrait.jpg">
+          <div class="mt-gutter-sm flex items-center justify-between px-gutter-xs pb-gutter-xs">
+            <div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Emad Khan</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Frontend &amp; React Engineer</p>
+            </div>
+            <span class="px-gutter-sm py-1 rounded-full bg-coral-tint text-on-coral-tint font-label text-label-md" data-design-text-token="label-md">Karachi</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- What I Build Strip -->
+      <section class="border-y border-outline-variant bg-surface-container-low px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+        <p class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">Built for growing businesses</p>
+        <div class="flex flex-wrap gap-gutter-sm">
+          <span class="px-gutter-md py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant font-label text-label-md text-primary" data-design-text-token="label-md">Marketing Websites</span>
+          <span class="px-gutter-md py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant font-label text-label-md text-primary" data-design-text-token="label-md">React Web Apps</span>
+          <span class="px-gutter-md py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant font-label text-label-md text-primary" data-design-text-token="label-md">Client Dashboards</span>
+          <span class="px-gutter-md py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant font-label text-label-md text-primary" data-design-text-token="label-md">Design Systems</span>
+        </div>
+      </section>
+
+      <!-- Selected Work -->
+      <section id="work" class="px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">Selected Work</span>
+          <h2 class="font-display text-display-md-mobile text-primary text-balance" data-design-text-token="display-md-mobile">
+            Digital products crafted for clarity.
+          </h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-lg">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-md flex flex-col gap-gutter-md shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6MhXzRU5XroT1m80cxfIQ5wnFVRsM3XT3GQ9zhaVKKmGpaYc5WmVCFQIFs9nFDZKMFC90wTMrRjvXJHdneldr8FHsmjPzvUT6c8KRMcOLUL2rsTlhB_Uoe6MJaLYl6PdYlrICZSO74cLFS6AOWosQAnD7ewbkdRMOCEj7n7uqzXLmCIT9kBtiQpsk1M7yMIB8veSK3ekSJfHTclwa7XEWpo0Ciywuh4rtLP7gmH3CyBNYBr6AnHLgQC1KuPJDziKB2A" alt="Kestrel Treasury analytics dashboard" class="w-full h-48 object-cover rounded-lg" data-stitch-original-src="380f5881dfca85f0===../../images/project_fintech_dashboard.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Dashboard · React &amp; TypeScript</span>
+              <h3 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Kestrel Treasury Suite</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Unified financial operations dashboard with filterable cash-flow views and exportable client reports.</p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary">
+              <span data-design-text-token="label-lg">Build something similar</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-md flex flex-col gap-gutter-md shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTYdPJo_ovQaYcZpEiCh0B1e9iz2QyllQoEDPIv3DGKsmiLZuu7UhihndLL472264Txf6IUtD-UbVxyh0NAwblq0IxbpLQW-oB4CSdvq2Vt-tuZSaQBtHddYX5HzBnVQdOnpGqOJttwmWYihUJEA2iYRNfZeInCpBLboXNnS6ToEwhDb1KgdcDKsEBUAwrGM5dW-TDpr8zf1Vwx2YfwnfPWfyWg7jGoxNmRPQPNLZxU9hLeILe-DfnlBu-b4RC" alt="Marigold Studio marketing website" class="w-full h-48 object-cover rounded-lg" data-stitch-original-src="5382277a5f7ed981===../../images/project_brand_website.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Marketing Website · Next.js</span>
+              <h3 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Marigold Studio Flagship</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Editorial brand website with bespoke inquiry flows tailored for architectural clients.</p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary">
+              <span data-design-text-token="label-lg">Request a website like this</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-md flex flex-col gap-gutter-md shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCv7BZhK2tixjQ8U4reVABbtdjwXCTR9DMUUFWHbZClaCUAFrF1Wb9Ilg26k8DLFCzq7yCXRWMia7gfOhVHLIvcb2a1BCxAFUmllBOUJgEqbLlDRT95Ry75N1rXvw6rFkNiSkD_sc4YbERKrWsY34IGSwNHhrk5mT7zsO4rbp4SqJpPtXQR1OK3oTdS3wNUBA_YGf7q4FvJvrKqAJ4faJSvnMyb6Bsn1J1e5Jp1FODQj5VIcfRktBnJQXymmaxpOw" alt="Indus Freight client shipment portal" class="w-full h-48 object-cover rounded-lg" data-stitch-original-src="245f2074a6ed2ec6===../../images/project_client_portal.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-secondary" data-design-text-token="label-md">Client Portal · React</span>
+              <h3 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Indus Freight Portal</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Self-serve B2B portal for tracking shipments, customs docs, and account updates.</p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary">
+              <span data-design-text-token="label-lg">Plan your web app</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="bg-surface-container-low px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">Services</span>
+          <h2 class="font-display text-display-md-mobile text-primary" data-design-text-token="display-md-mobile">How I help businesses grow.</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">High-Converting Websites</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Editorial marketing sites and launch pages engineered for speed and client inquiries.</p>
+          </article>
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Custom React Web Apps</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Scalable SaaS frontends, booking platforms, and client portals with clean API integration.</p>
+          </article>
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-primary" data-design-text-token="title-lg">Interactive Dashboards</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Scannable internal tools and analytics portals built for daily operational clarity.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills / Tech Stack -->
+      <section class="px-page-margin py-section flex flex-col gap-gutter-md">
+        <div class="rounded-xl bg-green-tint/70 border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <span class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">Tech Stack</span>
+          <h2 class="font-headline text-headline-lg-mobile text-primary" data-design-text-token="headline-lg-mobile">Modern frontend engineering.</h2>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-gutter-sm py-1 rounded-sm bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface">React</span>
+            <span class="px-gutter-sm py-1 rounded-sm bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface">Next.js</span>
+            <span class="px-gutter-sm py-1 rounded-sm bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface">TypeScript</span>
+            <span class="px-gutter-sm py-1 rounded-sm bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface">Tailwind CSS</span>
+            <span class="px-gutter-sm py-1 rounded-sm bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface">TanStack Query</span>
+            <span class="px-gutter-sm py-1 rounded-sm bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface">REST &amp; GraphQL</span>
+            <span class="px-gutter-sm py-1 rounded-sm bg-surface-container-lowest border border-outline-variant font-label text-label-md text-on-surface">Design Systems</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Steps -->
+      <section id="process" class="bg-surface-container-low px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">Process</span>
+          <h2 class="font-display text-display-md-mobile text-primary" data-design-text-token="display-md-mobile">From brief to launch.</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-secondary text-headline-md" aria-hidden="true">forum</span>
+            <div>
+              <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Discovery &amp; Scope</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Align on goals, users, and milestones before coding.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">architecture</span>
+            <div>
+              <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Structure &amp; UI</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Responsive components and cohesive visual hierarchy.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-secondary text-headline-md" aria-hidden="true">code</span>
+            <div>
+              <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Iterative React Build</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Regular staging links to review real interactions.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">rocket_launch</span>
+            <div>
+              <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">Launch &amp; Handover</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">QA polish, clean code handover, and post-launch support.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">Client Feedback</span>
+          <h2 class="font-display text-display-md-mobile text-primary" data-design-text-token="display-md-mobile">Trusted by founders &amp; teams.</h2>
+        </div>
+
+        <blockquote class="bg-coral-tint/60 rounded-xl border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-on-coral-tint" data-design-text-token="body-md">
+            “Emad translated our messy spreadsheets into a React dashboard our analysts enjoy opening every morning.”
+          </p>
+          <footer class="font-label text-label-md text-on-coral-tint">Ayesha Siddiqui · Kestrel Advisory</footer>
+        </blockquote>
+
+        <blockquote class="bg-surface-container-low rounded-xl border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+            “Our new marketing website finally reflects the caliber of our studio. Prospective clients love the inquiry flow.”
+          </p>
+          <footer class="font-label text-label-md text-primary">Zara Qureshi · Studio Marigold</footer>
+        </blockquote>
+      </section>
+
+      <!-- Packages Teaser -->
+      <section id="packages" class="bg-gradient-to-br from-green-tint/50 via-surface to-coral-tint/40 px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">Packages</span>
+          <h2 class="font-display text-display-md-mobile text-primary" data-design-text-token="display-md-mobile">Ways to work together.</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-secondary">Fixed Scope</span>
+            <h3 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Brand &amp; Marketing Site</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Responsive flagship site with custom lead capture flows.</p>
+          </div>
+
+          <div class="bg-primary text-on-primary rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-on-primary-container">Most Requested</span>
+            <h3 class="font-headline text-headline-md text-on-primary" data-design-text-token="headline-md">Web App or Dashboard</h3>
+            <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Custom React + TypeScript application or client portal.</p>
+          </div>
+
+          <div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-secondary">Ongoing Retainer</span>
+            <h3 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">Dedicated Frontend Partner</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Continuous weekly sprint delivery for growing teams.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Detailed Contact Form -->
+      <section id="contact" class="px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">Start a Project</span>
+          <h2 class="font-display text-display-md-mobile text-primary" data-design-text-token="display-md-mobile">Tell me about your project.</h2>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Share your goals, budget, and timeline below.
+          </p>
+        </div>
+
+        <form id="mobile-inquiry-form" class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Full Name</span>
+            <input type="text" name="name" required placeholder="Tariq Mahmood" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+          </label>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Work Email</span>
+            <input type="email" name="email" required placeholder="tariq@company.com" inputmode="email" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Company</span>
+            <input type="text" name="company" placeholder="Kestrel Advisory" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Project Type</span>
+            <select name="projectType" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+              <option value="website">Marketing / Brand Website</option>
+              <option value="webapp">Custom React Web App</option>
+              <option value="dashboard">Analytics Dashboard</option>
+              <option value="design-system">Design System</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Budget Range</span>
+            <select name="budget" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+              <option value="under-2500">Under $2,500</option>
+              <option value="2500-5000">$2,500 – $5,000</option>
+              <option value="5000-10000">$5,000 – $10,000</option>
+              <option value="10000-plus">$10,000+</option>
+              <option value="discuss">Let’s discuss scope</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Timeline</span>
+            <select name="timeline" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-2.5 font-body text-body-md text-on-surface">
+              <option value="immediate">As soon as possible</option>
+              <option value="this-month">This month</option>
+              <option value="1-2-months">1–2 months</option>
+              <option value="flexible">Flexible</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Project Details</span>
+            <textarea name="details" rows="3" required placeholder="Tell me what you&#39;re building..." class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-2.5 font-body text-body-md text-on-surface"></textarea>
+          </label>
+
+          <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm w-full py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Send Project Inquiry</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="bg-surface-container-low px-page-margin py-section flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-wider text-secondary" data-design-text-token="label-md">FAQ</span>
+          <h2 class="font-display text-display-md-mobile text-primary" data-design-text-token="display-md-mobile">Common questions.</h2>
+        </div>
+
+        <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+          <details open class="group bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md">
+            <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none font-title text-title-md text-primary">
+              <span data-design-text-token="title-md">What projects do you take on?</span>
+              <span class="material-symbols-outlined text-secondary group-open:rotate-45" aria-hidden="true">add</span>
+            </summary>
+            <p class="pt-gutter-sm font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              Marketing websites, custom React web apps, client portals, and interactive business dashboards.
+            </p>
+          </details>
+
+          <details class="group bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md">
+            <summary class="flex items-center justify-between gap-gutter-sm cursor-pointer list-none font-title text-title-md text-primary">
+              <span data-design-text-token="title-md">Do you work outside Karachi?</span>
+              <span class="material-symbols-outlined text-secondary group-open:rotate-45" aria-hidden="true">add</span>
+            </summary>
+            <p class="pt-gutter-sm font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              Yes—I collaborate remotely with clients across the Gulf, UK, Europe, and North America.
+            </p>
+          </details>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer with Giant EMAD KHAN -->
+    <footer class="bg-primary text-on-primary px-page-margin pt-gutter-xl pb-24 flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <p class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Let’s build something thoughtful.</p>
+        <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">hello@emadkhan.dev · Karachi, Pakistan</p>
+      </div>
+      <p class="font-display text-display-xl-mobile text-on-primary tracking-tight leading-none" data-design-text-token="display-xl-mobile">
+        EMAD KHAN
+      </p>
+      <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">© 2026 Emad Khan · Websites, Web Apps &amp; Dashboards</p>
+    </footer>
+
+    <!-- Floating Chatbot Widget -->
+    <div class="fixed bottom-4 right-4 z-40 flex flex-col items-end gap-gutter-sm">
+      <div id="mobile-chat-panel" hidden role="dialog" aria-label="Chat with Emad Khan" class="w-72 bg-surface-container-lowest rounded-xl border border-outline-variant shadow-lg overflow-hidden flex flex-col">
+        <div class="bg-primary text-on-primary px-gutter-md py-gutter-sm flex items-center justify-between">
+          <span class="font-title text-title-md text-on-primary" data-design-text-token="title-md">Emad’s Assistant</span>
+          <button id="mobile-chat-close" type="button" aria-label="Close chat" class="text-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="p-gutter-md bg-surface">
+          <p class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">
+            Hi! Looking for a React developer or website? Send your brief above or ask a quick question.
+          </p>
+        </div>
+      </div>
+
+      <button id="mobile-chat-toggle" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-secondary text-on-secondary font-label text-label-md shadow-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+        <span data-design-text-token="label-md">Chat with me</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      if (menuBtn && menu) {
+        menuBtn.addEventListener('click', function () {
+          const isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const chatBtn = document.getElementById('mobile-chat-toggle');
+      const chatPanel = document.getElementById('mobile-chat-panel');
+      const chatClose = document.getElementById('mobile-chat-close');
+      if (chatBtn && chatPanel) {
+        chatBtn.addEventListener('click', function () {
+          chatPanel.toggleAttribute('hidden');
+        });
+      }
+      if (chatClose && chatPanel) {
+        chatClose.addEventListener('click', function () {
+          chatPanel.setAttribute('hidden', '');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

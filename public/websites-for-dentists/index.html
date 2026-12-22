@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Design for Dentists | Emad Khan</title>
+    <meta
+      name="description"
+      content="Custom website design for dentists and dental practices with online booking, clear treatment pages, and smile galleries. Fast, mobile-ready sites from $200."
+    />
+    <link
+      rel="canonical"
+      href="https://emad-portfolio-omega.vercel.app/websites-for-dentists"
+    />
+    <meta property="og:title" content="Website Design for Dentists | Emad Khan" />
+    <meta
+      property="og:description"
+      content="Custom website design for dentists and dental practices with online booking, clear treatment pages, and smile galleries. Fast, mobile-ready sites from $200."
+    />
+    <meta
+      property="og:url"
+      content="https://emad-portfolio-omega.vercel.app/websites-for-dentists"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Emad Khan" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Website Design for Dentists | Emad Khan" />
+    <meta
+      name="twitter:description"
+      content="Custom website design for dentists and dental practices with online booking, clear treatment pages, and smile galleries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can patients request appointments online directly from the dental website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every dental website includes a clean online booking or appointment request flow where patients pick their preferred treatment, date window, and contact details, or link straight into your existing practice scheduling tool."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are dental treatments and cosmetic procedures organized?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Treatments are grouped into clear categories such as preventive care, restorative dentistry, orthodontics, and cosmetic procedures. Each service explains what to expect in plain language so anxious patients feel informed before booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can we showcase before-and-after smile results without slowing down the site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Smile galleries are built with optimized images and responsive grids so before-and-after cases look crisp on phones and laptops while keeping page load times fast."
+            }
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --ivory: #fdf9f3;
+        --surface-low: #f7f3ed;
+        --surface-card: #ffffff;
+        --green: #002e27;
+        --green-mid: #14453d;
+        --green-light: #c9fbef;
+        --green-tint: #eaf3ef;
+        --coral: #ff6d53;
+        --coral-text: #ad321e;
+        --coral-ink: #3f0300;
+        --coral-tint: #ffede9;
+        --coral-tint-ink: #650900;
+        --ink: #1c1c18;
+        --muted: #404846;
+        --outline: #707976;
+        --border: #c0c8c5;
+        --font-display: "Playfair Display", Georgia, serif;
+        --font-body: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--ivory);
+        color: var(--ink);
+        font-family: var(--font-body);
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; text-decoration: none; }
+      img { max-width: 100%; display: block; }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      @media (min-width: 768px) { .container { padding: 0 28px; } }
+      @media (min-width: 1024px) { .container { padding: 0 32px; } }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(253, 249, 243, 0.92);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.7);
+      }
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        min-height: 74px;
+      }
+      .brand {
+        font-family: var(--font-display);
+        font-size: 1.375rem;
+        font-weight: 700;
+        color: var(--green);
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+      }
+      .nav-links {
+        display: none;
+        align-items: center;
+        gap: 28px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--muted);
+      }
+      .nav-links a:hover { color: var(--green); }
+      @media (min-width: 860px) { .nav-links { display: flex; } }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 24px;
+        min-height: 44px;
+        border-radius: 9999px;
+        font-family: var(--font-body);
+        font-size: 0.9rem;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+        cursor: pointer;
+      }
+      .btn:focus-visible, a:focus-visible, summary:focus-visible {
+        outline: 2px solid var(--green);
+        outline-offset: 3px;
+      }
+      .btn-primary {
+        background: var(--green);
+        color: #ffffff;
+        border: 1px solid var(--green);
+      }
+      .btn-primary:hover {
+        background: var(--green-mid);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(0, 46, 39, 0.16);
+      }
+      .btn-coral {
+        background: var(--coral);
+        color: var(--coral-ink);
+        border: 1px solid var(--coral);
+      }
+      .btn-coral:hover {
+        opacity: 0.94;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.22);
+      }
+      .btn-outline {
+        background: var(--surface-card);
+        color: var(--green);
+        border: 1px solid var(--border);
+      }
+      .btn-outline:hover {
+        border-color: var(--green);
+        background: var(--green-tint);
+        transform: translateY(-2px);
+      }
+      .btn-light-outline {
+        background: transparent;
+        color: #ffffff;
+        border: 1px solid rgba(201, 251, 239, 0.45);
+      }
+      .btn-light-outline:hover {
+        background: var(--green-mid);
+        border-color: var(--green-light);
+        transform: translateY(-2px);
+      }
+
+      .micro-label {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--coral-text);
+        margin-bottom: 10px;
+      }
+
+      .hero {
+        padding: 64px 0 72px;
+        background: linear-gradient(135deg, var(--ivory) 0%, rgba(255, 237, 233, 0.45) 55%, rgba(234, 243, 239, 0.65) 100%);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.65);
+      }
+      @media (min-width: 768px) { .hero { padding: 88px 0 96px; } }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 36px;
+        align-items: center;
+      }
+      @media (min-width: 960px) {
+        .hero-grid { grid-template-columns: 1.35fr 0.85fr; gap: 48px; }
+      }
+      .hero h1 {
+        font-family: var(--font-display);
+        font-size: clamp(2.25rem, 4.8vw, 4rem);
+        line-height: 1.08;
+        letter-spacing: -0.025em;
+        color: var(--green);
+        margin: 0 0 20px;
+        text-wrap: balance;
+      }
+      .hero-intro {
+        font-size: 1.05rem;
+        color: var(--muted);
+        max-width: 62ch;
+        margin: 0 0 28px;
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .hero-card {
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 28px;
+        box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05);
+      }
+      .hero-card-title {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        color: var(--green);
+        margin: 0 0 14px;
+      }
+      .checklist {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .checklist li {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+      .check-dot {
+        flex-shrink: 0;
+        width: 22px;
+        height: 22px;
+        border-radius: 9999px;
+        background: var(--green-tint);
+        color: var(--green);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.78rem;
+        font-weight: 700;
+        margin-top: 2px;
+      }
+
+      section { padding: 64px 0; }
+      @media (min-width: 768px) { section { padding: 84px 0; } }
+      .band-low {
+        background: var(--surface-low);
+        border-top: 1px solid rgba(192, 200, 197, 0.55);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.55);
+      }
+      .section-head {
+        max-width: 680px;
+        margin-bottom: 36px;
+      }
+      .section-head h2 {
+        font-family: var(--font-display);
+        font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+        color: var(--green);
+        margin: 0 0 12px;
+        text-wrap: balance;
+      }
+      .section-head p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.98rem;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      @media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+
+      .grid-2-3 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      @media (min-width: 680px) { .grid-2-3 { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 1024px) { .grid-2-3 { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+
+      .grid-4 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      @media (min-width: 640px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 1024px) { .grid-4 { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
+
+      .card {
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        height: 100%;
+        transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+      }
+      .card:hover {
+        transform: translateY(-3px);
+        border-color: rgba(0, 46, 39, 0.35);
+        box-shadow: 0 10px 24px rgba(0, 46, 39, 0.06);
+      }
+      .card h3 {
+        font-family: var(--font-display);
+        font-size: 1.3rem;
+        line-height: 1.25;
+        color: var(--green);
+        margin: 0;
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.93rem;
+      }
+      .badge-num {
+        width: 40px;
+        height: 40px;
+        border-radius: 9999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.85rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+      .tone-coral { background: var(--coral-tint); color: var(--coral-tint-ink); }
+      .tone-green { background: var(--green-tint); color: var(--green); }
+
+      .pricing-box {
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: 28px;
+        padding: 32px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: center;
+        box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05);
+      }
+      @media (min-width: 860px) {
+        .pricing-box { grid-template-columns: 1.2fr 0.8fr; padding: 44px; gap: 40px; }
+      }
+      .price-figure {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 3.8vw, 3rem);
+        font-weight: 700;
+        color: var(--green);
+        line-height: 1.1;
+        margin: 0 0 10px;
+        font-variant-numeric: tabular-nums;
+      }
+      .price-panel {
+        background: var(--green-tint);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .faq-list {
+        max-width: 820px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .faq-item {
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 20px 24px;
+      }
+      .faq-item summary {
+        list-style: none;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 1.02rem;
+        color: var(--green);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-plus {
+        color: var(--coral-text);
+        font-size: 1.35rem;
+        line-height: 1;
+        transition: transform 180ms ease;
+        flex-shrink: 0;
+      }
+      .faq-item[open] .faq-plus { transform: rotate(45deg); }
+      .faq-item p {
+        margin: 14px 0 0;
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+
+      .cta-banner {
+        background: var(--green);
+        color: #ffffff;
+        border-radius: 28px;
+        padding: 36px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      @media (min-width: 860px) {
+        .cta-banner {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+          padding: 48px;
+        }
+      }
+      .cta-banner h2 {
+        font-family: var(--font-display);
+        font-size: clamp(1.65rem, 3vw, 2.35rem);
+        line-height: 1.18;
+        margin: 0 0 10px;
+        color: #ffffff;
+      }
+      .cta-banner p {
+        margin: 0;
+        color: var(--green-light);
+        max-width: 56ch;
+        font-size: 0.96rem;
+      }
+      .cta-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        flex-shrink: 0;
+      }
+
+      .site-footer {
+        background: var(--green);
+        color: #ffffff;
+        padding: 52px 0 40px;
+        margin-top: 24px;
+      }
+      .footer-top {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-bottom: 32px;
+        border-bottom: 1px solid var(--green-mid);
+      }
+      @media (min-width: 768px) {
+        .footer-top { grid-template-columns: 1.6fr 1fr 1fr; }
+      }
+      .footer-title {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        margin: 0 0 8px;
+      }
+      .footer-muted {
+        color: var(--green-light);
+        font-size: 0.9rem;
+        margin: 0;
+      }
+      .footer-col {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .footer-col-label {
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--green-light);
+        margin-bottom: 4px;
+      }
+      .footer-col a {
+        font-size: 0.92rem;
+        color: #ffffff;
+        width: fit-content;
+      }
+      .footer-col a:hover { color: var(--coral); }
+      .footer-bottom {
+        padding-top: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 0.84rem;
+        color: var(--green-light);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="/" class="brand">Emad Khan</a>
+        <nav class="nav-links" aria-label="Page sections">
+          <a href="#problems">Challenges</a>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#process">Process</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a href="/#contact" class="btn btn-primary">Start a Project</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="micro-label">Dental Practice Websites</span>
+            <h1>Websites for Dentists</h1>
+            <p class="hero-intro">
+              I design and develop calm, trustworthy dental websites that help
+              new patients understand your treatments, see real smile outcomes,
+              and book their next checkup from any phone or desktop without
+              calling reception ten times.
+            </p>
+            <div class="hero-actions">
+              <a href="/#contact" class="btn btn-primary">Start Your Dental Website</a>
+              <a href="#features" class="btn btn-outline">See Included Features</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Dental website essentials">
+            <h2 class="hero-card-title">Built for patient clarity</h2>
+            <ul class="checklist">
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Fast online booking &amp; appointment request forms for new and returning patients</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Clear treatment breakdowns for general, orthodontic, and cosmetic care</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Lightweight smile gallery layout with clean mobile browsing</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Accessible contact details, clinic hours, and urgent toothache guidance</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="problems">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Common Roadblocks</span>
+            <h2>Why dental clinics lose patients before the first visit.</h2>
+            <p>
+              Choosing a dentist is personal. When a practice website feels
+              dated or hard to navigate on mobile, prospective patients move on
+              to the next clinic in their search results.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Phone-only booking creates friction</h3>
+              <p>
+                People often search for a dentist late at night or during a
+                lunch break. If your site forces them to call during office
+                hours just to ask for an open slot, many never follow through.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Confusing clinical jargon</h3>
+              <p>
+                Listing procedures without explaining recovery time, comfort
+                options, or what happens during a visit leaves anxious patients
+                unsure whether they are booking the right treatment.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Cluttered pages that break on mobile</h3>
+              <p>
+                Tiny text, broken menus, and slow stock-photo sliders make a
+                modern dental clinic look outdated and hide essentials like
+                parking, emergency hours, and accepted insurance details.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Tailored Features</span>
+            <h2>Everything a modern dental website needs.</h2>
+            <p>
+              Thoughtful website design for dentists focuses on patient comfort,
+              clear clinical structure, and effortless booking on every screen.
+            </p>
+          </div>
+
+          <div class="grid-2-3">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Online Booking</h3>
+              <p>
+                Let patients request checkups, cleanings, or cosmetic
+                consultations in under a minute, or connect seamlessly to your
+                existing dental scheduling link.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Dedicated Treatments Pages</h3>
+              <p>
+                Structured sections for general dentistry, implants, veneers,
+                whitening, and braces—written clearly so patients know what each
+                visit involves.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Smile Gallery</h3>
+              <p>
+                A clean, fast-loading gallery layout for showcasing cosmetic and
+                restorative cases with concise procedure notes and calm visual
+                presentation.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Dentist &amp; Team Profiles</h3>
+              <p>
+                Warm introductions for your dentists and hygienists highlighting
+                qualifications, areas of focus, and languages spoken to build
+                immediate trust.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">05</span>
+              <h3>Emergency Dental Info</h3>
+              <p>
+                A prominent click-to-call button and clear same-day triage notes
+                so patients dealing with sudden tooth pain can reach your front
+                desk right away.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">06</span>
+              <h3>Insurance &amp; First-Visit Guide</h3>
+              <p>
+                Transparent sections covering accepted plans, payment options,
+                clinic directions, and what new patients should bring to their
+                first appointment.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <div class="container">
+          <div class="pricing-box">
+            <div>
+              <span class="micro-label">Transparent Pricing</span>
+              <h2 class="price-figure">Business Website from $200</h2>
+              <p style="margin: 0 0 18px; color: var(--muted);">
+                Fixed-scope pricing tailored to solo dental practices and
+                multi-chair clinics. You know the deliverables and timeline
+                before a single line of code is written.
+              </p>
+              <ul class="checklist">
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Responsive mobile &amp; desktop dental website</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Online appointment request form &amp; click-to-call</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Treatments overview, smile gallery, and local SEO structure</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Clean handover with staging previews before launch</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="price-panel">
+              <span class="micro-label" style="margin-bottom: 0;">Typical Timeline</span>
+              <p style="margin: 0; font-weight: 600; color: var(--green); font-size: 1.1rem;">
+                7 days for a standard practice site
+              </p>
+              <p style="margin: 0; font-size: 0.9rem; color: var(--muted);">
+                Larger multi-location clinics or custom patient portals are
+                scoped clearly in milestones.
+              </p>
+              <a href="/#contact" class="btn btn-primary" style="width: 100%;">
+                Request a Dental Site Quote
+              </a>
+              <a
+                href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+                style="width: 100%;"
+              >
+                View Profile on Upwork
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">How We Build</span>
+            <h2>A calm four-step path to launch.</h2>
+            <p>
+              No bloated agency meetings—just structured updates that fit around
+              your clinic schedule.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Discover</h3>
+              <p>
+                We review your core dental treatments, patient booking workflow,
+                clinic photos, and the local areas you want to attract.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Design</h3>
+              <p>
+                I map out clean page layouts for your homepage, treatment
+                directory, smile gallery, and mobile appointment booking flow.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Develop</h3>
+              <p>
+                Your site is coded for fast loading, clear headings, and smooth
+                forms, with a live preview link so your team can review copy.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Launch</h3>
+              <p>
+                After testing forms, links, and mobile spacing, we connect your
+                domain and hand over clean files ready for ongoing updates.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">FAQ</span>
+            <h2>Questions dentists ask before starting.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>Can patients request appointments online directly from the dental website?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Yes. Every dental website includes a clean online booking or
+                appointment request flow where patients pick their preferred
+                treatment, date window, and contact details, or link straight
+                into your existing practice scheduling tool.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How are dental treatments and cosmetic procedures organized?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Treatments are grouped into clear categories such as preventive
+                care, restorative dentistry, orthodontics, and cosmetic
+                procedures. Each service explains what to expect in plain
+                language so anxious patients feel informed before booking.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can we showcase before-and-after smile results without slowing down the site?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Yes. Smile galleries are built with optimized images and
+                responsive grids so before-and-after cases look crisp on phones
+                and laptops while keeping page load times fast.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding-top: 16px;">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <h2>Ready for a dental website patients trust?</h2>
+              <p>
+                Share your practice details and goals for a clear, honest quote
+                — or hire me with protected milestones on Upwork.
+              </p>
+            </div>
+            <div class="cta-actions">
+              <a href="/#contact" class="btn btn-light-outline">Contact Me</a>
+              <a
+                href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-coral"
+              >
+                Hire me on Upwork
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <p class="footer-title">Emad Khan</p>
+            <p class="footer-muted">
+              Frontend &amp; React developer based in Karachi, Pakistan —
+              building business websites, web apps, and dashboards for clients
+              worldwide.
+            </p>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Portfolio</span>
+            <a href="/">Home</a>
+            <a href="/#work">Selected Work</a>
+            <a href="/#services">Services</a>
+            <a href="/#contact">Contact</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Direct</span>
+            <a href="mailto:emadkhan.yousufzai@gmail.com">emadkhan.yousufzai@gmail.com</a>
+            <a
+              href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Upwork Profile
+            </a>
+            <a
+              href="https://www.linkedin.com/in/emaddkhan/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/emaddkhan"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Emad Khan. All rights reserved.</span>
+          <span>Website Design for Dentists</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

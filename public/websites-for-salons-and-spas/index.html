@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Design for Salons and Spas | Emad Khan</title>
+    <meta
+      name="description"
+      content="Calm, elegant website design for salons and spas with organized treatment services, online booking, lookbook galleries, and stylist profiles starting from $200."
+    />
+    <link
+      rel="canonical"
+      href="https://emad-portfolio-omega.vercel.app/websites-for-salons-and-spas"
+    />
+    <meta property="og:title" content="Website Design for Salons and Spas | Emad Khan" />
+    <meta
+      property="og:description"
+      content="Calm, elegant website design for salons and spas with organized treatment services, online booking, lookbook galleries, and stylist profiles starting from $200."
+    />
+    <meta
+      property="og:url"
+      content="https://emad-portfolio-omega.vercel.app/websites-for-salons-and-spas"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Emad Khan" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Website Design for Salons and Spas | Emad Khan" />
+    <meta
+      name="twitter:description"
+      content="Calm, elegant website design for salons and spas with services menus, booking, and lookbook galleries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can clients see treatment durations and starting prices before booking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Your service menu can group haircuts, coloring, facials, massages, and bridal packages with clear durations, starting prices, and brief descriptions so clients book the exact slot they need."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the salon website link to our existing booking calendar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We can connect directly to your current salon booking platform or build a dedicated appointment request form where clients pick their service, preferred stylist, and time window."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will our hair and spa gallery still load quickly on mobile?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Gallery images are sized cleanly and laid out in responsive grids so lookbook photos, studio interiors, and treatment spaces look crisp without slowing down mobile browsing."
+            }
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --ivory: #fdf9f3; --surface-low: #f7f3ed; --surface-card: #ffffff;
+        --green: #002e27; --green-mid: #14453d; --green-light: #c9fbef; --green-tint: #eaf3ef;
+        --coral: #ff6d53; --coral-text: #ad321e; --coral-ink: #3f0300; --coral-tint: #ffede9; --coral-tint-ink: #650900;
+        --ink: #1c1c18; --muted: #404846; --border: #c0c8c5;
+        --font-display: "Playfair Display", Georgia, serif;
+        --font-body: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { margin: 0; background: var(--ivory); color: var(--ink); font-family: var(--font-body); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+      a { color: inherit; text-decoration: none; }
+      .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+      @media (min-width: 768px) { .container { padding: 0 28px; } }
+      @media (min-width: 1024px) { .container { padding: 0 32px; } }
+
+      .site-header { position: sticky; top: 0; z-index: 40; background: rgba(253, 249, 243, 0.92); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(192, 200, 197, 0.7); }
+      .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 74px; }
+      .brand { font-family: var(--font-display); font-size: 1.375rem; font-weight: 700; color: var(--green); letter-spacing: -0.02em; white-space: nowrap; }
+      .nav-links { display: none; align-items: center; gap: 28px; font-size: 0.9rem; font-weight: 500; color: var(--muted); }
+      .nav-links a:hover { color: var(--green); }
+      @media (min-width: 860px) { .nav-links { display: flex; } }
+
+      .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 24px; min-height: 44px; border-radius: 9999px; font-family: var(--font-body); font-size: 0.9rem; font-weight: 600; white-space: nowrap; transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease, border-color 180ms ease; cursor: pointer; }
+      .btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+      .btn-primary { background: var(--green); color: #ffffff; border: 1px solid var(--green); }
+      .btn-primary:hover { background: var(--green-mid); transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 46, 39, 0.16); }
+      .btn-coral { background: var(--coral); color: var(--coral-ink); border: 1px solid var(--coral); }
+      .btn-coral:hover { opacity: 0.94; transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.22); }
+      .btn-outline { background: var(--surface-card); color: var(--green); border: 1px solid var(--border); }
+      .btn-outline:hover { border-color: var(--green); background: var(--green-tint); transform: translateY(-2px); }
+      .btn-light-outline { background: transparent; color: #ffffff; border: 1px solid rgba(201, 251, 239, 0.45); }
+      .btn-light-outline:hover { background: var(--green-mid); border-color: var(--green-light); transform: translateY(-2px); }
+
+      .micro-label { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--coral-text); margin-bottom: 10px; }
+      .hero { padding: 64px 0 72px; background: linear-gradient(135deg, var(--ivory) 0%, rgba(255, 237, 233, 0.55) 55%, rgba(234, 243, 239, 0.55) 100%); border-bottom: 1px solid rgba(192, 200, 197, 0.65); }
+      @media (min-width: 768px) { .hero { padding: 88px 0 96px; } }
+      .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+      @media (min-width: 960px) { .hero-grid { grid-template-columns: 1.35fr 0.85fr; gap: 48px; } }
+      .hero h1 { font-family: var(--font-display); font-size: clamp(2.25rem, 4.8vw, 4rem); line-height: 1.08; letter-spacing: -0.025em; color: var(--green); margin: 0 0 20px; text-wrap: balance; }
+      .hero-intro { font-size: 1.05rem; color: var(--muted); max-width: 62ch; margin: 0 0 28px; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      .hero-card { background: var(--surface-card); border: 1px solid var(--border); border-radius: 24px; padding: 28px; box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05); }
+      .hero-card-title { font-family: var(--font-display); font-size: 1.35rem; color: var(--green); margin: 0 0 14px; }
+      .checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+      .checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.92rem; color: var(--muted); }
+      .check-dot { flex-shrink: 0; width: 22px; height: 22px; border-radius: 9999px; background: var(--green-tint); color: var(--green); display: inline-flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 700; margin-top: 2px; }
+
+      section { padding: 64px 0; }
+      @media (min-width: 768px) { section { padding: 84px 0; } }
+      .band-low { background: var(--surface-low); border-top: 1px solid rgba(192, 200, 197, 0.55); border-bottom: 1px solid rgba(192, 200, 197, 0.55); }
+      .section-head { max-width: 680px; margin-bottom: 36px; }
+      .section-head h2 { font-family: var(--font-display); font-size: clamp(1.75rem, 3.2vw, 2.75rem); line-height: 1.15; letter-spacing: -0.02em; color: var(--green); margin: 0 0 12px; text-wrap: balance; }
+      .section-head p { margin: 0; color: var(--muted); font-size: 0.98rem; }
+
+      .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+      @media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+      .grid-2-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+      @media (min-width: 680px) { .grid-2-3 { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 1024px) { .grid-2-3 { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+      .grid-4 { display: grid; grid-template-columns: 1fr; gap: 18px; }
+      @media (min-width: 640px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 1024px) { .grid-4 { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
+
+      .card { background: var(--surface-card); border: 1px solid var(--border); border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px; height: 100%; transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease; }
+      .card:hover { transform: translateY(-3px); border-color: rgba(0, 46, 39, 0.35); box-shadow: 0 10px 24px rgba(0, 46, 39, 0.06); }
+      .card h3 { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.25; color: var(--green); margin: 0; }
+      .card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+      .badge-num { width: 40px; height: 40px; border-radius: 9999px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+      .tone-coral { background: var(--coral-tint); color: var(--coral-tint-ink); }
+      .tone-green { background: var(--green-tint); color: var(--green); }
+
+      .pricing-box { background: var(--surface-card); border: 1px solid var(--border); border-radius: 28px; padding: 32px; display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05); }
+      @media (min-width: 860px) { .pricing-box { grid-template-columns: 1.2fr 0.8fr; padding: 44px; gap: 40px; } }
+      .price-figure { font-family: var(--font-display); font-size: clamp(2rem, 3.8vw, 3rem); font-weight: 700; color: var(--green); line-height: 1.1; margin: 0 0 10px; font-variant-numeric: tabular-nums; }
+      .price-panel { background: var(--green-tint); border: 1px solid var(--border); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+
+      .faq-list { max-width: 820px; display: flex; flex-direction: column; gap: 14px; }
+      .faq-item { background: var(--surface-card); border: 1px solid var(--border); border-radius: 18px; padding: 20px 24px; }
+      .faq-item summary { list-style: none; cursor: pointer; font-weight: 600; font-size: 1.02rem; color: var(--green); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-plus { color: var(--coral-text); font-size: 1.35rem; line-height: 1; transition: transform 180ms ease; flex-shrink: 0; }
+      .faq-item[open] .faq-plus { transform: rotate(45deg); }
+      .faq-item p { margin: 14px 0 0; color: var(--muted); font-size: 0.94rem; }
+
+      .cta-banner { background: var(--green); color: #ffffff; border-radius: 28px; padding: 36px 28px; display: flex; flex-direction: column; gap: 24px; }
+      @media (min-width: 860px) { .cta-banner { flex-direction: row; align-items: center; justify-content: space-between; padding: 48px; } }
+      .cta-banner h2 { font-family: var(--font-display); font-size: clamp(1.65rem, 3vw, 2.35rem); line-height: 1.18; margin: 0 0 10px; color: #ffffff; }
+      .cta-banner p { margin: 0; color: var(--green-light); max-width: 56ch; font-size: 0.96rem; }
+      .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; flex-shrink: 0; }
+
+      .site-footer { background: var(--green); color: #ffffff; padding: 52px 0 40px; margin-top: 24px; }
+      .footer-top { display: grid; grid-template-columns: 1fr; gap: 28px; padding-bottom: 32px; border-bottom: 1px solid var(--green-mid); }
+      @media (min-width: 768px) { .footer-top { grid-template-columns: 1.6fr 1fr 1fr; } }
+      .footer-title { font-family: var(--font-display); font-size: 1.35rem; margin: 0 0 8px; }
+      .footer-muted { color: var(--green-light); font-size: 0.9rem; margin: 0; }
+      .footer-col { display: flex; flex-direction: column; gap: 8px; }
+      .footer-col-label { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); margin-bottom: 4px; }
+      .footer-col a { font-size: 0.92rem; color: #ffffff; width: fit-content; }
+      .footer-col a:hover { color: var(--coral); }
+      .footer-bottom { padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.84rem; color: var(--green-light); }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="/" class="brand">Emad Khan</a>
+        <nav class="nav-links" aria-label="Page sections">
+          <a href="#problems">Challenges</a>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#process">Process</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a href="/#contact" class="btn btn-primary">Start a Project</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="micro-label">Beauty, Hair &amp; Wellness</span>
+            <h1>Websites for Salons and Spas</h1>
+            <p class="hero-intro">
+              I design and develop serene, editorial websites for hair salons,
+              skin studios, and day spas—presenting your services menu with
+              clear pricing, showcasing your visual work in a clean gallery, and
+              making appointment booking effortless on mobile.
+            </p>
+            <div class="hero-actions">
+              <a href="/#contact" class="btn btn-primary">Start Your Salon Website</a>
+              <a href="#features" class="btn btn-outline">Explore Salon Features</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Salon and spa website highlights">
+            <h2 class="hero-card-title">Reflects the calm of your space</h2>
+            <ul class="checklist">
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Categorized services menu with durations and transparent pricing</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Direct booking flow or seamless handoff to your scheduling tool</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Curated hair, nail, and spa gallery built for mobile browsing</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Stylist profiles, bridal packages, and gift voucher inquiries</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="problems">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Booking Drop-Offs</span>
+            <h2>Why beauty and spa clients hesitate before booking.</h2>
+            <p>
+              Clients judge the care and polish of a salon or spa by how
+              effortless it feels online. Missing prices and endless DM threads
+              cost appointments every week.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Endless DM back-and-forth for prices</h3>
+              <p>
+                When service rates and session durations are hidden behind "DM
+                for price" posts, busy clients pick a studio where they can see
+                the menu and request a time right away.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Hard-to-browse photos scattered on social feeds</h3>
+              <p>
+                Clients looking specifically for balayage, bridal makeup, or
+                deep-tissue spa rooms struggle to dig through unorganized social
+                grids to find relevant examples of your craft.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Clunky booking forms on phones</h3>
+              <p>
+                Most salon appointments are booked from a phone while commuting
+                or relaxing at night. Slow pages and confusing menus interrupt
+                that impulse to book.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Studio Features</span>
+            <h2>Designed to turn browsers into regular appointments.</h2>
+            <p>
+              Thoughtful website design for salons and spas pairs relaxed visual
+              craft with structured menus and simple booking paths.
+            </p>
+          </div>
+
+          <div class="grid-2-3">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Services &amp; Treatment Menu</h3>
+              <p>
+                Cleanly grouped tabs or sections for hair styling, coloring,
+                skincare, massages, and nails—showing durations, add-ons, and
+                clear starting rates.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Online Booking</h3>
+              <p>
+                A frictionless booking button in the header and beside every
+                service category, routing clients to your booking calendar or an
+                appointment request form.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Lookbook Gallery</h3>
+              <p>
+                A curated gallery showcasing signature hair transformations,
+                makeup looks, and tranquil spa interiors without sluggish image
+                loading.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Stylist &amp; Therapist Profiles</h3>
+              <p>
+                Introduce your senior stylists, estheticians, and massage
+                therapists along with their specialties so first-time guests
+                feel comfortable walking in.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">05</span>
+              <h3>Packages &amp; Gift Vouchers</h3>
+              <p>
+                Dedicated highlights for bridal styling, seasonal spa rituals,
+                and gift card inquiries so clients can request custom packages
+                easily.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">06</span>
+              <h3>Studio Policies &amp; Directions</h3>
+              <p>
+                Clear opening hours, cancellation policies, arrival notes, and
+                map directions so every guest arrives prepared and on time.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <div class="container">
+          <div class="pricing-box">
+            <div>
+              <span class="micro-label">Honest Pricing</span>
+              <h2 class="price-figure">Business Website from $200</h2>
+              <p style="margin: 0 0 18px; color: var(--muted);">
+                Fixed-scope websites built for independent stylists, beauty
+                salons, and wellness spas that want a polished online home
+                matching their studio aesthetic.
+              </p>
+              <ul class="checklist">
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Responsive editorial salon or spa website</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Organized treatment menu with pricing &amp; durations</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Appointment booking flow &amp; lookbook gallery</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Local SEO basics so nearby clients find your studio</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="price-panel">
+              <span class="micro-label" style="margin-bottom: 0;">Delivery Time</span>
+              <p style="margin: 0; font-weight: 600; color: var(--green); font-size: 1.1rem;">
+                7 days for a salon or spa website
+              </p>
+              <p style="margin: 0; font-size: 0.9rem; color: var(--muted);">
+                Multi-branch studios or custom booking management apps are
+                scoped clearly in milestones.
+              </p>
+              <a href="/#contact" class="btn btn-primary" style="width: 100%;">
+                Request a Salon Website Quote
+              </a>
+              <a
+                href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+                style="width: 100%;"
+              >
+                View Profile on Upwork
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Process</span>
+            <h2>Four calm steps from menu list to launch.</h2>
+            <p>
+              Simple communication while you stay focused on clients in the
+              chair.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Discover</h3>
+              <p>
+                We collect your service list, pricing tiers, studio photos,
+                brand palette, and preferred appointment booking setup.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Design</h3>
+              <p>
+                I create a serene, spacious layout that frames your gallery
+                photography and makes service categories easy to compare.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Develop</h3>
+              <p>
+                Your menu, gallery, and booking flows are built for smooth
+                mobile tapping, with a live preview link for quick adjustments.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Launch</h3>
+              <p>
+                We test every booking link and contact form, publish on your
+                domain, and hand over clean files ready to link from Instagram
+                and Google Maps.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">FAQ</span>
+            <h2>Questions salon and spa owners ask.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>Can clients see treatment durations and starting prices before booking?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Yes. Your service menu can group haircuts, coloring, facials,
+                massages, and bridal packages with clear durations, starting
+                prices, and brief descriptions so clients book the exact slot
+                they need.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can the salon website link to our existing booking calendar?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Yes. We can connect directly to your current salon booking
+                platform or build a dedicated appointment request form where
+                clients pick their service, preferred stylist, and time window.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Will our hair and spa gallery still load quickly on mobile?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Yes. Gallery images are sized cleanly and laid out in responsive
+                grids so lookbook photos, studio interiors, and treatment spaces
+                look crisp without slowing down mobile browsing.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding-top: 16px;">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <h2>Ready for a website as polished as your studio?</h2>
+              <p>
+                Share your service list and vision for a straightforward quote —
+                or start with protected payments on Upwork.
+              </p>
+            </div>
+            <div class="cta-actions">
+              <a href="/#contact" class="btn btn-light-outline">Contact Me</a>
+              <a
+                href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-coral"
+              >
+                Hire me on Upwork
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <p class="footer-title">Emad Khan</p>
+            <p class="footer-muted">
+              Frontend &amp; React developer based in Karachi, Pakistan —
+              building business websites, web apps, and dashboards for clients
+              worldwide.
+            </p>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Portfolio</span>
+            <a href="/">Home</a>
+            <a href="/#work">Selected Work</a>
+            <a href="/#services">Services</a>
+            <a href="/#contact">Contact</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Direct</span>
+            <a href="mailto:emadkhan.yousufzai@gmail.com">emadkhan.yousufzai@gmail.com</a>
+            <a href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e" target="_blank" rel="noopener noreferrer">Upwork Profile</a>
+            <a href="https://www.linkedin.com/in/emaddkhan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/emaddkhan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Emad Khan. All rights reserved.</span>
+          <span>Website Design for Salons and Spas</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

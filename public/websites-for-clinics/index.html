@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Design for Clinics | Emad Khan</title>
+    <meta
+      name="description"
+      content="Professional website design for clinics and medical centers featuring doctor profiles, appointment booking, department directories, and clear patient info from $200."
+    />
+    <link
+      rel="canonical"
+      href="https://emad-portfolio-omega.vercel.app/websites-for-clinics"
+    />
+    <meta property="og:title" content="Website Design for Clinics | Emad Khan" />
+    <meta
+      property="og:description"
+      content="Professional website design for clinics and medical centers featuring doctor profiles, appointment booking, department directories, and clear patient info from $200."
+    />
+    <meta
+      property="og:url"
+      content="https://emad-portfolio-omega.vercel.app/websites-for-clinics"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Emad Khan" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Website Design for Clinics | Emad Khan" />
+    <meta
+      name="twitter:description"
+      content="Professional website design for clinics and medical centers featuring doctor profiles and appointment booking."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can each doctor have their own profile with specialties and visiting hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Each physician or specialist gets a dedicated profile card or page displaying their credentials, department, consultation hours, and a direct appointment request link."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does appointment booking work for multi-department clinics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Patients select their department or doctor first, choose a preferred day and time window, and submit their contact information so your front desk receives organized inquiries instead of vague voicemails."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the clinic website be easy to read for older patients on mobile phones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every page uses high-contrast typography, generous tap targets, clear phone buttons, and straightforward navigation so patients of all ages can find clinic directions and hours effortlessly."
+            }
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --ivory: #fdf9f3;
+        --surface-low: #f7f3ed;
+        --surface-card: #ffffff;
+        --green: #002e27;
+        --green-mid: #14453d;
+        --green-light: #c9fbef;
+        --green-tint: #eaf3ef;
+        --coral: #ff6d53;
+        --coral-text: #ad321e;
+        --coral-ink: #3f0300;
+        --coral-tint: #ffede9;
+        --coral-tint-ink: #650900;
+        --ink: #1c1c18;
+        --muted: #404846;
+        --border: #c0c8c5;
+        --font-display: "Playfair Display", Georgia, serif;
+        --font-body: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--ivory);
+        color: var(--ink);
+        font-family: var(--font-body);
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: inherit; text-decoration: none; }
+      .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+      @media (min-width: 768px) { .container { padding: 0 28px; } }
+      @media (min-width: 1024px) { .container { padding: 0 32px; } }
+
+      .site-header {
+        position: sticky; top: 0; z-index: 40;
+        background: rgba(253, 249, 243, 0.92);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.7);
+      }
+      .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 74px; }
+      .brand { font-family: var(--font-display); font-size: 1.375rem; font-weight: 700; color: var(--green); letter-spacing: -0.02em; white-space: nowrap; }
+      .nav-links { display: none; align-items: center; gap: 28px; font-size: 0.9rem; font-weight: 500; color: var(--muted); }
+      .nav-links a:hover { color: var(--green); }
+      @media (min-width: 860px) { .nav-links { display: flex; } }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        padding: 12px 24px; min-height: 44px; border-radius: 9999px;
+        font-family: var(--font-body); font-size: 0.9rem; font-weight: 600; white-space: nowrap;
+        transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+        cursor: pointer;
+      }
+      .btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+      .btn-primary { background: var(--green); color: #ffffff; border: 1px solid var(--green); }
+      .btn-primary:hover { background: var(--green-mid); transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 46, 39, 0.16); }
+      .btn-coral { background: var(--coral); color: var(--coral-ink); border: 1px solid var(--coral); }
+      .btn-coral:hover { opacity: 0.94; transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.22); }
+      .btn-outline { background: var(--surface-card); color: var(--green); border: 1px solid var(--border); }
+      .btn-outline:hover { border-color: var(--green); background: var(--green-tint); transform: translateY(-2px); }
+      .btn-light-outline { background: transparent; color: #ffffff; border: 1px solid rgba(201, 251, 239, 0.45); }
+      .btn-light-outline:hover { background: var(--green-mid); border-color: var(--green-light); transform: translateY(-2px); }
+
+      .micro-label {
+        display: inline-block; font-size: 0.75rem; font-weight: 600;
+        letter-spacing: 0.09em; text-transform: uppercase; color: var(--coral-text); margin-bottom: 10px;
+      }
+      .hero {
+        padding: 64px 0 72px;
+        background: linear-gradient(135deg, var(--ivory) 0%, rgba(234, 243, 239, 0.65) 55%, rgba(255, 237, 233, 0.45) 100%);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.65);
+      }
+      @media (min-width: 768px) { .hero { padding: 88px 0 96px; } }
+      .hero-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+      @media (min-width: 960px) { .hero-grid { grid-template-columns: 1.35fr 0.85fr; gap: 48px; } }
+      .hero h1 {
+        font-family: var(--font-display); font-size: clamp(2.25rem, 4.8vw, 4rem);
+        line-height: 1.08; letter-spacing: -0.025em; color: var(--green); margin: 0 0 20px; text-wrap: balance;
+      }
+      .hero-intro { font-size: 1.05rem; color: var(--muted); max-width: 62ch; margin: 0 0 28px; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      .hero-card {
+        background: var(--surface-card); border: 1px solid var(--border);
+        border-radius: 24px; padding: 28px; box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05);
+      }
+      .hero-card-title { font-family: var(--font-display); font-size: 1.35rem; color: var(--green); margin: 0 0 14px; }
+      .checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+      .checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.92rem; color: var(--muted); }
+      .check-dot {
+        flex-shrink: 0; width: 22px; height: 22px; border-radius: 9999px;
+        background: var(--green-tint); color: var(--green);
+        display: inline-flex; align-items: center; justify-content: center;
+        font-size: 0.78rem; font-weight: 700; margin-top: 2px;
+      }
+
+      section { padding: 64px 0; }
+      @media (min-width: 768px) { section { padding: 84px 0; } }
+      .band-low {
+        background: var(--surface-low);
+        border-top: 1px solid rgba(192, 200, 197, 0.55);
+        border-bottom: 1px solid rgba(192, 200, 197, 0.55);
+      }
+      .section-head { max-width: 680px; margin-bottom: 36px; }
+      .section-head h2 {
+        font-family: var(--font-display); font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+        line-height: 1.15; letter-spacing: -0.02em; color: var(--green); margin: 0 0 12px; text-wrap: balance;
+      }
+      .section-head p { margin: 0; color: var(--muted); font-size: 0.98rem; }
+
+      .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+      @media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+      .grid-2-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+      @media (min-width: 680px) { .grid-2-3 { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 1024px) { .grid-2-3 { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+      .grid-4 { display: grid; grid-template-columns: 1fr; gap: 18px; }
+      @media (min-width: 640px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 1024px) { .grid-4 { grid-template-columns: repeat(4, 1fr); gap: 20px; } }
+
+      .card {
+        background: var(--surface-card); border: 1px solid var(--border); border-radius: 22px;
+        padding: 26px; display: flex; flex-direction: column; gap: 12px; height: 100%;
+        transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+      }
+      .card:hover { transform: translateY(-3px); border-color: rgba(0, 46, 39, 0.35); box-shadow: 0 10px 24px rgba(0, 46, 39, 0.06); }
+      .card h3 { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.25; color: var(--green); margin: 0; }
+      .card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+      .badge-num {
+        width: 40px; height: 40px; border-radius: 9999px;
+        display: inline-flex; align-items: center; justify-content: center;
+        font-size: 0.85rem; font-weight: 700; font-variant-numeric: tabular-nums;
+      }
+      .tone-coral { background: var(--coral-tint); color: var(--coral-tint-ink); }
+      .tone-green { background: var(--green-tint); color: var(--green); }
+
+      .pricing-box {
+        background: var(--surface-card); border: 1px solid var(--border); border-radius: 28px;
+        padding: 32px; display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center;
+        box-shadow: 0 6px 24px rgba(0, 46, 39, 0.05);
+      }
+      @media (min-width: 860px) { .pricing-box { grid-template-columns: 1.2fr 0.8fr; padding: 44px; gap: 40px; } }
+      .price-figure {
+        font-family: var(--font-display); font-size: clamp(2rem, 3.8vw, 3rem); font-weight: 700;
+        color: var(--green); line-height: 1.1; margin: 0 0 10px; font-variant-numeric: tabular-nums;
+      }
+      .price-panel {
+        background: var(--green-tint); border: 1px solid var(--border); border-radius: 20px;
+        padding: 24px; display: flex; flex-direction: column; gap: 16px;
+      }
+
+      .faq-list { max-width: 820px; display: flex; flex-direction: column; gap: 14px; }
+      .faq-item { background: var(--surface-card); border: 1px solid var(--border); border-radius: 18px; padding: 20px 24px; }
+      .faq-item summary {
+        list-style: none; cursor: pointer; font-weight: 600; font-size: 1.02rem; color: var(--green);
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-plus { color: var(--coral-text); font-size: 1.35rem; line-height: 1; transition: transform 180ms ease; flex-shrink: 0; }
+      .faq-item[open] .faq-plus { transform: rotate(45deg); }
+      .faq-item p { margin: 14px 0 0; color: var(--muted); font-size: 0.94rem; }
+
+      .cta-banner {
+        background: var(--green); color: #ffffff; border-radius: 28px;
+        padding: 36px 28px; display: flex; flex-direction: column; gap: 24px;
+      }
+      @media (min-width: 860px) {
+        .cta-banner { flex-direction: row; align-items: center; justify-content: space-between; padding: 48px; }
+      }
+      .cta-banner h2 { font-family: var(--font-display); font-size: clamp(1.65rem, 3vw, 2.35rem); line-height: 1.18; margin: 0 0 10px; color: #ffffff; }
+      .cta-banner p { margin: 0; color: var(--green-light); max-width: 56ch; font-size: 0.96rem; }
+      .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; flex-shrink: 0; }
+
+      .site-footer { background: var(--green); color: #ffffff; padding: 52px 0 40px; margin-top: 24px; }
+      .footer-top { display: grid; grid-template-columns: 1fr; gap: 28px; padding-bottom: 32px; border-bottom: 1px solid var(--green-mid); }
+      @media (min-width: 768px) { .footer-top { grid-template-columns: 1.6fr 1fr 1fr; } }
+      .footer-title { font-family: var(--font-display); font-size: 1.35rem; margin: 0 0 8px; }
+      .footer-muted { color: var(--green-light); font-size: 0.9rem; margin: 0; }
+      .footer-col { display: flex; flex-direction: column; gap: 8px; }
+      .footer-col-label { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green-light); margin-bottom: 4px; }
+      .footer-col a { font-size: 0.92rem; color: #ffffff; width: fit-content; }
+      .footer-col a:hover { color: var(--coral); }
+      .footer-bottom { padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.84rem; color: var(--green-light); }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="/" class="brand">Emad Khan</a>
+        <nav class="nav-links" aria-label="Page sections">
+          <a href="#problems">Challenges</a>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#process">Process</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a href="/#contact" class="btn btn-primary">Start a Project</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="micro-label">Healthcare &amp; Medical Clinics</span>
+            <h1>Websites for Clinics</h1>
+            <p class="hero-intro">
+              I design and develop accessible, well-organized websites for
+              medical clinics, polyclinics, and specialist practices so patients
+              can check doctor availability, understand each department, and
+              book an appointment without waiting on hold.
+            </p>
+            <div class="hero-actions">
+              <a href="/#contact" class="btn btn-primary">Plan Your Clinic Website</a>
+              <a href="#features" class="btn btn-outline">Explore Clinic Features</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Clinic website highlights">
+            <h2 class="hero-card-title">Organized around patient needs</h2>
+            <ul class="checklist">
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Searchable doctor profiles with qualifications and consultation schedules</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Department-aware appointment booking and callback requests</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Clear diagnostic, lab, and outpatient service directories</span>
+              </li>
+              <li>
+                <span class="check-dot" aria-hidden="true">✓</span>
+                <span>Legible, high-contrast mobile layouts built for stressed visitors</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="problems">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Patient Friction</span>
+            <h2>Where outdated clinic websites let patients down.</h2>
+            <p>
+              Patients searching for care are often anxious or short on time. A
+              disorganized site adds unnecessary calls for your reception staff
+              and pushes appointments elsewhere.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Hard-to-find doctor schedules</h3>
+              <p>
+                When specialist hours and credentials are buried in a PDF or
+                missing altogether, reception desks spend hours answering basic
+                availability questions by phone.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Overwhelming department menus</h3>
+              <p>
+                Multi-specialty clinics often cram dozens of medical services
+                onto a single wall of text, leaving families unsure which
+                physician or department handles their symptoms.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Poor mobile readability in urgent moments</h3>
+              <p>
+                Visitors looking up clinic directions, lab timings, or reception
+                numbers on their phones should not have to pinch-zoom through a
+                desktop-only webpage.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Clinic Essentials</span>
+            <h2>Features built for everyday clinic operations.</h2>
+            <p>
+              Effective website design for clinics reduces front-desk load while
+              giving every patient a calm, dependable digital front door.
+            </p>
+          </div>
+
+          <div class="grid-2-3">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Doctor Profiles</h3>
+              <p>
+                Structured profiles for every physician showing specialty,
+                medical education, clinic days, and languages spoken so patients
+                can choose with confidence.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Appointment Booking</h3>
+              <p>
+                Guided booking forms where patients pick a department, doctor,
+                and preferred time slot—or connect directly to your existing
+                clinic booking portal.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Medical Departments Directory</h3>
+              <p>
+                Clear breakdown of family medicine, pediatrics, dermatology,
+                physiotherapy, or diagnostics so visitors immediately know what
+                your facility offers.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Lab &amp; Visiting Hours</h3>
+              <p>
+                Scannable timetables for outpatient clinics, sample collection,
+                pharmacy hours, and weekend schedules that stay easy to read on
+                small screens.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">05</span>
+              <h3>Pre-Visit Preparation Guides</h3>
+              <p>
+                Helpful instructions for first-time visitors—covering ID, past
+                prescriptions, fasting rules for blood work, and parking access.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">06</span>
+              <h3>Branch Locations &amp; Direct Call</h3>
+              <p>
+                Embedded map links, landmark notes, and one-tap reception phone
+                buttons tailored for single clinics or multi-branch medical
+                centers.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <div class="container">
+          <div class="pricing-box">
+            <div>
+              <span class="micro-label">Clear Scope</span>
+              <h2 class="price-figure">Business Website from $200</h2>
+              <p style="margin: 0 0 18px; color: var(--muted);">
+                Straightforward fixed pricing for independent medical clinics
+                and specialist centers, with optional expansion for larger
+                doctor directories or custom admin dashboards.
+              </p>
+              <ul class="checklist">
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Mobile-friendly clinic pages with accessible contrast</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Doctor profiles &amp; structured department overview</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Appointment request form with email routing</span>
+                </li>
+                <li>
+                  <span class="check-dot" aria-hidden="true">✓</span>
+                  <span>Clean SEO structure for local medical searches</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="price-panel">
+              <span class="micro-label" style="margin-bottom: 0;">Turnaround</span>
+              <p style="margin: 0; font-weight: 600; color: var(--green); font-size: 1.1rem;">
+                7 days for a core clinic website
+              </p>
+              <p style="margin: 0; font-size: 0.9rem; color: var(--muted);">
+                Need a React patient/staff dashboard alongside your public site?
+                We can scope that in clear milestones.
+              </p>
+              <a href="/#contact" class="btn btn-primary" style="width: 100%;">
+                Get a Clinic Website Estimate
+              </a>
+              <a
+                href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+                style="width: 100%;"
+              >
+                View Profile on Upwork
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="band-low">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">Workflow</span>
+            <h2>From clinic brief to live patient resource.</h2>
+            <p>
+              A dependable four-stage build designed to keep admin teams
+              informed without interrupting clinical work.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <article class="card">
+              <span class="badge-num tone-coral">01</span>
+              <h3>Discover</h3>
+              <p>
+                We gather your list of departments, doctor rosters, visiting
+                timings, and how your front desk prefers to receive bookings.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">02</span>
+              <h3>Design</h3>
+              <p>
+                I structure clear navigation, calm color contrast, and scannable
+                doctor profile cards that work smoothly on every phone.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-coral">03</span>
+              <h3>Develop</h3>
+              <p>
+                Your clinic pages and appointment forms are built with clean,
+                fast-loading code and shared via staging links for review.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="badge-num tone-green">04</span>
+              <h3>Launch</h3>
+              <p>
+                Once your team verifies doctor details and booking tests, we
+                deploy live and hand over full code ownership.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="container">
+          <div class="section-head">
+            <span class="micro-label">FAQ</span>
+            <h2>Common questions from clinic administrators.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>Can each doctor have their own profile with specialties and visiting hours?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Yes. Each physician or specialist gets a dedicated profile card
+                or page displaying their credentials, department, consultation
+                hours, and a direct appointment request link.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How does appointment booking work for multi-department clinics?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Patients select their department or doctor first, choose a
+                preferred day and time window, and submit their contact
+                information so your front desk receives organized inquiries
+                instead of vague voicemails.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Will the clinic website be easy to read for older patients on mobile phones?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Yes. Every page uses high-contrast typography, generous tap
+                targets, clear phone buttons, and straightforward navigation so
+                patients of all ages can find clinic directions and hours
+                effortlessly.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding-top: 16px;">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <h2>Give your clinic a clear, reliable website.</h2>
+              <p>
+                Tell me about your doctors, departments, and timeline for a
+                straightforward quote — or start with protected payments on
+                Upwork.
+              </p>
+            </div>
+            <div class="cta-actions">
+              <a href="/#contact" class="btn btn-light-outline">Contact Me</a>
+              <a
+                href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-coral"
+              >
+                Hire me on Upwork
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <p class="footer-title">Emad Khan</p>
+            <p class="footer-muted">
+              Frontend &amp; React developer based in Karachi, Pakistan —
+              building business websites, web apps, and dashboards for clients
+              worldwide.
+            </p>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Portfolio</span>
+            <a href="/">Home</a>
+            <a href="/#work">Selected Work</a>
+            <a href="/#services">Services</a>
+            <a href="/#contact">Contact</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-label">Direct</span>
+            <a href="mailto:emadkhan.yousufzai@gmail.com">emadkhan.yousufzai@gmail.com</a>
+            <a href="https://www.upwork.com/freelancers/~015e4632bd4fc2b79e" target="_blank" rel="noopener noreferrer">Upwork Profile</a>
+            <a href="https://www.linkedin.com/in/emaddkhan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/emaddkhan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Emad Khan. All rights reserved.</span>
+          <span>Website Design for Clinics</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
