@@ -281,7 +281,7 @@ export function Header({ onStartProject }: HeaderProps) {
               href="#contact"
               onClick={handleStartProjectClick}
               strength={0.18}
-              className="hidden sm:inline-flex items-center justify-center px-4 md:px-5 py-2.5 min-h-[40px] rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md md:text-label-lg hover:opacity-95 hover:shadow-md transition-all duration-state-change whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary-container"
+              className="hidden lg:inline-flex items-center justify-center px-5 py-2.5 min-h-[40px] rounded-full bg-secondary-container text-on-secondary-container font-label text-label-lg hover:opacity-95 hover:shadow-md transition-all duration-state-change whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary-container"
             >
               <span>Start a Project</span>
             </MagneticLink>
