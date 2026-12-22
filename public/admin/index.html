@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Content Dashboard | Emad Khan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/admin/admin.css" />
+  </head>
+  <body>
+    <!-- LOGIN VIEW -->
+    <div id="login-view" class="login-shell">
+      <div class="login-card">
+        <div class="login-brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-name">Emad Khan</span>
+        </div>
+        <span class="micro-label">Private Workspace</span>
+        <h1>Content Dashboard</h1>
+        <p class="login-sub">
+          Publish, edit, and preview static SEO pages for the portfolio without touching code.
+        </p>
+
+        <div id="login-env-notice" class="notice notice-info hidden" role="status"></div>
+        <div id="login-error" class="notice notice-error hidden" role="alert"></div>
+
+        <form id="login-form" class="login-form" novalidate>
+          <div class="field">
+            <label for="admin-password">Admin Password</label>
+            <input
+              id="admin-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Enter admin password"
+              required
+            />
+          </div>
+          <button id="login-submit" type="submit" class="btn btn-coral btn-full">
+            Sign In to Dashboard
+          </button>
+        </form>
+
+        <div id="preview-mode-box" class="preview-box hidden">
+          <div class="preview-box-title">Preview Environment Detected</div>
+          <p class="preview-box-text">
+            <code>ADMIN_PASSWORD</code> is not set in this local preview server. You can open the dashboard in Preview Mode to test editing, live preview, and local static generation (not live GitHub deployment).
+          </p>
+          <button id="preview-mode-btn" type="button" class="btn btn-outline btn-full">
+            Open in Preview Mode
+          </button>
+        </div>
+
+        <div class="login-footer">
+          <a href="/" class="back-link">&larr; Back to Portfolio</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- DASHBOARD VIEW -->
+    <div id="dashboard-view" class="dashboard-shell hidden">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <div class="topbar-left">
+            <a href="/" class="topbar-brand">
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span>Emad Khan</span>
+            </a>
+            <span class="topbar-divider" aria-hidden="true">/</span>
+            <span class="topbar-title">Content Dashboard</span>
+            <span id="mode-pill" class="mode-tag">Live Mode</span>
+          </div>
+          <div class="topbar-actions">
+            <a href="/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+              View Site &nearr;
+            </a>
+            <button id="logout-btn" type="button" class="btn btn-outline btn-sm">
+              Sign Out
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div id="mode-banner" class="mode-banner hidden">
+        <div class="mode-banner-inner">
+          <strong>Preview Mode (Local Only):</strong> Publishing saves to local <code>content/pages.json</code> and rebuilds local static files for testing. To publish live to GitHub &amp; Vercel, configure <code>ADMIN_PASSWORD</code>, <code>ADMIN_SECRET</code>, and <code>GITHUB_TOKEN</code> in Vercel Environment Variables.
+        </div>
+      </div>
+
+      <main class="workspace">
+        <!-- LEFT SIDEBAR: EXISTING PAGES -->
+        <aside class="sidebar" aria-label="Existing pages">
+          <div class="sidebar-head">
+            <div>
+              <span class="micro-label">Site Directory</span>
+              <h2 class="sidebar-title">
+                All Pages <span id="page-count" class="count-tag">0</span>
+              </h2>
+            </div>
+            <button id="new-page-btn" type="button" class="btn btn-coral btn-sm">
+              + New Page
+            </button>
+          </div>
+
+          <div class="sidebar-filters">
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search title, slug, or question..."
+              aria-label="Search pages"
+            />
+            <select id="category-filter" aria-label="Filter by category">
+              <option value="all">All Categories</option>
+              <option value="Websites for">Websites for</option>
+              <option value="Services">Services</option>
+              <option value="Hire">Hire</option>
+              <option value="Guides">Guides</option>
+            </select>
+          </div>
+
+          <div id="pages-list" class="pages-list" role="list">
+            <div class="empty-state">Loading pages...</div>
+          </div>
+        </aside>
+
+        <!-- RIGHT PANEL: EDITOR FORM -->
+        <section class="editor-panel" aria-label="Page editor">
+          <div class="editor-head">
+            <div>
+              <span id="editor-micro" class="micro-label">Create Page</span>
+              <h2 id="editor-heading" class="editor-title">Add a New Static SEO Page</h2>
+            </div>
+            <div class="editor-head-actions">
+              <a
+                id="view-page-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm hidden"
+              >
+                Open Page &nearr;
+              </a>
+              <button id="preview-btn" type="button" class="btn btn-outline btn-sm">
+                Live Preview
+              </button>
+            </div>
+          </div>
+
+          <div id="form-feedback" class="notice hidden" role="status"></div>
+
+          <form id="page-form" class="page-form" novalidate>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="field-category">Category <span class="req">*</span></label>
+                <select id="field-category" name="categorySelect">
+                  <option value="Websites for">Websites for</option>
+                  <option value="Services">Services</option>
+                  <option value="Hire">Hire</option>
+                  <option value="Guides">Guides</option>
+                  <option value="__custom__">Custom Category...</option>
+                </select>
+              </div>
+
+              <div id="custom-category-wrap" class="field hidden">
+                <label for="field-custom-category">Custom Category Name <span class="req">*</span></label>
+                <input
+                  id="field-custom-category"
+                  type="text"
+                  maxlength="60"
+                  placeholder="e.g. Industries or Comparisons"
+                />
+              </div>
+
+              <div class="field">
+                <label>Current Publish Stage</label>
+                <div id="stage-info-box" class="stage-info-box">
+                  <span id="stage-badge" class="mini-tag">New Page</span>
+                  <span id="stage-timestamps" class="stage-timestamps">Not published yet</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="field-heading">Heading (H1) <span class="req">*</span></label>
+                <input
+                  id="field-heading"
+                  name="heading"
+                  type="text"
+                  maxlength="140"
+                  placeholder="e.g. Websites for Veterinary Clinics"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="field-slug">
+                  URL Slug <span class="req">*</span>
+                  <span id="slug-status" class="slug-hint"></span>
+                </label>
+                <div class="slug-input-wrap">
+                  <span class="slug-prefix">/</span>
+                  <input
+                    id="field-slug"
+                    name="slug"
+                    type="text"
+                    maxlength="80"
+                    placeholder="websites-for-veterinary-clinics"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="field-question">Primary Question <span class="req">*</span></label>
+              <input
+                id="field-question"
+                name="question"
+                type="text"
+                maxlength="220"
+                placeholder="e.g. What does a veterinary clinic website need to book more appointments?"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="field-answer">
+                Direct Answer (also used for SEO meta description) <span class="req">*</span>
+                <span id="answer-count" class="char-count">0 / 900</span>
+              </label>
+              <textarea
+                id="field-answer"
+                name="answer"
+                rows="3"
+                maxlength="900"
+                placeholder="Clear, concise 2-3 sentence answer directly addressing the visitor's question."
+                required
+              ></textarea>
+            </div>
+
+            <div class="field">
+              <label for="field-main-content">
+                Main Content <span class="req">*</span>
+                <span class="field-tip">Separate paragraphs with a blank line</span>
+              </label>
+              <textarea
+                id="field-main-content"
+                name="mainContent"
+                rows="7"
+                maxlength="12000"
+                placeholder="Write detailed, helpful copy explaining the scope, common challenges, and how Emad designs and develops the solution..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="price-card">
+              <div class="price-card-head">
+                <div>
+                  <span class="micro-label">Pricing Policy</span>
+                  <h3>Price Range (Always Min &ndash; Max)</h3>
+                </div>
+                <div id="price-preview" class="price-preview">$200&ndash;$450</div>
+              </div>
+              <div class="form-grid-3">
+                <div class="field">
+                  <label for="field-price-min">Minimum Price <span class="req">*</span></label>
+                  <input
+                    id="field-price-min"
+                    name="priceMin"
+                    type="number"
+                    min="1"
+                    step="1"
+                    value="200"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="field-price-max">Maximum Price <span class="req">*</span></label>
+                  <input
+                    id="field-price-max"
+                    name="priceMax"
+                    type="number"
+                    min="2"
+                    step="1"
+                    value="450"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="field-currency">Currency</label>
+                  <select id="field-currency" name="currency">
+                    <option value="USD">USD ($)</option>
+                    <option value="EUR">EUR (&euro;)</option>
+                    <option value="GBP">GBP (&pound;)</option>
+                    <option value="PKR">PKR (PKR)</option>
+                    <option value="AED">AED (AED)</option>
+                  </select>
+                </div>
+              </div>
+              <p class="price-note">
+                Ranges only &mdash; maximum must be strictly greater than minimum (no single fixed prices).
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="field-features">
+                Features (one per line) <span class="req">*</span>
+                <span class="field-tip">Optional format: Feature Title: Short description</span>
+              </label>
+              <textarea
+                id="field-features"
+                name="features"
+                rows="5"
+                placeholder="Mobile-First Responsive Layout: Fast, clean experience on phones and desktops&#10;Online Appointment Request Form: Capture inquiries with clear service selection&#10;SEO-Ready Page Structure: Semantic headings, clean meta tags, and fast load speed"
+                required
+              ></textarea>
+            </div>
+
+            <div class="faq-builder">
+              <div class="faq-builder-head">
+                <div>
+                  <span class="micro-label">Structured Data</span>
+                  <h3>FAQ Builder <span class="req">*</span></h3>
+                </div>
+                <button id="add-faq-btn" type="button" class="btn btn-outline btn-sm">
+                  + Add FAQ
+                </button>
+              </div>
+              <div id="faq-rows" class="faq-rows"></div>
+            </div>
+
+            <div class="publish-block">
+              <div class="form-actions">
+                <button id="reset-btn" type="button" class="btn btn-ghost">
+                  Clear Form
+                </button>
+                <div class="form-actions-right">
+                  <button id="preview-btn-bottom" type="button" class="btn btn-outline">
+                    Preview Page
+                  </button>
+                  <button id="publish-testing-btn" type="submit" class="btn btn-coral">
+                    Publish to Testing (Omega)
+                  </button>
+                  <button id="publish-main-btn" type="button" class="btn btn-green">
+                    Approve &amp; Publish to Main
+                  </button>
+                </div>
+              </div>
+              <p id="main-publish-note" class="main-publish-note">
+                Main publish setup required: GITHUB_REPO_MAIN (aur token ko us repo ki Contents write permission) set karen
+              </p>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <!-- MAIN PUBLISH CONFIRMATION MODAL -->
+    <div id="confirm-main-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-main-title">
+      <div class="confirm-card">
+        <span class="micro-label">Main Site Approval</span>
+        <h3 id="confirm-main-title" class="confirm-title">Approve &amp; Publish to Main</h3>
+        <p class="confirm-text">
+          Ye page main site par live ho jayega &mdash; static HTML, sitemap.xml, aur llms.txt update ho jayenge.
+        </p>
+        <div class="confirm-target-box">
+          <div class="confirm-target-label">Page to publish live</div>
+          <div id="confirm-main-heading" class="confirm-target-heading"></div>
+          <div id="confirm-main-slug" class="confirm-target-slug"></div>
+        </div>
+        <div class="confirm-actions">
+          <button id="cancel-main-btn" type="button" class="btn btn-outline">
+            Cancel
+          </button>
+          <button id="confirm-main-submit-btn" type="button" class="btn btn-green">
+            Yes, Publish to Main
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIVE PREVIEW MODAL -->
+    <div id="preview-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="preview-modal-title">
+      <div class="modal-shell">
+        <div class="modal-head">
+          <div>
+            <span class="micro-label">Static Template Preview</span>
+            <h3 id="preview-modal-title" class="modal-title">/preview-slug</h3>
+          </div>
+          <div class="modal-head-actions">
+            <div class="viewport-toggle" role="group" aria-label="Preview width">
+              <button type="button" class="vp-btn active" data-vp="desktop">Desktop</button>
+              <button type="button" class="vp-btn" data-vp="mobile">Mobile</button>
+            </div>
+            <button id="close-preview-btn" type="button" class="btn btn-outline btn-sm">
+              Close &times;
+            </button>
+          </div>
+        </div>
+        <div class="modal-body">
+          <iframe
+            id="preview-iframe"
+            title="Live static page preview"
+            sandbox=""
+            class="preview-frame"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script src="/admin/admin.js" defer></script>
+  </body>
+</html>

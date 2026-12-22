@@ -1,0 +1,2337 @@
+{
+  "generatedAt": "2026-12-22T17:55:37.013Z",
+  "totalPages": 72,
+  "pages": [
+    {
+      "slug": "",
+      "url": "https://emad-portfolio-omega.vercel.app/",
+      "category": "Home",
+      "microLabel": "Portfolio Homepage",
+      "title": "Emad Khan | Frontend & React Developer",
+      "heading": "Emad Khan — Frontend & React Developer",
+      "metaDescription": "Frontend & React developer based in Karachi, Pakistan building fast business websites, landing pages, and React web apps remotely for clients worldwide.",
+      "question": "What services does Emad Khan offer?",
+      "answer": "Custom business websites, landing pages, website redesigns, and interactive React dashboards built remotely from Karachi.",
+      "priceText": "",
+      "features": [],
+      "faqs": [],
+      "source": "homepage",
+      "status": "published"
+    },
+    {
+      "slug": "admin-panel-development",
+      "url": "https://emad-portfolio-omega.vercel.app/admin-panel-development",
+      "category": "Services",
+      "microLabel": "Internal Tools & Dashboards",
+      "title": "Admin Panel Development | Emad Khan",
+      "heading": "Admin Panel Development",
+      "metaDescription": "Custom admin panel development in React by Emad Khan, a Karachi-based frontend developer working remotely. Role-based tables, filters, and forms from $420.",
+      "question": "How much does custom admin panel development cost?",
+      "answer": "I'm Emad Khan, a Karachi-based React and frontend developer working remotely with teams worldwide to design and build clean, role-based admin panels that replace messy spreadsheets with fast operational workflows.",
+      "priceText": "Admin Panels from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does custom admin panel development cost?",
+          "answer": "Custom React admin panels start from $420 for a core multi-view setup. Final pricing depends on how many user roles, tables, forms, and API integrations you need, or you can hire me hourly at $15/hr."
+        },
+        {
+          "question": "How long does it take to build a custom admin panel?",
+          "answer": "A standard admin panel with authentication, dashboard cards, and core CRUD modules typically takes around 10 to 14 days. Larger multi-role platforms are split into weekly milestones so your team can review progress early."
+        },
+        {
+          "question": "What do I need to prepare before starting an admin panel project?",
+          "answer": "You only need a list of user roles, the main records your team manages, and any existing API documentation or database fields. If you do not have UI wireframes yet, I can design the screens directly before coding."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "best-features-for-a-dentist-website",
+      "url": "https://emad-portfolio-omega.vercel.app/best-features-for-a-dentist-website",
+      "category": "Guides",
+      "microLabel": "Dental Website Guide",
+      "title": "Best Features for a Dentist Website | Emad Khan",
+      "heading": "Best Features for a Dentist Website",
+      "metaDescription": "What are the best features for a dentist website? Online appointment booking, clear treatment pages, smile galleries, dentist bios, emergency info, and fast mobile UX.",
+      "question": "What is the most important feature on a dentist website?",
+      "answer": "The best features for a dentist website are online appointment booking, plain-language treatment pages, a fast-loading smile gallery, warm dentist and hygienist profiles, prominent emergency toothache contact info, and transparent insurance or first-visit details—all wrapped in a calm, mobile-friendly design. I'm Emad Khan, a Karachi-based frontend and React developer working remotely with clinics and practices to build dental websites starting from $200.",
+      "priceText": "Dental Business Websites from $200",
+      "features": [],
+      "faqs": [
+        {
+          "question": "What is the most important feature on a dentist website?",
+          "answer": "Easy online appointment booking paired with a prominent tap-to-call button is the single most impactful feature. Most prospective patients search on mobile outside clinic hours and prefer booking or requesting a slot immediately."
+        },
+        {
+          "question": "How much does a modern dentist website cost?",
+          "answer": "A custom responsive website for a dental clinic starts from $200, while redesigning an existing outdated practice site starts from $150. That covers treatment sections, team bios, booking flow, and mobile optimization."
+        },
+        {
+          "question": "Should a dental website include pricing or insurance information?",
+          "answer": "Yes, sharing accepted insurance plans, payment flexibility, or starting consultation notes builds immediate transparency. Even when exact clinical fees require an exam, explaining how billing works reduces patient anxiety."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "booking-website-development",
+      "url": "https://emad-portfolio-omega.vercel.app/booking-website-development",
+      "category": "Services",
+      "microLabel": "Appointments & Scheduling Websites",
+      "title": "Booking Website Development | Emad Khan",
+      "heading": "Booking Website Development",
+      "metaDescription": "Custom booking website development by Emad Khan, a Karachi-based frontend and React developer working remotely. Online appointment flows starting from $200.",
+      "question": "How much does a booking website cost?",
+      "answer": "I'm Emad Khan, a Karachi-based React and frontend developer working remotely with service businesses to design and develop booking websites that turn visitors into confirmed appointments around the clock.",
+      "priceText": "Booking Websites from $200",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a booking website cost?",
+          "answer": "A responsive business website with online appointment booking starts from $200. If you only need a single-page booking funnel, pricing starts from $100, while custom React scheduling dashboards start from $420."
+        },
+        {
+          "question": "How long does it take to launch a booking website?",
+          "answer": "Most standard service booking websites launch in about 7 days once your service list, hours, and booking preferences are ready. Custom multi-staff dashboards typically take around 14 days."
+        },
+        {
+          "question": "Do I need paid scheduling software to accept bookings on my website?",
+          "answer": "Not necessarily. You can start with a structured booking request form that emails or routes inquiries directly to you, or connect free and paid tools like Cal.com or Calendly whenever you want live calendar sync."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "business-website-development",
+      "url": "https://emad-portfolio-omega.vercel.app/business-website-development",
+      "category": "Services",
+      "microLabel": "Small & Growing Businesses",
+      "title": "Business Website Development | Emad Khan",
+      "heading": "Business Website Development",
+      "metaDescription": "Reliable business website development by Emad Khan from $200 in 7 days. Responsive multi-page websites with contact forms, clear service pages, and local SEO.",
+      "question": "What is included in a $200 business website?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer focused on business website development—designing and developing fast, multi-page websites that help local and remote businesses look credible online and turn visitors into direct inquiries.",
+      "priceText": "Business Website from $200",
+      "features": [],
+      "faqs": [
+        {
+          "question": "What is included in a $200 business website?",
+          "answer": "A custom responsive website tailored to your business—including hero, services overview, about/credentials, FAQ, working inquiry form, mobile navigation, and basic on-page SEO setup."
+        },
+        {
+          "question": "What do you need from me to get started?",
+          "answer": "A short overview of your services, your contact details, any logo or photos you want included, and examples of sites whose clean feel you like."
+        },
+        {
+          "question": "Can you add extra features like a booking form or custom dashboard later?",
+          "answer": "Yes. Your website is built cleanly so we can add extra pages, booking links, or a React web app module whenever your business grows."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "corporate-website-development",
+      "url": "https://emad-portfolio-omega.vercel.app/corporate-website-development",
+      "category": "Services",
+      "microLabel": "Company & Enterprise Sites",
+      "title": "Corporate Website Development | Emad Khan",
+      "heading": "Corporate Website Development",
+      "metaDescription": "Clean corporate website development by Emad Khan, a Karachi-based frontend and React developer working remotely. Structured company websites starting from $200.",
+      "question": "How much does corporate website development cost?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with growing companies, agencies, and B2B firms to build composed, structured corporate websites that present your capabilities, leadership, and contact channels with authority.",
+      "priceText": "Corporate Websites from $200",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does corporate website development cost?",
+          "answer": "A clean multi-page corporate website starts from $200, while redesigning an outdated company site starts from $150. Larger multi-division sites or companion client dashboards from $420 are scoped transparently upfront."
+        },
+        {
+          "question": "How long does it take to build a corporate website?",
+          "answer": "A standard 4-to-6 page corporate website typically takes 7 to 10 days once company copy and branding assets are approved. Larger builds are delivered in scheduled weekly milestones for easy internal review."
+        },
+        {
+          "question": "Can our internal team maintain or expand the corporate website later?",
+          "answer": "Yes. Every project is delivered with clean, readable component code and straightforward structure so your internal developers—or me on an hourly $15/hr basis—can add pages or updates smoothly."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "crm-dashboard-development",
+      "url": "https://emad-portfolio-omega.vercel.app/crm-dashboard-development",
+      "category": "Services",
+      "microLabel": "Sales & Lead CRM Interfaces",
+      "title": "CRM Dashboard Development | Emad Khan",
+      "heading": "CRM Dashboard Development",
+      "metaDescription": "Custom CRM dashboard development in React by Emad Khan, a Karachi-based frontend developer working remotely. Lead pipelines, contacts, and activity logs from $420.",
+      "question": "How much does custom CRM dashboard development cost?",
+      "answer": "I'm Emad Khan, a Karachi-based React and frontend developer working remotely with agencies and sales teams to design and build lightweight, custom CRM dashboards focused on the leads, pipelines, and follow-ups you actually track.",
+      "priceText": "CRM Dashboards from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does custom CRM dashboard development cost?",
+          "answer": "A core custom React CRM dashboard with lead tables, pipeline stages, and contact details starts from $420. Extra integrations or custom workflows can be scoped by milestone or billed at $15/hr."
+        },
+        {
+          "question": "How long does it take to build a custom CRM dashboard?",
+          "answer": "A lean v1 CRM covering authentication, lead pipelines, contact profiles, and follow-up notes typically takes around 14 days. Additional reporting or automation views can follow in weekly phases."
+        },
+        {
+          "question": "Can a custom CRM receive leads automatically from our business website?",
+          "answer": "Yes. When connected to your backend API or Firebase database, submissions from your website contact or quote forms can appear directly inside your CRM's New Leads queue."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "custom-web-app-development",
+      "url": "https://emad-portfolio-omega.vercel.app/custom-web-app-development",
+      "category": "Services",
+      "microLabel": "Interactive React Web Apps",
+      "title": "Custom Web App Development | Emad Khan",
+      "heading": "Custom Web App Development",
+      "metaDescription": "Custom web app development in React by Emad Khan, a Karachi-based frontend developer working remotely. Tailored workflows, APIs, and dashboards from $420.",
+      "question": "How much does custom web app development cost?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with startups and businesses to design and build custom web applications that fit your exact workflow rather than forcing you into rigid off-the-shelf software.",
+      "priceText": "Custom Web Apps from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does custom web app development cost?",
+          "answer": "Focused React web apps and interactive MVP dashboards start from $420. More complex multi-module apps are scoped by milestone upfront or billed flexibly at $15/hr."
+        },
+        {
+          "question": "How long does it take to build a custom web application?",
+          "answer": "A lean MVP with core authentication, interactive views, and API integration generally takes around 14 days. Larger apps with multiple roles and integrations are shipped in steady weekly milestones."
+        },
+        {
+          "question": "What is the difference between a business website and a custom web app?",
+          "answer": "A business website mainly informs visitors and captures leads, while a custom web app lets users log in, interact with live data, filter records, or complete multi-step workflows inside the browser."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "e-commerce-website-development",
+      "url": "https://emad-portfolio-omega.vercel.app/e-commerce-website-development",
+      "category": "Services",
+      "microLabel": "Online Store Development",
+      "title": "E-Commerce Website Development | Emad Khan",
+      "heading": "E-Commerce Website Development",
+      "metaDescription": "Custom e-commerce website development by Emad Khan, a Karachi-based frontend and React developer working remotely. Fast mobile storefronts starting from $200.",
+      "question": "How much does it cost to develop an e-commerce website?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with retail brands and founders to design and develop fast, mobile-first e-commerce websites that make browsing products and completing orders effortless.",
+      "priceText": "Storefronts from $200 · Dashboards from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does it cost to develop an e-commerce website?",
+          "answer": "A starter responsive e-commerce storefront starts from $200, while a single-product sales landing page starts from $100. Full custom React storefronts paired with an order and inventory admin dashboard start from $420."
+        },
+        {
+          "question": "How long does e-commerce website development take?",
+          "answer": "A focused starter storefront typically takes 7 days, whereas a larger custom React store with search filters and an admin panel usually takes around 14 days depending on product complexity."
+        },
+        {
+          "question": "What do I need ready to start building an online store?",
+          "answer": "Have your product list, clear photos, prices, shipping/return rules, and preferred payment or cash-on-delivery flow ready. You can start with a small launch catalog and add more products as you grow."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "figma-to-react-development",
+      "url": "https://emad-portfolio-omega.vercel.app/figma-to-react-development",
+      "category": "Services",
+      "microLabel": "Design-to-Code Engineering",
+      "title": "Figma to React Development | Emad Khan",
+      "heading": "Figma to React Development",
+      "metaDescription": "Pixel-accurate Figma to React development by Emad Khan, a Karachi-based frontend developer working remotely. Clean Tailwind CSS components from $100 or $15/hr.",
+      "question": "How much does Figma to React conversion cost?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with designers, agencies, and founders to convert Figma files into clean, responsive, production-ready React and Tailwind CSS code that honors every spacing and typography detail.",
+      "priceText": "Figma to React from $100 · Hourly at $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does Figma to React conversion cost?",
+          "answer": "Converting a single landing page Figma design into responsive React code starts from $100, a multi-page website starts from $200, and interactive multi-view dashboards start from $420. Ongoing component work is $15/hr."
+        },
+        {
+          "question": "Do I need both desktop and mobile Figma frames before starting?",
+          "answer": "Having both is helpful, but desktop frames alone are completely fine. I handle responsive tablet and mobile adaptations carefully so every screen down to 360px stays clean with zero horizontal scrolling."
+        },
+        {
+          "question": "How long does it take to convert a Figma design into React?",
+          "answer": "A single landing page typically takes around 3 days, a standard multi-page business website takes about 7 days, and a multi-screen React dashboard generally takes around 10 to 14 days."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "freelance-frontend-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/freelance-frontend-developer",
+      "category": "Hire",
+      "microLabel": "Independent UI & Web Engineer",
+      "title": "Freelance Frontend Developer | Emad Khan",
+      "heading": "Freelance Frontend Developer",
+      "metaDescription": "Hire freelance frontend developer Emad Khan from Karachi working remotely worldwide. Clean responsive websites from $100–$200, React apps from $420, or $15/hr.",
+      "question": "How much does a freelance frontend developer charge per hour or project?",
+      "answer": "I'm Emad Khan, a Karachi-based freelance frontend and React developer working remotely with businesses, designers, and product teams to craft responsive websites, clean UI components, and fast browser experiences without agency overhead.",
+      "priceText": "Hourly at $15/hr · Fixed Sites from $100",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a freelance frontend developer charge per hour or project?",
+          "answer": "My freelance frontend rate is $15/hr for ongoing work, bug fixes, and UI sprints. Fixed-scope builds start from $100 for landing pages, $150 for redesigns, $200 for business websites, and $420 for React dashboards."
+        },
+        {
+          "question": "Can a freelance frontend developer both design and code my website?",
+          "answer": "Yes. I handle both clean visual layout design and responsive frontend code directly, or I can develop faithfully from Figma files prepared by your designer."
+        },
+        {
+          "question": "What happens if I need small changes after my website launches?",
+          "answer": "Because you own clean, well-organized code, you can have any developer update it—or reach out to me anytime for quick pay-as-you-go updates at $15/hr."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "freelance-react-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/freelance-react-developer",
+      "category": "Hire",
+      "microLabel": "Independent React Specialist",
+      "title": "Freelance React Developer | Emad Khan",
+      "heading": "Freelance React Developer",
+      "metaDescription": "Hire freelance React developer Emad Khan from Karachi working remotely. Custom React apps, dashboards from $420, websites from $200, and hourly work at $15/hr.",
+      "question": "How much does a freelance React developer charge?",
+      "answer": "I'm Emad Khan, a Karachi-based freelance React and frontend developer working remotely with clients worldwide to design and develop responsive React websites, dashboards, and interactive web applications with clear milestones and honest communication.",
+      "priceText": "Freelance React at $15/hr · Fixed from $100",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a freelance React developer charge?",
+          "answer": "My freelance rate is $15/hr for ongoing tasks and feature sprints. For fixed-price projects, landing pages start from $100, website redesigns from $150, business websites from $200, and custom React dashboards from $420."
+        },
+        {
+          "question": "Is it safe to hire a freelance React developer remotely?",
+          "answer": "Yes, when you inspect real public projects first, break work into clear milestones, and review progress on live staging links. You can also hire me directly through Upwork for built-in payment and milestone protection."
+        },
+        {
+          "question": "Can a freelance React developer help with short-term bug fixes or small features?",
+          "answer": "Yes. You do not need a large multi-month contract—small UI fixes, responsive cleanups, or single-view React additions can be handled cleanly at $15/hr."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "frontend-developer-in-karachi",
+      "url": "https://emad-portfolio-omega.vercel.app/frontend-developer-in-karachi",
+      "category": "Hire",
+      "microLabel": "Karachi · Local & Remote",
+      "title": "Frontend Developer in Karachi | Emad Khan",
+      "heading": "Frontend Developer in Karachi",
+      "metaDescription": "Looking for a frontend developer in Karachi? Emad Khan designs and develops business websites, React web apps, and dashboards for local and global clients.",
+      "question": "Do you work with both Karachi-based businesses and international clients?",
+      "answer": "I'm Emad Khan, a frontend developer in Karachi and BS Software Engineering student at DHA Suffa University—designing and developing modern websites, React web applications, and dashboards for Karachi businesses and remote clients worldwide.",
+      "priceText": "Websites from $100 · Hourly $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Do you work with both Karachi-based businesses and international clients?",
+          "answer": "Yes. I am based in Karachi and work with local businesses as well as remote clients and teams across the UK, US, Europe, and the Middle East."
+        },
+        {
+          "question": "Are you also open to frontend internships in Karachi or remotely?",
+          "answer": "Yes. Alongside freelance projects, I am open to frontend and React internships where I can contribute clean UI work and keep growing with a product team."
+        },
+        {
+          "question": "Can you handle hosting setup and domain connection after building the site?",
+          "answer": "Yes. Once you approve the staging preview, I help deploy the site and connect your custom domain so everything goes live smoothly."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "frontend-developer-in-pakistan",
+      "url": "https://emad-portfolio-omega.vercel.app/frontend-developer-in-pakistan",
+      "category": "Hire",
+      "microLabel": "Remote Frontend Engineer · Karachi",
+      "title": "Frontend Developer in Pakistan | Emad Khan",
+      "heading": "Frontend Developer in Pakistan",
+      "metaDescription": "Hire a frontend developer in Pakistan — Emad Khan, based in Karachi and working remotely across Pakistan and worldwide. Websites from $100–$200 and $15/hr.",
+      "question": "How much does a frontend developer in Pakistan charge?",
+      "answer": "I'm Emad Khan, a frontend and React developer based in Karachi, Pakistan, working remotely with local businesses across Pakistan and global startups to design and build fast, responsive, modern websites and web interfaces.",
+      "priceText": "Hourly at $15/hr · Websites from $100",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a frontend developer in Pakistan charge?",
+          "answer": "My remote hourly rate is $15/hr for frontend development, UI polish, and maintenance. Fixed-price packages start from $100 for landing pages, $150 for redesigns, $200 for business websites, and $420 for React dashboards."
+        },
+        {
+          "question": "Do you work with clients in Lahore, Islamabad, and overseas from Karachi?",
+          "answer": "Yes. I am based in Karachi and work remotely with clients across Pakistan—including Lahore and Islamabad—as well as international clients worldwide."
+        },
+        {
+          "question": "What technologies do you use for frontend development?",
+          "answer": "I primarily build with semantic HTML5, modern CSS, Tailwind CSS, and React, connecting cleanly to REST APIs, Node.js/Express, MongoDB, or Firebase when backend data is needed."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "hire-frontend-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/hire-frontend-developer",
+      "category": "Hire",
+      "microLabel": "Remote Frontend Hiring",
+      "title": "Hire Frontend Developer | Emad Khan",
+      "heading": "Hire Frontend Developer",
+      "metaDescription": "Hire frontend developer Emad Khan, based in Karachi and working remotely worldwide. Clean HTML, CSS, Tailwind, and React interfaces at $15/hr or fixed scope.",
+      "question": "How much does it cost to hire a frontend developer?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with businesses, startups, and agencies worldwide to design and build fast, responsive websites, interactive web interfaces, and clean component libraries.",
+      "priceText": "Hourly at $15/hr · Fixed Builds from $100",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does it cost to hire a frontend developer?",
+          "answer": "My remote hourly rate is $15/hr for ongoing frontend development, UI fixes, or feature sprints. For fixed-scope builds, landing pages start from $100, website redesigns from $150, business websites from $200, and React dashboards from $420."
+        },
+        {
+          "question": "What skills should I look for when hiring a frontend developer?",
+          "answer": "Look for clean semantic HTML and CSS, strong responsive mobile discipline, modern React component architecture, API integration experience, and public repositories you can inspect directly."
+        },
+        {
+          "question": "Can a remote frontend developer work inside our existing Git repository?",
+          "answer": "Yes. I work comfortably with Git branches, pull requests, and async written updates so new components match your existing folder conventions and styling cleanly."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "hire-javascript-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/hire-javascript-developer",
+      "category": "Hire",
+      "microLabel": "Modern Web & React Development",
+      "title": "Hire JavaScript Developer | Emad Khan",
+      "heading": "Hire JavaScript Developer",
+      "metaDescription": "Hire JavaScript developer Emad Khan, based in Karachi and working remotely worldwide. Interactive React frontends, Node.js APIs, and web apps from $15/hr.",
+      "question": "How much does it cost to hire a remote JavaScript developer?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with teams and founders to build interactive, reliable browser applications, REST API integrations, and full MERN-aligned web interfaces using modern JavaScript.",
+      "priceText": "Hourly at $15/hr · Dashboards from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does it cost to hire a remote JavaScript developer?",
+          "answer": "My remote hourly rate is $15/hr for ongoing React and JavaScript development or debugging. Fixed-scope projects start from $100 for landing pages, $200 for business websites, and $420 for interactive dashboards."
+        },
+        {
+          "question": "Can you work on both frontend React UI and backend API connections?",
+          "answer": "Yes. My core focus is React and modern frontend JavaScript, and I also work comfortably with Node.js, Express, MongoDB, and Firebase to connect APIs, forms, and authentication smoothly."
+        },
+        {
+          "question": "How can I evaluate a JavaScript developer before hiring?",
+          "answer": "Review live deployed projects and public GitHub repositories to check code readability, responsive behavior, and API handling, then start with a well-defined small milestone or short hourly trial."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "hire-react-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/hire-react-developer",
+      "category": "Hire",
+      "microLabel": "React Frontend & Web Apps",
+      "title": "Hire React Developer | Emad Khan",
+      "heading": "Hire React Developer",
+      "metaDescription": "Hire React developer Emad Khan from Karachi for clean, responsive React web apps, dashboards, and websites. Remote design and development from $15/hr or fixed scope.",
+      "question": "Can you jump into an existing React repository?",
+      "answer": "I'm Emad Khan, a frontend and React developer based in Karachi who designs and develops clean React web applications, interactive interfaces, and responsive business websites for clients remotely around the world.",
+      "priceText": "React Work from $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Can you jump into an existing React repository?",
+          "answer": "Yes. I can review your current React components, fix responsive or UI issues, connect new REST API endpoints, and build additional views while matching your existing styling."
+        },
+        {
+          "question": "Do you handle both the UI design and React code?",
+          "answer": "Yes. I design clean layouts directly for the web and develop them in React and Tailwind CSS, or build accurately from your existing Figma files."
+        },
+        {
+          "question": "How do we handle payments and milestones?",
+          "answer": "You can work with me directly on agreed project milestones or hire me through Upwork for escrow-protected fixed contracts and hourly tracking."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "hire-remote-developer-in-pakistan",
+      "url": "https://emad-portfolio-omega.vercel.app/hire-remote-developer-in-pakistan",
+      "category": "Hire",
+      "microLabel": "Remote Development · Pakistan",
+      "title": "Hire Remote Developer in Pakistan | Emad Khan",
+      "heading": "Hire Remote Developer in Pakistan",
+      "metaDescription": "Hire remote developer in Pakistan directly: Emad Khan in Karachi builds clean React web apps, dashboards, and business websites from $15/hr or fixed scopes.",
+      "question": "How do international payments work when hiring a developer in Pakistan?",
+      "answer": "I'm Emad Khan, a frontend and React developer in Karachi, Pakistan—offering international businesses and startups direct remote web design and development with clear English communication, inspectable GitHub code, and transparent pricing.",
+      "priceText": "Remote Rates from $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How do international payments work when hiring a developer in Pakistan?",
+          "answer": "You can hire me directly through Upwork using standard card, bank, or PayPal billing with full milestone protection, or agree on direct milestone invoicing."
+        },
+        {
+          "question": "How do you communicate across time zones?",
+          "answer": "I communicate clearly in written English with concise milestone recaps and live staging URLs, and schedule overlap calls across UK, Europe, Middle East, and US morning hours."
+        },
+        {
+          "question": "Can I review examples of your work before starting?",
+          "answer": "Yes. My portfolio showcases real projects with live links and public GitHub repositories so you can inspect code structure and visual polish upfront."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "hire-remote-react-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/hire-remote-react-developer",
+      "category": "Hire",
+      "microLabel": "Remote React Collaboration",
+      "title": "Hire Remote React Developer | Emad Khan",
+      "heading": "Hire Remote React Developer",
+      "metaDescription": "Hire remote React developer Emad Khan in Karachi for async-friendly React apps, dashboards, and websites. Clear staging demos, $15/hr hourly or fixed pricing.",
+      "question": "Which time zones do you overlap with from Karachi (PKT)?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with founders, small businesses, and product teams worldwide—designing and developing responsive React apps with calm async communication.",
+      "priceText": "Remote React Support from $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Which time zones do you overlap with from Karachi (PKT)?",
+          "answer": "Karachi (UTC+5) overlaps cleanly with Middle East, European, and UK business hours, plus US East Coast mornings for quick sync calls when needed."
+        },
+        {
+          "question": "How do you share progress on remote React builds?",
+          "answer": "I push clean Git commits and share live preview links after each milestone so you can review layouts and interactive flows on your own schedule."
+        },
+        {
+          "question": "Can we start with a small trial task before a larger contract?",
+          "answer": "Yes. Many remote clients begin with a focused landing page, UI fix, or single React feature milestone to confirm fit before expanding scope."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "hire-web-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/hire-web-developer",
+      "category": "Hire",
+      "microLabel": "Remote Web Development",
+      "title": "Hire Web Developer | Emad Khan",
+      "heading": "Hire Web Developer",
+      "metaDescription": "Hire web developer Emad Khan, based in Karachi and working remotely worldwide. Business websites from $200, landing pages from $100, and React apps from $420.",
+      "question": "How much does it cost to hire a web developer?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React web developer working remotely with small businesses, startups, and individuals worldwide to design and build fast, modern websites and web applications without agency layers.",
+      "priceText": "Websites from $100 · Hourly at $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does it cost to hire a web developer?",
+          "answer": "Fixed-scope packages start from $100 for a landing page, $150 for a website redesign, $200 for a business website, and $420 for a React dashboard. Ongoing hourly work is $15/hr."
+        },
+        {
+          "question": "How long does a web developer take to build a website?",
+          "answer": "A focused landing page typically takes 3 days, a website redesign takes around 5 days, a standard business website takes about 7 days, and a custom React dashboard generally takes 14 days."
+        },
+        {
+          "question": "What should I prepare before hiring a web developer?",
+          "answer": "Start with your business overview, the list of pages or features you need, any brand logo or real photos, and 1–2 websites whose style you appreciate. Everything else we organize together during discovery."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "how-much-does-a-business-website-cost",
+      "url": "https://emad-portfolio-omega.vercel.app/how-much-does-a-business-website-cost",
+      "category": "Guides",
+      "microLabel": "Website Pricing Guide",
+      "title": "How Much Does a Business Website Cost? | Emad Khan",
+      "heading": "How Much Does a Business Website Cost?",
+      "metaDescription": "How much does a business website cost? Clear breakdown of real freelance pricing from $100–$420+, what affects scope, and how to budget without overpaying.",
+      "question": "How much does a small business website cost on average?",
+      "answer": "A custom, mobile-friendly business website typically starts from $200 when built directly by an independent frontend developer, while a simpler one-page site starts from $100, a redesign of an existing site starts from $150, and a custom React web app or dashboard starts from $420. I'm Emad Khan, a Karachi-based frontend and React developer working remotely worldwide, and this guide breaks down exactly what drives website pricing so you can budget clearly.",
+      "priceText": "Clear Published Rates from $100 to $420+",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a small business website cost on average?",
+          "answer": "Working directly with an independent developer, a responsive small business website typically starts from $200, while a simpler one-page starter site starts from $100. Agencies often charge far more for similar pages due to management overhead."
+        },
+        {
+          "question": "What ongoing costs exist after a business website is built?",
+          "answer": "Your main recurring cost is your annual domain name renewal paid directly to your registrar. Clean static or React sites can be hosted on free or low-cost tiers like Vercel, with optional edits billed only when needed at $15/hr."
+        },
+        {
+          "question": "Is it cheaper to redesign an old website or build a new one?",
+          "answer": "A website redesign starts from $150 when your core text and structure already exist and simply need a faster, cleaner, mobile-friendly frontend. Building a brand-new multi-page business site from scratch starts from $200."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "how-much-does-a-landing-page-cost",
+      "url": "https://emad-portfolio-omega.vercel.app/how-much-does-a-landing-page-cost",
+      "category": "Guides",
+      "microLabel": "Landing Page Cost Guide",
+      "title": "How Much Does a Landing Page Cost? | Emad Khan",
+      "heading": "How Much Does a Landing Page Cost?",
+      "metaDescription": "How much does a landing page cost? Direct answer: custom mobile-friendly landing pages start from $100. Learn what's included, timeline, and when to upgrade.",
+      "question": "How much does a custom landing page cost?",
+      "answer": "A custom-designed, mobile-responsive landing page typically starts from $100 when built directly by an independent frontend developer, with a turnaround of around 3 days. I'm Emad Khan, a Karachi-based frontend and React developer working remotely worldwide, and below is a transparent breakdown of what you get at $100, what increases scope, and when a full $200 business website makes more sense.",
+      "priceText": "Landing Pages from $100 (3 Days)",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a custom landing page cost?",
+          "answer": "A custom-designed, mobile-responsive landing page starts from $100 when built directly by an independent frontend developer. That covers responsive layout design, clean code, basic SEO tags, and a working contact or signup section."
+        },
+        {
+          "question": "How long does it take to build a landing page?",
+          "answer": "Most focused landing pages take about 3 days from brief to launch once your headline, offer details, and any imagery are ready. You review a live preview link on your phone before publishing."
+        },
+        {
+          "question": "Why pay for a custom landing page instead of a drag-and-drop builder?",
+          "answer": "Drag-and-drop builders often charge recurring monthly platform fees forever and ship heavy, sluggish mobile pages. A clean custom landing page from $100 loads far faster, looks original, and belongs to you outright."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "how-to-hire-a-remote-react-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/how-to-hire-a-remote-react-developer",
+      "category": "Guides",
+      "microLabel": "Remote Hiring Guide",
+      "title": "How to Hire a Remote React Developer | Emad Khan",
+      "heading": "How to Hire a Remote React Developer",
+      "metaDescription": "How to hire a remote React developer: practical checklist covering GitHub code review, responsive testing, clear milestones, and honest pricing from $15/hr.",
+      "question": "How much does it cost to hire a remote React developer?",
+      "answer": "To hire a reliable remote React developer, inspect real live projects and public GitHub code before interviewing, test their deployed sites on a 360px phone screen, align on clear async communication and Git workflows, and start with a well-defined first milestone or short hourly trial. I'm Emad Khan, a Karachi-based React and frontend developer working remotely worldwide (from $15/hr or fixed scope), and this guide walks through the exact evaluation steps that prevent costly hiring mistakes.",
+      "priceText": "Transparent Remote React Rates ($15/hr · $420+)",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does it cost to hire a remote React developer?",
+          "answer": "Rates vary widely by region and seniority, and working directly with an independent remote developer like me starts at $15/hr for ongoing React work or fixed milestones from $100 (landing page), $200 (business site), and $420 (React dashboard)."
+        },
+        {
+          "question": "What should I check first before hiring a remote React developer?",
+          "answer": "Start by opening their live deployed projects on both desktop and mobile, then inspect a public GitHub repository for clean component organization and realistic API handling. Finish with a small paid milestone or short hourly trial."
+        },
+        {
+          "question": "Is it better to hire a remote React developer hourly or fixed-price?",
+          "answer": "Choose fixed-price when your screens and features are clearly defined upfront (like a website or v1 dashboard). Choose hourly ($15/hr) when requirements evolve weekly, you need ongoing bug fixes, or you want flexible sprint support."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "hrms-development",
+      "url": "https://emad-portfolio-omega.vercel.app/hrms-development",
+      "category": "Services",
+      "microLabel": "HR Management Web Apps",
+      "title": "HRMS Development | Emad Khan",
+      "heading": "HRMS Development",
+      "metaDescription": "Custom HRMS development in React by Emad Khan, a Karachi-based frontend developer working remotely. Employee records, attendance, and role dashboards from $420.",
+      "question": "How much does custom HRMS development cost?",
+      "answer": "I'm Emad Khan, a Karachi-based React and frontend developer working remotely with growing companies to design and build role-based HRMS web applications—covering employee directories, attendance, leave workflows, and HR admin dashboards.",
+      "priceText": "HRMS Dashboards from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does custom HRMS development cost?",
+          "answer": "A core React HRMS dashboard with employee records, role views, and leave or attendance modules starts from $420. Expanding with extra modules or custom backend workflows is scoped clearly or billed at $15/hr."
+        },
+        {
+          "question": "How long does it take to build an HRMS web application?",
+          "answer": "A foundational HRMS covering authentication, employee directory, and leave or attendance workflows typically takes around 14 days. Additional modules like payroll views or performance tracking are delivered in weekly milestones."
+        },
+        {
+          "question": "Can a custom HRMS connect to our existing backend database or API?",
+          "answer": "Yes. The React HRMS frontend connects cleanly to REST APIs built with Node.js, Express, MongoDB, Firebase, or any existing backend your company already operates."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "landing-page-design",
+      "url": "https://emad-portfolio-omega.vercel.app/landing-page-design",
+      "category": "Services",
+      "microLabel": "Focused Launch Pages",
+      "title": "Landing Page Design | Emad Khan",
+      "heading": "Landing Page Design",
+      "metaDescription": "Fast, conversion-focused landing page design and development by Emad Khan from $100 in 3 days. Clean responsive layouts built for campaigns and launches.",
+      "question": "What is included in the $100 landing page package?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer offering focused landing page design and development—turning your product, service, or campaign into a sharp, fast-loading page that guides visitors to take action.",
+      "priceText": "Landing Page from $100",
+      "features": [],
+      "faqs": [
+        {
+          "question": "What is included in the $100 landing page package?",
+          "answer": "A complete single-page responsive website tailored to one offer or campaign, including hero section, key benefits, FAQ or pricing block, a working contact/lead form, and basic SEO metadata."
+        },
+        {
+          "question": "Can you finish a landing page in 3 days?",
+          "answer": "Yes. Once you share your offer details, copy notes, and any images or logo, standard landing pages are designed, coded, and ready for review within 3 days."
+        },
+        {
+          "question": "Can a landing page be expanded into a full website later?",
+          "answer": "Yes. Because the code is clean and modular, adding extra pages or converting it into a multi-page business site later is straightforward."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "mobile-friendly-website-design",
+      "url": "https://emad-portfolio-omega.vercel.app/mobile-friendly-website-design",
+      "category": "Services",
+      "microLabel": "Responsive Mobile-First Websites",
+      "title": "Mobile-Friendly Website Design | Emad Khan",
+      "heading": "Mobile-Friendly Website Design",
+      "metaDescription": "Mobile-friendly website design by Emad Khan, a Karachi-based frontend developer working remotely. Zero horizontal scroll and thumb-ready layouts from $150–$200.",
+      "question": "How much does it cost to make a website mobile-friendly?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely to design and develop mobile-friendly websites—or fix unresponsive existing sites—so every page reads cleanly from 360px phones up to wide desktop monitors.",
+      "priceText": "Mobile Fixes from $15/hr · Redesigns from $150",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does it cost to make a website mobile-friendly?",
+          "answer": "Fixing specific responsive layout bugs on an existing website starts at $15/hr, while a full mobile-friendly website redesign starts from $150. Building a brand-new responsive business website starts from $200."
+        },
+        {
+          "question": "Why does mobile-friendly design matter for Google rankings?",
+          "answer": "Google uses mobile-first indexing, meaning it primarily evaluates the mobile version of your website when ranking pages. Sites that load quickly and display cleanly without horizontal scrolling perform far better for mobile searchers."
+        },
+        {
+          "question": "Can you fix my existing website on mobile without changing the desktop layout?",
+          "answer": "Yes. By refining responsive breakpoints, grid rules, and mobile navigation styles carefully, I can make narrow phone screens clean and usable while keeping your desktop appearance intact."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "one-page-website-design",
+      "url": "https://emad-portfolio-omega.vercel.app/one-page-website-design",
+      "category": "Services",
+      "microLabel": "Focused Single-Page Sites",
+      "title": "One-Page Website Design | Emad Khan",
+      "heading": "One-Page Website Design",
+      "metaDescription": "Custom one-page website design by Emad Khan, a Karachi-based frontend developer working remotely. Fast, conversion-focused single-page sites from $100.",
+      "question": "How much does a one-page website cost?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with solo founders, consultants, and local services to design and build crisp one-page websites that communicate your entire offer on a single smooth-scrolling page.",
+      "priceText": "One-Page Websites from $100",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a one-page website cost?",
+          "answer": "A custom-designed, mobile-responsive one-page website starts from $100. That covers clean layout design, responsive code, basic on-page SEO tags, and a working contact section."
+        },
+        {
+          "question": "How long does it take to build a one-page website?",
+          "answer": "Most one-page websites are completed in around 3 days once your copy and photos are ready. You receive a live preview link to review wording and mobile spacing before final launch."
+        },
+        {
+          "question": "When should I choose a one-page website instead of a multi-page site?",
+          "answer": "Choose a one-page site when you promote one primary service, event, portfolio, or campaign and want to launch quickly. If you target multiple distinct services or SEO keywords, a multi-page business website from $200 is usually a better fit."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "portfolio-website-design",
+      "url": "https://emad-portfolio-omega.vercel.app/portfolio-website-design",
+      "category": "Services",
+      "microLabel": "Personal & Creative Portfolios",
+      "title": "Portfolio Website Design | Emad Khan",
+      "heading": "Portfolio Website Design",
+      "metaDescription": "Custom portfolio website design by Emad Khan, a Karachi-based frontend and React developer working remotely. Clean editorial portfolios from $100–$200.",
+      "question": "How much does a personal portfolio website cost?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with designers, developers, photographers, consultants, and founders to design and build distinctive portfolio websites that win better opportunities.",
+      "priceText": "Portfolios from $100 – $200",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a personal portfolio website cost?",
+          "answer": "A clean one-page portfolio website starts from $100, while a full multi-section portfolio with detailed case studies starts from $200. Redesigning an existing portfolio starts from $150."
+        },
+        {
+          "question": "How many projects should I include on my portfolio website?",
+          "answer": "Three to six well-presented projects work better than twenty weak thumbnails. Showing clear context, visuals, and your exact contribution helps clients and recruiters evaluate your skill quickly."
+        },
+        {
+          "question": "Do I have to pay monthly website builder fees after launch?",
+          "answer": "No. You receive clean source code that you own completely, and static or React portfolios can be deployed on modern hosts like Vercel or Netlify with only your annual domain renewal."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "react-dashboard-development",
+      "url": "https://emad-portfolio-omega.vercel.app/react-dashboard-development",
+      "category": "Services",
+      "microLabel": "Admin Panels & Web Apps",
+      "title": "React Dashboard Development | Emad Khan",
+      "heading": "React Dashboard Development",
+      "metaDescription": "Custom React dashboard development by Emad Khan from $420. Role-based admin panels, clean data tables, API integration, and responsive UI built remotely.",
+      "question": "Can you connect the React dashboard to our existing backend API?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer who designs and develops structured React dashboards, role-based admin panels, and internal web tools that turn messy operational workflows into clear interfaces.",
+      "priceText": "React Dashboard from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Can you connect the React dashboard to our existing backend API?",
+          "answer": "Yes. Share your REST API documentation or endpoints and I will build the React dashboard frontend with proper auth headers, loading states, and error handling."
+        },
+        {
+          "question": "Can you also build the backend if we do not have one yet?",
+          "answer": "Yes. For small to mid-sized operational apps, I can also build a Node.js, Express, and MongoDB backend alongside the React dashboard."
+        },
+        {
+          "question": "How long does a typical React dashboard take?",
+          "answer": "A focused v1 dashboard starts around 14 days from $420. Larger multi-module systems are broken into clear weekly milestones before we begin."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "react-developer-in-pakistan",
+      "url": "https://emad-portfolio-omega.vercel.app/react-developer-in-pakistan",
+      "category": "Hire",
+      "microLabel": "Remote React Engineer · Karachi",
+      "title": "React Developer in Pakistan | Emad Khan",
+      "heading": "React Developer in Pakistan",
+      "metaDescription": "Work with a React developer in Pakistan — Emad Khan, based in Karachi and working remotely for clients across Pakistan and worldwide. React apps from $420 or $15/hr.",
+      "question": "How much does it cost to hire a React developer in Pakistan?",
+      "answer": "I'm Emad Khan, a React and frontend developer based in Karachi, Pakistan, working remotely with companies across Pakistan and international clients worldwide to design and build clean React web apps, SaaS dashboards, and responsive websites.",
+      "priceText": "Hourly at $15/hr · Dashboards from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does it cost to hire a React developer in Pakistan?",
+          "answer": "Working directly with me costs $15/hr for ongoing React development, bug fixes, or sprint support. Fixed-scope React dashboards start from $420, business websites from $200, website redesigns from $150, and landing pages from $100."
+        },
+        {
+          "question": "Do you work with clients outside Karachi and outside Pakistan?",
+          "answer": "Yes. I am based in Karachi and work 100% remotely with clients across Lahore, Islamabad, and other Pakistani cities as well as international teams in the UAE, UK, Europe, and North America."
+        },
+        {
+          "question": "How can international clients pay safely when hiring a React developer in Pakistan?",
+          "answer": "International clients can hire me through Upwork for built-in escrow protection on fixed milestones or tracked hourly contracts, or arrange direct milestone invoicing after confirming scope."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "remote-frontend-developer",
+      "url": "https://emad-portfolio-omega.vercel.app/remote-frontend-developer",
+      "category": "Hire",
+      "microLabel": "Remote Frontend Engineering",
+      "title": "Remote Frontend Developer | Emad Khan",
+      "heading": "Remote Frontend Developer",
+      "metaDescription": "Work with remote frontend developer Emad Khan from Karachi for responsive websites, React UI, and clean CSS architecture. Fixed projects from $100 or $15/hr.",
+      "question": "Can you convert Figma designs into responsive frontend code?",
+      "answer": "I'm Emad Khan, a remote frontend developer in Karachi who designs and develops clean, accessible websites and React interfaces—helping businesses and teams ship polished frontends that look sharp on every screen.",
+      "priceText": "Frontend Work from $100",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Can you convert Figma designs into responsive frontend code?",
+          "answer": "Yes. Send your Figma link and I will implement accurate spacing, typography, responsive breakpoints, and interactive states in clean HTML/CSS or React and Tailwind CSS."
+        },
+        {
+          "question": "Do you only take full website builds, or smaller UI fixes too?",
+          "answer": "Both. You can hire me for a complete website from scratch or at $15/hr for targeted responsiveness fixes, new sections, and frontend polish."
+        },
+        {
+          "question": "Will my site work smoothly on older phones and mobile networks?",
+          "answer": "Yes. I keep assets lean, avoid unnecessary libraries, and test layouts down to 360px widths so mobile visitors get a fast, clean experience."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "remote-react-developer-for-startups",
+      "url": "https://emad-portfolio-omega.vercel.app/remote-react-developer-for-startups",
+      "category": "Hire",
+      "microLabel": "Startup Product Engineering",
+      "title": "Remote React Developer for Startups | Emad Khan",
+      "heading": "Remote React Developer for Startups",
+      "metaDescription": "Hire a remote React developer for startups — Emad Khan, based in Karachi. Ship clean MVP interfaces, SaaS dashboards, and launch sites from $15/hr or $420.",
+      "question": "How much does a remote React developer cost for a startup?",
+      "answer": "I'm Emad Khan, a Karachi-based React and frontend developer working remotely with early-stage founders and lean startup teams to build fast MVP interfaces, customer-facing dashboards, and crisp launch websites without full-time hiring delays.",
+      "priceText": "Startup Sprints at $15/hr · MVPs from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a remote React developer cost for a startup?",
+          "answer": "Working directly with me costs $15/hr for flexible React sprint support, or fixed scope starting from $420 for a core MVP dashboard, $200 for a startup website, and $100 for a launch landing page."
+        },
+        {
+          "question": "How do remote React developers collaborate across time zones?",
+          "answer": "Smooth remote collaboration relies on clear written specs, focused Git pull requests, short Loom or written progress notes, and live preview links so founders review real working screens asynchronously."
+        },
+        {
+          "question": "Can you help both before and after we have a UI designer?",
+          "answer": "Yes. If you do not have a Figma designer yet, I can design clean, modern layouts directly while coding; once you have Figma screens, I translate them faithfully into React and Tailwind CSS."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "remote-web-developer-for-startups",
+      "url": "https://emad-portfolio-omega.vercel.app/remote-web-developer-for-startups",
+      "category": "Hire",
+      "microLabel": "Startup MVPs & Launch Sites",
+      "title": "Remote Web Developer for Startups | Emad Khan",
+      "heading": "Remote Web Developer for Startups",
+      "metaDescription": "Hire a remote web developer for startups. Emad Khan builds fast launch landing pages ($100), product websites ($200), and React MVP dashboards ($420) or $15/hr.",
+      "question": "Can you build both our startup marketing site and our React web app UI?",
+      "answer": "I'm Emad Khan, a remote web developer for startups based in Karachi—designing and developing clean launch pages, marketing sites, and React MVP frontends so lean teams can ship fast without burning runway on heavy agency retainers.",
+      "priceText": "Startup Builds from $100 · $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Can you build both our startup marketing site and our React web app UI?",
+          "answer": "Yes. Many early-stage founders use one consistent visual system across both their public landing site and their logged-in React app or dashboard."
+        },
+        {
+          "question": "How fast can you ship a waitlist or launch page?",
+          "answer": "A focused startup landing page takes around 3 days starting from $100 once we align on your headline, key value points, and signup flow."
+        },
+        {
+          "question": "Can you work inside our existing GitHub repo and pull-request workflow?",
+          "answer": "Yes. I am comfortable working directly with Git branches, clean commits, and reviewable pull requests alongside your backend engineers."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "saas-dashboard-development",
+      "url": "https://emad-portfolio-omega.vercel.app/saas-dashboard-development",
+      "category": "Services",
+      "microLabel": "SaaS Product Interfaces",
+      "title": "SaaS Dashboard Development | Emad Khan",
+      "heading": "SaaS Dashboard Development",
+      "metaDescription": "Custom SaaS dashboard development in React by Emad Khan, a Karachi-based frontend developer working remotely. Clean multi-view product UIs from $420.",
+      "question": "How much does SaaS dashboard development cost?",
+      "answer": "I'm Emad Khan, a Karachi-based React and frontend developer working remotely with SaaS founders to design and build intuitive SaaS dashboards that make complex product data feel calm, fast, and easy to act on.",
+      "priceText": "SaaS Dashboards from $420",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does SaaS dashboard development cost?",
+          "answer": "A foundational React SaaS dashboard with core app shell, overview widgets, tables, and settings starts from $420. Larger multi-view SaaS products are scoped per milestone or billed at $15/hr."
+        },
+        {
+          "question": "How long does it take to build a SaaS dashboard MVP?",
+          "answer": "Most v1 SaaS dashboards take around 10 to 14 days once the core screens and API shapes are defined. Shipping in milestones lets your team connect endpoints while additional views are completed."
+        },
+        {
+          "question": "Can you build the SaaS dashboard from our Figma designs or design it yourself?",
+          "answer": "I can do either. If you already have Figma screens, I translate them faithfully into responsive React and Tailwind components; if you only have product notes, I design a clean interface directly."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "small-business-website-design",
+      "url": "https://emad-portfolio-omega.vercel.app/small-business-website-design",
+      "category": "Services",
+      "microLabel": "Small Business Websites",
+      "title": "Small Business Website Design | Emad Khan",
+      "heading": "Small Business Website Design",
+      "metaDescription": "Affordable small business website design by Emad Khan, a Karachi-based frontend developer working remotely. Clear, fast multi-page business websites from $200.",
+      "question": "How much does a small business website cost?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with local shops, clinics, trades, and service providers to design and build clear, dependable small business websites that earn customer trust from the first click.",
+      "priceText": "Small Business Websites from $200",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does a small business website cost?",
+          "answer": "A custom small business website starts from $200 for a complete responsive setup with services, about, FAQ, and contact form. If you only need a single-page starter website, pricing starts from $100."
+        },
+        {
+          "question": "How long does it take to design and launch a small business website?",
+          "answer": "Most small business websites take about 7 days from start to finish once your service details and photos are ready. Focused one-page sites usually wrap up in around 3 days."
+        },
+        {
+          "question": "What do I need to provide before we start building my business website?",
+          "answer": "You only need your business name, list of services, contact info, service area, and any existing logo or real photos. If you need help organizing headings and page sections, I guide you through that step by step."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "web-developer-in-islamabad",
+      "url": "https://emad-portfolio-omega.vercel.app/web-developer-in-islamabad",
+      "category": "Hire",
+      "microLabel": "Remote Web Development for Islamabad",
+      "title": "Web Developer in Islamabad | Emad Khan",
+      "heading": "Web Developer in Islamabad",
+      "metaDescription": "Looking for a web developer for your Islamabad business or startup? Emad Khan is based in Karachi and works remotely with Islamabad clients from $100–$200.",
+      "question": "Are you physically located in Islamabad?",
+      "answer": "I'm Emad Khan, a frontend and React web developer based in Karachi who works remotely with startups, consultancies, NGOs, and businesses in Islamabad and Rawalpindi—building fast websites, redesigns, and React dashboards on the same PKT schedule.",
+      "priceText": "Fixed Builds from $100 · Hourly at $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Are you physically located in Islamabad?",
+          "answer": "No, I am based in Karachi and work remotely with clients in Islamabad, Rawalpindi, and across Pakistan. Sharing the exact same PKT business hours makes real-time communication and quick staging reviews effortless."
+        },
+        {
+          "question": "How much does web development cost for an Islamabad startup or business?",
+          "answer": "Landing pages start from $100, website redesigns from $150, business websites from $200, and custom React dashboards from $420. Ongoing remote frontend support is billed at $15/hr."
+        },
+        {
+          "question": "How long does it take to launch a website remotely?",
+          "answer": "One-page sites typically launch in 3 days, website redesigns in about 5 days, business websites in around 7 days, and custom React dashboards in about 14 days once content is ready."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "web-developer-in-lahore",
+      "url": "https://emad-portfolio-omega.vercel.app/web-developer-in-lahore",
+      "category": "Hire",
+      "microLabel": "Remote Web Development for Lahore",
+      "title": "Web Developer in Lahore | Emad Khan",
+      "heading": "Web Developer in Lahore",
+      "metaDescription": "Need a web developer for your Lahore business? Emad Khan is a Karachi-based frontend and React developer working remotely with clients in Lahore from $100–$200.",
+      "question": "Are you based in Lahore, or do you work remotely with Lahore clients?",
+      "answer": "I'm Emad Khan, a frontend and React web developer based in Karachi who works remotely with businesses, startups, and founders in Lahore—delivering clean business websites, landing pages, redesigns, and React dashboards with same-timezone Pakistan Standard Time collaboration.",
+      "priceText": "Transparent Pricing from $100 · Hourly $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Are you based in Lahore, or do you work remotely with Lahore clients?",
+          "answer": "I am based in Karachi and work remotely with clients in Lahore, across Pakistan, and worldwide. Because we share the exact same Pakistan Standard Time schedule, daytime calls, WhatsApp/email updates, and staging reviews run smoothly."
+        },
+        {
+          "question": "How much does a business website cost for a company in Lahore?",
+          "answer": "A custom responsive business website starts from $200, a focused landing page starts from $100, and a website redesign starts from $150. Custom React dashboards start from $420, and hourly support is $15/hr."
+        },
+        {
+          "question": "How do remote payments and project reviews work?",
+          "answer": "We break work into clear milestones with live preview links before final handover. You can pay directly per agreed milestone or hire me through Upwork if you prefer escrow protection."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "website-maintenance-services",
+      "url": "https://emad-portfolio-omega.vercel.app/website-maintenance-services",
+      "category": "Services",
+      "microLabel": "Ongoing Frontend Care",
+      "title": "Website Maintenance Services | Emad Khan",
+      "heading": "Website Maintenance Services",
+      "metaDescription": "Reliable website maintenance services at $15/hr by Emad Khan, a Karachi-based frontend and React developer working remotely. Fixes, updates, and layout polish.",
+      "question": "How much do website maintenance services cost?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with website owners and agencies to provide dependable, pay-as-you-go website maintenance—handling content updates, UI bug fixes, mobile polish, and new sections without bloated contracts.",
+      "priceText": "Website Maintenance at $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much do website maintenance services cost?",
+          "answer": "Website maintenance and frontend updates are billed at $15/hr with no mandatory monthly retainer. You receive a clear estimate upfront before any work begins, or you can book a full redesign from $150 if the site needs deeper work."
+        },
+        {
+          "question": "What tasks are included in website maintenance?",
+          "answer": "Maintenance covers copy and pricing edits, swapping images, adding new sections, fixing mobile responsive bugs, checking contact forms, optimizing slow assets, and cleaning up React or HTML/CSS issues."
+        },
+        {
+          "question": "How quickly can small website updates be completed?",
+          "answer": "Most minor text, image, or responsive bug fixes are completed within 24 to 48 hours. Larger feature additions or multi-page updates are scheduled clearly with a staging preview before going live."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "website-redesign",
+      "url": "https://emad-portfolio-omega.vercel.app/website-redesign",
+      "category": "Services",
+      "microLabel": "Modernize Your Existing Site",
+      "title": "Website Redesign | Emad Khan",
+      "heading": "Website Redesign",
+      "metaDescription": "Clean website redesign services by Emad Khan from $150 in 5 days. Upgrade outdated layouts, fix mobile responsiveness, and improve clarity and speed.",
+      "question": "Will my current website go offline while you redesign it?",
+      "answer": "I'm Emad Khan, a frontend and React developer based in Karachi specializing in practical website redesigns—upgrading dated, slow, or broken-on-mobile sites into crisp, trustworthy experiences without losing what already works.",
+      "priceText": "Website Redesign from $150",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Will my current website go offline while you redesign it?",
+          "answer": "No. The redesigned site is built and reviewed on a separate staging preview link. We only replace the live site once you have tested and approved everything."
+        },
+        {
+          "question": "Can you keep my existing text and domain during the redesign?",
+          "answer": "Yes. We can keep your domain and core copy while tightening headings, spacing, mobile layout, and calls to action."
+        },
+        {
+          "question": "What if I only need mobile fixes on a few pages instead of a full redesign?",
+          "answer": "For targeted responsiveness or styling fixes on existing pages, we can work at $15/hr or agree on a small fixed scope."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "website-speed-optimization",
+      "url": "https://emad-portfolio-omega.vercel.app/website-speed-optimization",
+      "category": "Services",
+      "microLabel": "Performance & Core Web Vitals",
+      "title": "Website Speed Optimization | Emad Khan",
+      "heading": "Website Speed Optimization",
+      "metaDescription": "Practical website speed optimization by Emad Khan, a Karachi-based frontend developer working remotely. Faster mobile loads and cleaner Core Web Vitals from $15/hr.",
+      "question": "How much does website speed optimization cost?",
+      "answer": "I'm Emad Khan, a Karachi-based frontend and React developer working remotely with website owners to diagnose slow load times, trim heavy assets, fix layout shifts, and make existing websites feel crisp on mobile and desktop.",
+      "priceText": "Speed Optimization at $15/hr",
+      "features": [],
+      "faqs": [
+        {
+          "question": "How much does website speed optimization cost?",
+          "answer": "Targeted frontend speed optimization is billed at $15/hr, so small sites with image and script issues can be cleaned up affordably. If a legacy template is too bloated to salvage, a fast clean-code redesign starts from $150."
+        },
+        {
+          "question": "How long does website speed optimization take?",
+          "answer": "Most small business websites or React landing pages can be audited and optimized within 1 to 3 days. Larger sites with dozens of pages and heavy media libraries are prioritized page by page."
+        },
+        {
+          "question": "Will speed optimization change how my website looks?",
+          "answer": "No, your visual design stays intact while underlying assets get much lighter. We compress and resize images properly, clean up script loading, and stop layout shifts so the site looks sharper and loads faster."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "website-vs-social-media-page-for-small-business",
+      "url": "https://emad-portfolio-omega.vercel.app/website-vs-social-media-page-for-small-business",
+      "category": "Guides",
+      "microLabel": "Small Business Digital Guide",
+      "title": "Website vs Social Media Page for Small Business | Emad Khan",
+      "heading": "Website vs Social Media Page for Small Business",
+      "metaDescription": "Website vs social media page for small business: why relying only on Instagram or Facebook costs Google leads, and how a $100–$200 website works alongside social.",
+      "question": "Do I still need a website if I already have an Instagram or Facebook page?",
+      "answer": "A small business needs its own website—not just a social media page—because you fully own your website, it captures high-intent customers searching Google right when they are ready to buy, and it presents prices, services, and booking clearly without algorithm limits. Social media works best for discovery and community, while a dedicated website closes the sale. I'm Emad Khan, a Karachi-based frontend and React developer building affordable small business websites from $100–$200.",
+      "priceText": "Own Your Website from $100 – $200",
+      "features": [],
+      "faqs": [
+        {
+          "question": "Do I still need a website if I already have an Instagram or Facebook page?",
+          "answer": "Yes, because a website captures customers searching Google who never follow you on social media, and gives you a permanent home you fully own. Social profiles work best when they send visitors to a clear website to read services and book."
+        },
+        {
+          "question": "Is a small business website expensive to launch and keep online?",
+          "answer": "No—a clean custom one-page website starts from $100 and a full small business website starts from $200. After launch, you only pay your annual domain renewal if hosted on a free static tier, with optional edits at $15/hr."
+        },
+        {
+          "question": "Can a small business start with a simple one-page website first?",
+          "answer": "Yes. Starting with a focused one-page website ($100) gives you an immediate professional link for Google and your social bios, and you can expand into a multi-page site ($200) anytime your offerings grow."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-architects",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-architects",
+      "category": "Websites for",
+      "microLabel": "Architecture Firm Websites",
+      "title": "Website Design for Architects | Emad Khan",
+      "heading": "Websites for Architects",
+      "metaDescription": "Custom website design for architects and architecture studios with monograph project archives, typology filters, studio profiles, and brief intake. From $200.",
+      "question": "Can we include floor plans, sections, and concept sketches alongside finished photos?",
+      "answer": "I design and develop disciplined, architectural websites for architects and design practices that showcase built works, drawings, and feasibility expertise with precision and clarity across every screen.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Typology-Filtered Project Archive",
+        "Detailed Monograph Pages",
+        "Practice & Principals Page",
+        "Services & Phase Breakdown",
+        "Commission Inquiry Form",
+        "Fast, Accessible Engineering"
+      ],
+      "faqs": [
+        {
+          "question": "Can we include floor plans, sections, and concept sketches alongside finished photos?",
+          "answer": "Yes. Monograph project pages cleanly combine architectural drawings, material notes, and finished photography with clear captions."
+        },
+        {
+          "question": "Can we showcase both completed buildings and projects currently on site?",
+          "answer": "Yes. Each project entry can display clear status metadata such as Built, Under Construction, or Concept Study."
+        },
+        {
+          "question": "Will the website stay minimal and timeless rather than trendy?",
+          "answer": "Yes. Layouts prioritize proportion, crisp typography, and generous margins so your architecture remains the centerpiece for years."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-auto-repair-shops",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-auto-repair-shops",
+      "category": "Websites for",
+      "microLabel": "Auto Mechanic & Garage Websites",
+      "title": "Website Design for Auto Repair Shops | Emad Khan",
+      "heading": "Websites for Auto Repair Shops",
+      "metaDescription": "Custom website design for auto repair shops with service menus, diagnostic booking, click-to-call roadside access, and makes serviced. Starting from $200.",
+      "question": "Can drivers include their car make, model, year, and issue in the booking form?",
+      "answer": "I design and develop straightforward, dependable websites for auto repair shops and mechanics that clearly list repairs and diagnostics, highlight vehicle makes serviced, and let drivers book a bay or call immediately.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Organized Repair Services",
+        "Online Service Booking Form",
+        "Makes & Models Serviced",
+        "Inspection & Warranty Promise",
+        "Urgent Tap-to-Call & Map",
+        "Fleet Maintenance Page"
+      ],
+      "faqs": [
+        {
+          "question": "Can drivers include their car make, model, year, and issue in the booking form?",
+          "answer": "Yes. The appointment form collects vehicle details and symptom notes upfront so your service advisor can prepare parts or bay time."
+        },
+        {
+          "question": "Will my phone number and garage directions be easy to tap on smartphones?",
+          "answer": "Yes. Click-to-call buttons, shop hours, and map links are placed prominently so stranded or busy drivers reach you in one tap."
+        },
+        {
+          "question": "Can we highlight specialty work like German vehicles, transmissions, or fleet upkeep?",
+          "answer": "Yes. We dedicate clear sections to your highest-margin specialties so the right drivers find you in local search."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-bakeries",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-bakeries",
+      "category": "Websites for",
+      "microLabel": "Artisan Bakery Websites",
+      "title": "Website Design for Bakeries | Emad Khan",
+      "heading": "Websites for Bakeries",
+      "metaDescription": "Custom website design for bakeries with daily pastry menus, custom cake inquiry forms, pre-orders, and bakery hours. Fast mobile websites from $200.",
+      "question": "Can customers submit custom wedding or birthday cake inquiries with details?",
+      "answer": "I design and develop warm, appetizing bakery websites that showcase your fresh breads, pastries, and celebration cakes while making custom cake inquiries and pickup pre-orders effortless from any phone.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Interactive Bakery Menu",
+        "Custom Cake Request Form",
+        "Pre-Order & Pickup Flow",
+        "Allergen & Ingredient Guide",
+        "Seasonal & Holiday Specials",
+        "Storefront Map & Hours"
+      ],
+      "faqs": [
+        {
+          "question": "Can customers submit custom wedding or birthday cake inquiries with details?",
+          "answer": "Yes. Your bakery website includes a tailored cake request form asking for pickup date, serving size, flavors, design notes, and budget range so you receive complete briefs."
+        },
+        {
+          "question": "Can we update seasonal pastries and holiday menus without rebuilding the site?",
+          "answer": "Yes. Menu sections are structured cleanly so adding holiday boxes, adjusting prices, or marking seasonal items takes minimal effort."
+        },
+        {
+          "question": "Will high-resolution cake photos make the bakery website slow on phones?",
+          "answer": "No. Every gallery photo is properly compressed and sized for responsive screens so frosting details stay sharp while pages load quickly on mobile data."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-barbershops",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-barbershops",
+      "category": "Websites for",
+      "microLabel": "Barbershop & Grooming Websites",
+      "title": "Website Design for Barbershops | Emad Khan",
+      "heading": "Websites for Barbershops",
+      "metaDescription": "Custom website design for barbershops with haircut and beard price lists, barber chair profiles, walk-in hours, and online booking. Starting from $200.",
+      "question": "Can you link directly to Booksy, Squire, Fresha, or our current booking app?",
+      "answer": "I design and develop sharp, classic websites for barbershops and men's grooming lounges that put your haircut and beard service menu up front, introduce your barbers, and let clients book a chair in two taps from their phone.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Clear Service & Price Menu",
+        "Fast Chair Booking Flow",
+        "Meet the Barbers",
+        "Cut & Shop Gallery",
+        "Walk-In & Appointment Guide",
+        "Location Map & Hours"
+      ],
+      "faqs": [
+        {
+          "question": "Can you link directly to Booksy, Squire, Fresha, or our current booking app?",
+          "answer": "Yes. Every Book Now button—both globally and under individual barbers—can route straight to your booking app or use a built-in request form."
+        },
+        {
+          "question": "Can we update haircut prices or add a new barber easily?",
+          "answer": "Yes. Service rows and barber cards are cleanly structured so adjusting prices or adding a new chair takes minutes."
+        },
+        {
+          "question": "Will the site look great on mobile where most barbershop searches happen?",
+          "answer": "Yes. Overwhelmingly local haircut searches happen on phones, so hours, prices, map directions, and booking are designed mobile-first."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-car-dealerships",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-car-dealerships",
+      "category": "Websites for",
+      "microLabel": "Automotive Dealership Websites",
+      "title": "Website Design for Car Dealerships | Emad Khan",
+      "heading": "Websites for Car Dealerships",
+      "metaDescription": "Custom website design for car dealerships with searchable vehicle inventory, spec sheets, test-drive booking, and trade-in inquiry forms. Starting from $200.",
+      "question": "Can buyers filter cars by make, price range, and body type?",
+      "answer": "I design and develop fast, trustworthy websites for car dealerships and pre-owned showrooms that let buyers filter inventory by make, model, and price, inspect clear vehicle specs, and book test drives right from their phone.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Filterable Vehicle Inventory",
+        "Detailed Vehicle Spec Sheets",
+        "Test-Drive & Viewing Scheduler",
+        "Trade-In Appraisal Form",
+        "Financing & Warranty Overview",
+        "Showroom Map & Instant Call"
+      ],
+      "faqs": [
+        {
+          "question": "Can buyers filter cars by make, price range, and body type?",
+          "answer": "Yes. We can build clean category and filter controls so shoppers narrow down sedans, SUVs, trucks, or budget brackets effortlessly."
+        },
+        {
+          "question": "Can we capture both test-drive requests and trade-in details on the site?",
+          "answer": "Yes. Dedicated test-drive and trade-in forms gather vehicle preferences and contact details so your team can follow up fast."
+        },
+        {
+          "question": "Will vehicle photo galleries load fast for shoppers browsing on mobile data?",
+          "answer": "Yes. Photos are optimized and cleanly structured so buyers can swipe through exterior and interior shots without lag."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-cleaning-companies",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-cleaning-companies",
+      "category": "Websites for",
+      "microLabel": "Residential & Commercial Cleaning Websites",
+      "title": "Website Design for Cleaning Companies | Emad Khan",
+      "heading": "Websites for Cleaning Companies",
+      "metaDescription": "Custom website design for cleaning companies with room-by-room checklists, instant quote request forms, service areas, and recurring plans. Starting from $200.",
+      "question": "Can the quote form collect bedroom count, bathroom count, and cleaning type?",
+      "answer": "I design and develop spotless, trustworthy websites for residential and commercial cleaning companies that explain exactly what is included in every visit, highlight vetted staff standards, and make requesting a quote effortless.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Room-by-Room Checklists",
+        "Structured Quote Request Form",
+        "Residential & Commercial Tracks",
+        "Service Area Coverage",
+        "Supplies & Trust Standards",
+        "Recurring Plan Highlights"
+      ],
+      "faqs": [
+        {
+          "question": "Can the quote form collect bedroom count, bathroom count, and cleaning type?",
+          "answer": "Yes. We tailor the quote request fields to your exact pricing factors—such as home size, deep clean add-ons, or office square footage."
+        },
+        {
+          "question": "Can we advertise both home cleaning and commercial office contracts?",
+          "answer": "Yes. Residential and commercial services get clearly separated sections so homeowners and facility managers each find relevant details fast."
+        },
+        {
+          "question": "Will the website help us appear for local neighborhood cleaning searches?",
+          "answer": "Yes. Clean headings, fast mobile speed, and explicit service-area sections give search engines clear local relevance."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-clinics",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-clinics",
+      "category": "Websites for",
+      "microLabel": "Healthcare & Medical Clinics",
+      "title": "Website Design for Clinics | Emad Khan",
+      "heading": "Websites for Clinics",
+      "metaDescription": "Professional website design for clinics and medical centers featuring doctor profiles, appointment booking, department directories, and clear patient info from $200.",
+      "question": "How much does a medical clinic website cost?",
+      "answer": "I design and develop accessible, well-organized websites for medical clinics, polyclinics, and specialist practices so patients can check doctor availability, understand each department, and book an appointment without waiting on hold.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Doctor Profiles",
+        "Appointment Booking",
+        "Medical Departments Directory",
+        "Lab & Visiting Hours",
+        "Pre-Visit Preparation Guides",
+        "Branch Locations & Direct Call"
+      ],
+      "faqs": [
+        {
+          "question": "How much does a medical clinic website cost?",
+          "answer": "A custom medical clinic website starts from $200 for a complete responsive business site. It includes department overviews, doctor profiles, appointment booking requests, and clinic location details, with larger multi-specialty portals scoped transparently before work starts."
+        },
+        {
+          "question": "What should a healthcare clinic website have for patients?",
+          "answer": "A clinic website should feature clear department listings, doctor credentials, an easy appointment request flow, clinic timings, and emergency contact notes. Presenting medical services in plain, readable language helps families find the right specialist quickly."
+        },
+        {
+          "question": "How long does it take to develop a website for a clinic?",
+          "answer": "A standard outpatient or specialty clinic website is typically completed in 7 days. You get a preview link during development to verify physician bios, consulting hours, and patient intake fields before launch."
+        },
+        {
+          "question": "Can patients book doctor appointments online through a clinic website?",
+          "answer": "Yes, patients can request appointments online by selecting a department, preferred doctor, and convenient date window. Your website can also connect directly to your clinic's existing scheduling software if you already use one."
+        },
+        {
+          "question": "Are clinic websites built to be easy to read for elderly patients on mobile?",
+          "answer": "Yes, clinic websites use high contrast, legible font sizes, uncluttered navigation, and prominent tap-to-call buttons. Patients and caregivers can check visiting hours, directions, and specialist availability comfortably on any smartphone."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-coaches-and-consultants",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-coaches-and-consultants",
+      "category": "Websites for",
+      "microLabel": "Coaching & Advisory Websites",
+      "title": "Website Design for Coaches and Consultants | Emad Khan",
+      "heading": "Websites for Coaches and Consultants",
+      "metaDescription": "Custom website design for coaches and consultants with clear service packages, discovery call booking, authority bio pages, and lead capture. Starting from $200.",
+      "question": "Can you integrate Calendly, Cal.com, or a custom application form?",
+      "answer": "I design and develop composed, high-trust websites for coaches and consultants that articulate your methodology, present your coaching programs clearly, and turn qualified visitors into booked discovery calls.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Signature Offers & Programs",
+        "Discovery Call Booking Flow",
+        "Methodology & Approach Section",
+        "Credible Bio & Speaking Page",
+        "Lead Magnet or Newsletter Capture",
+        "Mobile-Ready Reading Experience"
+      ],
+      "faqs": [
+        {
+          "question": "Can you integrate Calendly, Cal.com, or a custom application form?",
+          "answer": "Yes. I can embed or link your preferred scheduling tool, or build a short pre-call application form so you review goals before confirming a slot."
+        },
+        {
+          "question": "Can the site support both 1:1 consulting and group workshops or speaking?",
+          "answer": "Yes. We organize each engagement track cleanly so corporate event organizers and individual clients each see relevant details."
+        },
+        {
+          "question": "Will I own the website files and domain outright with no ongoing lock-in?",
+          "answer": "Yes. You receive full ownership of the code and deployment setup without mandatory monthly agency retainers."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-coffee-shops",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-coffee-shops",
+      "category": "Websites for",
+      "microLabel": "Cafés & Specialty Roasteries",
+      "title": "Website Design for Coffee Shops | Emad Khan",
+      "heading": "Websites for Coffee Shops",
+      "metaDescription": "Warm, fast-loading website design for coffee shops and specialty cafés featuring drink menus, café location details, and online ordering paths starting from $200.",
+      "question": "How much does a coffee shop or cafe website cost?",
+      "answer": "I design and develop inviting, quick-loading coffee shop websites where regulars and newcomers can scan your drink and pastry menu, check your café location and morning hours, and jump straight into online ordering without friction.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Drink & Pastry Menu",
+        "Location & Hours Block",
+        "Online Ordering Access",
+        "Seasonal Drinks & Roast Notes",
+        "Wholesale & Event Catering",
+        "Atmosphere & Seating Details"
+      ],
+      "faqs": [
+        {
+          "question": "How much does a coffee shop or cafe website cost?",
+          "answer": "A custom coffee shop website starts from $200 for a responsive multi-section business site, or from $100 for a sleek single-page cafe landing page. Both options include your drink menu, hours, map directions, and mobile-first speed."
+        },
+        {
+          "question": "What information do customers look for first on a coffee shop website?",
+          "answer": "Local coffee lovers immediately check opening hours, exact address with map directions, specialty drink and pastry menus, Wi-Fi or seating notes, and online order-ahead links. Placing those details right at the top brings more morning foot traffic through your door."
+        },
+        {
+          "question": "Can customers order coffee ahead or inquire about catering through the website?",
+          "answer": "Yes, your cafe website can link directly to your online ordering platform for skip-the-line pickup and include a quick form for office coffee boxes, events, or wholesale bean inquiries."
+        },
+        {
+          "question": "How long does it take to build a cafe website?",
+          "answer": "A focused coffee shop website typically launches in 5 to 7 days. You review the full menu, seasonal drinks, and store photos on a staging preview before going live."
+        },
+        {
+          "question": "Do independent coffee shops still need a website if they use Instagram?",
+          "answer": "Yes, a dedicated website helps your cafe appear in Google Maps and local 'coffee shop near me' searches where social profiles often miss out. It also keeps your current menu, prices, and hours organized in one permanent place."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-construction-companies",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-construction-companies",
+      "category": "Websites for",
+      "microLabel": "Contracting & Builder Websites",
+      "title": "Website Design for Construction Companies | Emad Khan",
+      "heading": "Websites for Construction Companies",
+      "metaDescription": "Custom website design for construction companies and general contractors with project portfolios, capabilities, safety credentials, and bid quote forms. From $200.",
+      "question": "Can we display residential, commercial, and renovation projects separately?",
+      "answer": "I design and develop grounded, credible websites for construction companies, builders, and general contractors that showcase completed structures, detail your trade capabilities, and capture serious project and bid inquiries.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Categorized Project Gallery",
+        "Core Contracting Services",
+        "Bid & Estimate Intake Form",
+        "Safety, Licensing & Standards",
+        "Step-by-Step Build Process",
+        "Service Region & Office Info"
+      ],
+      "faqs": [
+        {
+          "question": "Can we display residential, commercial, and renovation projects separately?",
+          "answer": "Yes. Your project showcase is grouped cleanly by sector so homeowners and commercial developers immediately see relevant builds."
+        },
+        {
+          "question": "Can prospective clients request a site visit or share project scope online?",
+          "answer": "Yes. The estimate request form captures project type, location, desired start window, and scope notes before your first call."
+        },
+        {
+          "question": "Will heavy job-site photos slow down the website on mobile?",
+          "answer": "No. Every project photo is optimized for web delivery so architectural details stay sharp while pages load quickly."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-dental-clinics-in-karachi",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-dental-clinics-in-karachi",
+      "category": "Websites for",
+      "microLabel": "Websites for",
+      "title": "Websites for Dental Clinics in Karachi | Emad Khan",
+      "heading": "Websites for Dental Clinics in Karachi",
+      "metaDescription": "Karachi ke dental clinic ki website saaf, tez aur mobile-friendly honi chahiye jahan dental services, doctor ka taaruf, clinic timings, Google Maps location,…",
+      "question": "Karachi me dental clinic ke liye website kaisi honi chahiye?",
+      "answer": "Karachi ke dental clinic ki website saaf, tez aur mobile-friendly honi chahiye jahan dental services, doctor ka taaruf, clinic timings, Google Maps location, aur appointment ke liye wazeh WhatsApp aur call buttons samne hon taake patient baghair uljhan ke foran rabta kar sake.",
+      "priceText": "$250 – $700",
+      "features": [
+        "Appointment request form: Short, patient-friendly booking form capturing treatment interest, preferred day, and phone number",
+        "WhatsApp booking button: Direct one-tap WhatsApp and phone call buttons placed clearly for mobile visitors",
+        "Services & treatment pages: Organized pages explaining scaling, root canal, orthodontics, implants, and cosmetic dentistry",
+        "Doctor profile section: Clear introduction to the clinic's dentists, qualifications, clinical focus, and consultation hours",
+        "Google Maps location: Embedded clinic map, clear area directions, parking details, and daily opening hours",
+        "Mobile-first fast design: Lightweight responsive layout built to load quickly on local mobile connections across Karachi"
+      ],
+      "faqs": [
+        {
+          "question": "Karachi me dental clinic website ki price range kya hoti hai?",
+          "answer": "A custom dental clinic website typically ranges from $250 to $700 USD depending on the number of treatment pages, doctor profiles, and booking form requirements. You receive a clear written quote before work starts."
+        },
+        {
+          "question": "Dental clinic website banne me kitne din lagte hain?",
+          "answer": "Most dental clinic websites are designed, developed, and ready to launch within 5 to 10 business days once your clinic details, doctor profiles, timings, and treatment list are shared."
+        },
+        {
+          "question": "Website par appointment booking system kaise kaam karta hai?",
+          "answer": "Visitors can either tap the WhatsApp booking button for instant chat with your reception desk or submit the structured appointment request form with their preferred treatment and timing so your team can confirm the slot directly."
+        }
+      ],
+      "source": "dashboard",
+      "status": "testing",
+      "mainContent": "When someone in Karachi searches on their phone for scaling, a root canal, braces, or an emergency toothache checkup, they usually compare two or three nearby clinics within seconds. If a clinic website takes too long to load or hides basic details behind cluttered menus, visitors leave and message the next practice. A clear, structured dental clinic website organizes every treatment — from general checkups and fillings to orthodontics and dental implants — so patients understand what your clinic offers before they even call.\n\nBooking an appointment should never feel complicated. Most patients in Karachi prefer sending a quick WhatsApp message or submitting a short callback form rather than filling out long medical portals. Placing a clear WhatsApp booking button alongside a clean appointment request form (treatment type, preferred day, and phone number) lets your front desk confirm slots quickly while keeping every inquiry organized.\n\nBuilding patient trust online does not require inflated claims or fake reviews. Instead, real credibility comes from honest, helpful information: a clear doctor profile listing qualifications and areas of focus, transparent clinic timings, clean before-visit preparation guidance, and accurate directions with Google Maps for neighborhoods like DHA, Clifton, Gulshan-e-Iqbal, PECHS, or North Nazimabad.\n\nI design and develop custom dental clinic websites right here from Karachi with clean responsive layouts and fast mobile load times. Every page is built so patients on mobile data can read treatments, check location timings, and tap to book an appointment smoothly.",
+      "priceMin": 250,
+      "priceMax": 700,
+      "currency": "USD",
+      "testingPublishedAt": "2026-12-22T17:55:00.000Z",
+      "mainPublishedAt": null,
+      "updatedAt": "2026-12-22T17:55:00.000Z"
+    },
+    {
+      "slug": "websites-for-dentists",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-dentists",
+      "category": "Websites for",
+      "microLabel": "Dental Practice Websites",
+      "title": "Website Design for Dentists | Emad Khan",
+      "heading": "Websites for Dentists",
+      "metaDescription": "Custom website design for dentists and dental practices with online booking, clear treatment pages, and smile galleries. Fast, mobile-ready sites from $200.",
+      "question": "How much does a website for a dental clinic cost?",
+      "answer": "I design and develop calm, trustworthy dental websites that help new patients understand your treatments, see real smile outcomes, and book their next checkup from any phone or desktop without calling reception ten times.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Online Booking",
+        "Dedicated Treatments Pages",
+        "Smile Gallery",
+        "Dentist & Team Profiles",
+        "Emergency Dental Info",
+        "Insurance & First-Visit Guide"
+      ],
+      "faqs": [
+        {
+          "question": "How much does a website for a dental clinic cost?",
+          "answer": "A custom business website for a dental clinic starts from $200. That fixed-scope package covers mobile-friendly pages for treatments, dentist profiles, a smile gallery, and an online appointment request form, with larger multi-location sites scoped clearly in milestones."
+        },
+        {
+          "question": "Do dentists need online appointment booking on their website?",
+          "answer": "Yes, online appointment booking helps dental clinics capture patients who search outside office hours. A simple booking form lets patients choose a treatment, preferred time window, and contact details without waiting on hold, or links straight into your existing practice scheduler."
+        },
+        {
+          "question": "How long does it take to build a dentist website?",
+          "answer": "A standard dental practice website takes around 7 days from brief to launch. You review layouts and copy on a live staging link first so every treatment page and clinic detail is accurate before going live."
+        },
+        {
+          "question": "What pages should a dental clinic website include?",
+          "answer": "Every dental website should include a clear homepage, dedicated treatment pages, dentist and team profiles, a smile gallery, accepted insurance guidance, and a contact page with emergency toothache info. Organizing procedures in plain language reassures anxious patients before they book."
+        },
+        {
+          "question": "Can a dental website showcase before-and-after smile photos without loading slowly?",
+          "answer": "Yes, optimized responsive galleries display crisp before-and-after cosmetic and orthodontic cases while keeping mobile load times fast. Images are sized properly for phones and laptops so patients browse smoothly on any connection."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-e-commerce-stores",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-e-commerce-stores",
+      "category": "Websites for",
+      "microLabel": "Online Storefront Websites",
+      "title": "Website Design for E-Commerce Stores | Emad Khan",
+      "heading": "Websites for E-Commerce Stores",
+      "metaDescription": "Custom website design for e-commerce stores with fast product catalogs, category filters, mobile-ready carts, and clear checkout flows. Starting from $200.",
+      "question": "Can you build a custom React storefront or redesign our existing store frontend?",
+      "answer": "I design and develop fast, conversion-focused websites for e-commerce stores that make browsing categories effortless, present product details honestly, and keep mobile shoppers moving smoothly to checkout.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Filterable Product Catalog",
+        "High-Clarity Product Views",
+        "Slide-Out Cart & Summary",
+        "Shipping, Returns & Sizing Info",
+        "Featured Drops & Collections",
+        "SEO-Ready Collection Structure"
+      ],
+      "faqs": [
+        {
+          "question": "Can you build a custom React storefront or redesign our existing store frontend?",
+          "answer": "Yes. I build custom e-commerce frontends in React and Tailwind CSS connected to REST APIs, Firebase, or your preferred checkout and payment links."
+        },
+        {
+          "question": "Will product images and collection filters work smoothly on phones?",
+          "answer": "Yes. Every catalog grid, variant selector, and cart drawer is designed mobile-first so thumb navigation feels fast and uncluttered."
+        },
+        {
+          "question": "Can we start with a focused product launch store and expand categories later?",
+          "answer": "Yes. Clean modular product components make it straightforward to launch with your core collection now and add new lines as your inventory grows."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-event-planners",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-event-planners",
+      "category": "Websites for",
+      "microLabel": "Event & Wedding Planning Websites",
+      "title": "Website Design for Event Planners | Emad Khan",
+      "heading": "Websites for Event Planners",
+      "metaDescription": "Custom website design for event planners with curated event galleries, planning packages, corporate and wedding tracks, and date availability forms. From $200.",
+      "question": "Can we separate wedding planning from corporate event production on the site?",
+      "answer": "I design and develop poised, memorable websites for event planners and production teams that showcase your weddings, galas, and corporate gatherings while capturing complete event briefs with dates, venue ideas, and guest counts.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Curated Event Galleries",
+        "Planning & Coordination Tiers",
+        "Event Date & Brief Form",
+        "How Planning Works",
+        "Planner Story & Philosophy",
+        "Vendor & Venue FAQ"
+      ],
+      "faqs": [
+        {
+          "question": "Can we separate wedding planning from corporate event production on the site?",
+          "answer": "Yes. We give weddings, corporate gatherings, and private celebrations clear dedicated sections so each audience sees tailored services and galleries."
+        },
+        {
+          "question": "Can the inquiry form capture event date, guest count, and location right away?",
+          "answer": "Yes. Every inquiry arrives with event type, target date, estimated guest count, and venue status so you can check calendar availability immediately."
+        },
+        {
+          "question": "Will high-resolution event photography stay fast on smartphones?",
+          "answer": "Yes. Galleries are optimized and laid out cleanly so guests and prospective clients browse smoothly without long waits."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-gyms-and-fitness-coaches",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-gyms-and-fitness-coaches",
+      "category": "Websites for",
+      "microLabel": "Fitness Studios & Personal Training",
+      "title": "Website Design for Gyms and Fitness Coaches | Emad Khan",
+      "heading": "Websites for Gyms and Fitness Coaches",
+      "metaDescription": "Energetic, clear website design for gyms and fitness coaches with membership plans, weekly class schedules, trainer profiles, and trial bookings from $200.",
+      "question": "How much does a website for a gym or personal trainer cost?",
+      "answer": "I design and develop crisp, action-focused websites for local gyms, training studios, and personal fitness coaches—making memberships transparent, weekly class schedules easy to check on phones, and trainer profiles genuinely approachable.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Memberships & Coaching Plans",
+        "Weekly Class Schedule",
+        "Trainer Profiles",
+        "Free Trial & Intro Booking",
+        "Program & Goal Tracks",
+        "Facility Gallery & Hours"
+      ],
+      "faqs": [
+        {
+          "question": "How much does a website for a gym or personal trainer cost?",
+          "answer": "A custom gym or fitness coach website starts from $200 for a complete responsive business site, while a focused single-page coaching funnel starts from $100. Every build includes mobile-friendly layouts for programs, schedules, and trial signups."
+        },
+        {
+          "question": "What features should a gym or fitness coaching website have?",
+          "answer": "A high-converting fitness website includes clear membership or coaching tiers, a mobile-readable class timetable, trainer profiles with certifications, an intro trial or consultation booking form, and a clean FAQ. Removing signup friction turns curious locals into booked trial sessions."
+        },
+        {
+          "question": "Can a gym website display weekly class schedules cleanly on mobile phones?",
+          "answer": "Yes, weekly schedules are built to stack cleanly on narrow screens without awkward horizontal scrolling. You can also connect your existing class booking software so members reserve spots directly."
+        },
+        {
+          "question": "How long does it take to build a fitness coach or gym website?",
+          "answer": "A standard gym or personal training website takes about 7 days from kickoff to launch. You review every membership card, class time, and coaching program on a live preview link before launch."
+        },
+        {
+          "question": "Does this work for online fitness coaches as well as physical gyms?",
+          "answer": "Yes, online coaches get dedicated sections for remote 1:1 programming, nutrition guidance, check-in workflow, and application forms, while physical gyms highlight facility photos, class timetables, and local directions."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-hotels-and-guest-houses",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-hotels-and-guest-houses",
+      "category": "Websites for",
+      "microLabel": "Hospitality & Stay Websites",
+      "title": "Website Design for Hotels and Guest Houses | Emad Khan",
+      "heading": "Websites for Hotels and Guest Houses",
+      "metaDescription": "Custom website design for hotels and guest houses with room galleries, amenity guides, local attractions, and commission-free direct booking inquiries. From $200.",
+      "question": "Can you connect our existing booking engine or channel manager?",
+      "answer": "I design and develop warm, inviting websites for boutique hotels, resorts, and guest houses that showcase your rooms and atmosphere clearly while driving commission-free direct reservations from travelers worldwide.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Detailed Room & Suite Pages",
+        "Direct Reservation Flow",
+        "Amenities & Dining Guide",
+        "Local Area & Getting Here",
+        "Policies & Check-In Clarity",
+        "Fast Responsive Photo Galleries"
+      ],
+      "faqs": [
+        {
+          "question": "Can you connect our existing booking engine or channel manager?",
+          "answer": "Yes. Direct Book Now buttons can link or embed your preferred reservation engine, or use a clean date-and-room inquiry form."
+        },
+        {
+          "question": "Can we list multiple room types with clear bed configurations and rates?",
+          "answer": "Yes. Every room or suite gets its own clear card or section detailing size, beds, guest capacity, included breakfast, and amenities."
+        },
+        {
+          "question": "Will high-resolution room photography load quickly for international travelers?",
+          "answer": "Yes. Every photo is properly optimized and sized for responsive viewports so international guests browse smoothly even on roaming connections."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-interior-designers",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-interior-designers",
+      "category": "Websites for",
+      "microLabel": "Interior Design Studio Websites",
+      "title": "Website Design for Interior Designers | Emad Khan",
+      "heading": "Websites for Interior Designers",
+      "metaDescription": "Custom website design for interior designers with editorial project portfolios, room-by-room galleries, design process breakdowns, and consultation booking. From $200.",
+      "question": "Will our project photography stay crisp without awkward cropping?",
+      "answer": "I design and develop refined, gallery-led websites for interior designers and studios that let your spaces breathe, communicate your design sensibility, and guide discerning homeowners and commercial clients into booking consultations.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Curated Project Portfolios",
+        "Service Scope Clarity",
+        "Qualified Consultation Intake",
+        "Before-and-After Story Views",
+        "Studio Philosophy & Bio",
+        "Lightweight Responsive Galleries"
+      ],
+      "faqs": [
+        {
+          "question": "Will our project photography stay crisp without awkward cropping?",
+          "answer": "Yes. Gallery frames and aspect ratios are tailored to respect both vertical vignettes and wide architectural room shots across desktop and mobile."
+        },
+        {
+          "question": "Can the inquiry form pre-qualify budget range and project timeline?",
+          "answer": "Yes. We include polite, structured dropdowns for project type, estimated timeline, and investment range so consultations start informed."
+        },
+        {
+          "question": "Can we separate residential, commercial, and hospitality portfolios?",
+          "answer": "Yes. Projects can be grouped or filtered cleanly by category so prospective clients immediately see work relevant to their space."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-law-firms",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-law-firms",
+      "category": "Websites for",
+      "microLabel": "Legal Practices & Attorneys",
+      "title": "Website Design for Law Firms | Emad Khan",
+      "heading": "Websites for Law Firms",
+      "metaDescription": "Authoritative website design for law firms and solo attorneys with clear practice areas, consultation booking, attorney bios, and confidential intake forms from $200.",
+      "question": "Can we organize separate pages or sections for each practice area?",
+      "answer": "I design and develop composed, editorial websites for solo attorneys and boutique law firms—presenting your practice areas clearly, highlighting attorney credentials, and making consultation booking straightforward for prospective clients.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Practice Areas",
+        "Consultation Booking",
+        "Attorney Profiles",
+        "Client Intake Screening",
+        "Legal Guides & Process Notes",
+        "Office Locations & Direct Reach"
+      ],
+      "faqs": [
+        {
+          "question": "Can we organize separate pages or sections for each practice area?",
+          "answer": "Yes. Whether your firm focuses on corporate law, family law, immigration, litigation, or estate planning, each practice area gets a clear, well-structured overview so prospective clients immediately see how you can help."
+        },
+        {
+          "question": "How does consultation booking work without overwhelming our legal team?",
+          "answer": "The consultation form collects the legal matter category, preferred consultation format, and a brief summary alongside a clear disclaimer notice, allowing your office to screen inquiries before scheduling."
+        },
+        {
+          "question": "Can you include legal disclaimers and bar admission details cleanly?",
+          "answer": "Yes. Attorney profiles highlight education, jurisdictions, and bar memberships, while standard informational disclaimers sit cleanly in the footer and intake form without cluttering the page."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-nonprofits-and-charities",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-nonprofits-and-charities",
+      "category": "Websites for",
+      "microLabel": "Nonprofit & Community Websites",
+      "title": "Website Design for Nonprofits and Charities | Emad Khan",
+      "heading": "Websites for Nonprofits and Charities",
+      "metaDescription": "Custom website design for nonprofits and charities with clear mission storytelling, donation pathways, volunteer signup forms, and program pages. From $200.",
+      "question": "Can we connect our existing donation platform like Donorbox, PayPal, or bank transfer details?",
+      "answer": "I design and develop heartfelt, transparent websites for nonprofits, charities, and community initiatives that communicate your mission clearly, showcase active programs, and make donating or signing up to volunteer simple on any device.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Active Programs & Initiatives",
+        "Prominent Donation Pathways",
+        "Volunteer & Partner Forms",
+        "Transparency & Reports Hub",
+        "Campaigns & Community Events",
+        "Accessible, Lightweight Performance"
+      ],
+      "faqs": [
+        {
+          "question": "Can we connect our existing donation platform like Donorbox, PayPal, or bank transfer details?",
+          "answer": "Yes. Every Donate button can route cleanly to your verified donation processor or display clear bank and campaign contribution instructions."
+        },
+        {
+          "question": "Can we publish downloadable annual reports and registration details for transparency?",
+          "answer": "Yes. We include a clean Transparency or Governance section where donors and grantmakers can review documents and leadership info."
+        },
+        {
+          "question": "Can our team easily update seasonal fundraising campaigns later?",
+          "answer": "Yes. Campaign spotlight cards and volunteer sections are cleanly structured so swapping seasonal drives is quick and straightforward."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-pet-grooming-businesses",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-pet-grooming-businesses",
+      "category": "Websites for",
+      "microLabel": "Pet Grooming & Salon Websites",
+      "title": "Website Design for Pet Grooming Businesses | Emad Khan",
+      "heading": "Websites for Pet Grooming Businesses",
+      "metaDescription": "Custom website design for pet grooming businesses with grooming packages, breed pricing guides, online booking requests, and before-and-after pet galleries. From $200.",
+      "question": "Can the booking form ask for pet breed, coat condition, and vaccination status?",
+      "answer": "I design and develop friendly, trustworthy websites for pet grooming businesses that clearly explain bath and haircut packages, share hygiene standards, and let pet parents book appointments in seconds.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Grooming Package Tables",
+        "Pet Intake & Booking Form",
+        "Mobile Grooming Service Map",
+        "Clean Pet Transformation Gallery",
+        "Safety & Vaccination Policies",
+        "Meet the Groomers"
+      ],
+      "faqs": [
+        {
+          "question": "Can the booking form ask for pet breed, coat condition, and vaccination status?",
+          "answer": "Yes. We customize the appointment request fields so you receive breed, size, preferred service, and special handling notes before confirming."
+        },
+        {
+          "question": "Can you link the website to my existing pet grooming booking software?",
+          "answer": "Yes. If you already use a third-party grooming scheduler, I can connect your Book Now buttons directly to it or embed a clean booking request flow."
+        },
+        {
+          "question": "Does this work for mobile pet grooming vans as well as physical salons?",
+          "answer": "Yes. Mobile groomers get dedicated service-area sections, neighborhood coverage notes, and clear parking or driveway instructions."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-pharmacies",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-pharmacies",
+      "category": "Websites for",
+      "microLabel": "Independent Pharmacy Websites",
+      "title": "Website Design for Pharmacies | Emad Khan",
+      "heading": "Websites for Pharmacies",
+      "metaDescription": "Custom website design for pharmacies with prescription refill requests, clinical services, delivery hours, and pharmacist contact. Starting from $200.",
+      "question": "Can we link our existing secure prescription refill portal or pharmacy app?",
+      "answer": "I design and develop calm, accessible websites for independent pharmacies and apothecaries that make prescription refill requests simple, explain clinical services like vaccinations and compounding, and give local families clear pharmacy hours and pharmacist access.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Refill & Transfer Request Forms",
+        "Clinical Services Directory",
+        "Local Delivery & Curbside Info",
+        "Meet Your Pharmacists",
+        "Accessible High-Contrast Reading",
+        "Hours, Insurance & Emergency Notes"
+      ],
+      "faqs": [
+        {
+          "question": "Can we link our existing secure prescription refill portal or pharmacy app?",
+          "answer": "Yes. Refill and Transfer buttons can connect directly to your established pharmacy portal, or use a simple non-sensitive callback request form."
+        },
+        {
+          "question": "Will the website be easy for senior patients to read on phones and tablets?",
+          "answer": "Yes. High color contrast, clean typography, uncluttered menus, and large buttons are built in from the start."
+        },
+        {
+          "question": "Can we highlight specialty services like compounding, blister packs, or free local delivery?",
+          "answer": "Yes. Each specialty service gets clear placement so local patients searching for those exact offerings find your pharmacy first."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-photographers",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-photographers",
+      "category": "Websites for",
+      "microLabel": "Photography Studios & Visual Artists",
+      "title": "Website Design for Photographers | Emad Khan",
+      "heading": "Websites for Photographers",
+      "metaDescription": "Editorial website design for photographers featuring fast-loading portfolio galleries, clear photography packages, and shoot booking inquiries starting from $200.",
+      "question": "How do you keep high-resolution photo galleries fast on mobile?",
+      "answer": "I design and develop quiet, gallery-first photography websites that let your images breathe, present your shoot packages clearly, and guide couples, families, and commercial clients straight into booking their date.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Curated Galleries",
+        "Photography Packages",
+        "Genre Collections",
+        "Fast Image Optimization",
+        "Date & Shoot Inquiry Form",
+        "About & Client Experience"
+      ],
+      "faqs": [
+        {
+          "question": "How do you keep high-resolution photo galleries fast on mobile?",
+          "answer": "Images are served in modern web formats with responsive sizing and lazy loading so every portrait, wedding, or commercial shot stays sharp without forcing visitors to wait on heavy downloads."
+        },
+        {
+          "question": "Can I separate galleries by photography genre such as weddings, portraits, and brand shoots?",
+          "answer": "Yes. Your portfolio can be organized into clean category collections so a couple searching for wedding photography or a brand looking for product shots sees relevant work right away."
+        },
+        {
+          "question": "What details can the shoot inquiry form collect from clients?",
+          "answer": "The booking inquiry form captures shoot type, event date, location, preferred package, and creative notes so you can respond immediately with availability and accurate quotes."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-plumbers-and-hvac-companies",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-plumbers-and-hvac-companies",
+      "category": "Websites for",
+      "microLabel": "Home Services & Skilled Trades",
+      "title": "Website Design for Plumbers and HVAC Companies | Emad Khan",
+      "heading": "Websites for Plumbers and HVAC Companies",
+      "metaDescription": "Dependable website design for plumbers and HVAC companies with one-tap emergency call buttons, fast quote requests, and clear local service areas from $200.",
+      "question": "How prominent is the emergency call button on mobile phones?",
+      "answer": "I design and develop fast, dependable websites for plumbing contractors and heating & cooling teams—putting a one-tap emergency call button front and center, simplifying quote requests, and spelling out your exact service areas clearly.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Emergency Call Button",
+        "Quote Requests",
+        "Service Areas Directory",
+        "Plumbing & HVAC Services Breakdown",
+        "Seasonal Tune-Up Highlights",
+        "Licensing & Upfront Process Info"
+      ],
+      "faqs": [
+        {
+          "question": "How prominent is the emergency call button on mobile phones?",
+          "answer": "Homeowners facing a burst pipe or failed air conditioning need help immediately. We place a high-contrast, one-tap emergency call button in the top section so visitors can dial your dispatch line in a single thumb tap."
+        },
+        {
+          "question": "Can we list every neighborhood and zip code we serve?",
+          "answer": "Yes. A dedicated service areas section clearly maps out the cities, suburbs, and neighborhoods your technicians cover—helping both homeowners and local search engines confirm your coverage immediately."
+        },
+        {
+          "question": "What information does the quote request form capture for non-emergency jobs?",
+          "answer": "For installations, seasonal tune-ups, or planned repairs, the quote form asks for service type (plumbing, heating, or cooling), property address or neighborhood, urgency, and issue notes so your team can follow up prepared."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-real-estate-agents",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-real-estate-agents",
+      "category": "Websites for",
+      "microLabel": "Real Estate & Property Agencies",
+      "title": "Website Design for Real Estate Agents | Emad Khan",
+      "heading": "Websites for Real Estate Agents",
+      "metaDescription": "Fast website design for real estate agents and agencies with structured property listings, property search filters, neighborhood guides, and viewing requests from $200.",
+      "question": "Can buyers filter properties by price, bedrooms, and neighborhood?",
+      "answer": "I design and develop clean, high-trust real estate websites that showcase your active property listings, let buyers search by neighborhood and budget, and turn casual browsers into direct viewing inquiries.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Property Listings",
+        "Property Search & Filters",
+        "Schedule a Viewing Forms",
+        "Neighborhood Guides",
+        "Seller Consultation Section",
+        "Agent Bio & Direct Contact"
+      ],
+      "faqs": [
+        {
+          "question": "Can buyers filter properties by price, bedrooms, and neighborhood?",
+          "answer": "Yes. Property search controls can filter listings by neighborhood, property type, bedroom count, buy or rent status, and budget range so serious buyers narrow down options quickly."
+        },
+        {
+          "question": "How do I add new homes or mark properties as sold?",
+          "answer": "Depending on your workflow, listings can be managed through a clean data structure or connected to a custom admin dashboard so your team can publish new homes, update pricing, and update availability without editing raw code."
+        },
+        {
+          "question": "Does the website support both home buyers and property sellers?",
+          "answer": "Yes. Alongside property listings and viewing requests for buyers, we can include a dedicated seller inquiry section for homeowners requesting a listing consultation or market appraisal."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-restaurants",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-restaurants",
+      "category": "Websites for",
+      "microLabel": "Dining & Hospitality",
+      "title": "Website Design for Restaurants | Emad Khan",
+      "heading": "Websites for Restaurants",
+      "metaDescription": "Appetizing, mobile-first website design for restaurants with readable digital menus, table reservations, hours, and private dining inquiries starting from $200.",
+      "question": "Why is an HTML restaurant menu better than a downloadable PDF?",
+      "answer": "I design and develop warm, mobile-first restaurant websites where diners can browse your full menu in seconds, check tonight’s hours, and reserve a table without downloading a clunky PDF or hunting through social feeds.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Mobile-Friendly Menu",
+        "Table Reservations",
+        "Dish & Dining Room Gallery",
+        "Private Dining & Catering",
+        "Hours, Parking & Map Access",
+        "Chef Story & Seasonal Specials"
+      ],
+      "faqs": [
+        {
+          "question": "Why is an HTML restaurant menu better than a downloadable PDF?",
+          "answer": "A web-native menu loads immediately on mobile data, adapts cleanly to any screen size without pinching or zooming, lets guests scan dietary labels easily, and helps search engines index your dishes."
+        },
+        {
+          "question": "Can guests reserve a table directly from the restaurant website?",
+          "answer": "Yes. Your site can include a clean table reservation request form capturing party size, date, time, and seating preferences, or link directly to your existing booking platform."
+        },
+        {
+          "question": "Can we update seasonal dishes, prices, or holiday hours later?",
+          "answer": "Yes. Menus and operating hours are structured cleanly so updates to seasonal specials, pricing, or holiday schedules are quick and straightforward."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-salons-and-spas",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-salons-and-spas",
+      "category": "Websites for",
+      "microLabel": "Beauty, Hair & Wellness",
+      "title": "Website Design for Salons and Spas | Emad Khan",
+      "heading": "Websites for Salons and Spas",
+      "metaDescription": "Calm, elegant website design for salons and spas with organized treatment services, online booking, lookbook galleries, and stylist profiles starting from $200.",
+      "question": "Can clients see treatment durations and starting prices before booking?",
+      "answer": "I design and develop serene, editorial websites for hair salons, skin studios, and day spas—presenting your services menu with clear pricing, showcasing your visual work in a clean gallery, and making appointment booking effortless on mobile.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Services & Treatment Menu",
+        "Online Booking",
+        "Lookbook Gallery",
+        "Stylist & Therapist Profiles",
+        "Packages & Gift Vouchers",
+        "Studio Policies & Directions"
+      ],
+      "faqs": [
+        {
+          "question": "Can clients see treatment durations and starting prices before booking?",
+          "answer": "Yes. Your service menu can group haircuts, coloring, facials, massages, and bridal packages with clear durations, starting prices, and brief descriptions so clients book the exact slot they need."
+        },
+        {
+          "question": "Can the salon website link to our existing booking calendar?",
+          "answer": "Yes. We can connect directly to your current salon booking platform or build a dedicated appointment request form where clients pick their service, preferred stylist, and time window."
+        },
+        {
+          "question": "Will our hair and spa gallery still load quickly on mobile?",
+          "answer": "Yes. Gallery images are sized cleanly and laid out in responsive grids so lookbook photos, studio interiors, and treatment spaces look crisp without slowing down mobile browsing."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-schools-and-academies",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-schools-and-academies",
+      "category": "Websites for",
+      "microLabel": "Education & Academy Websites",
+      "title": "Website Design for Schools and Academies | Emad Khan",
+      "heading": "Websites for Schools and Academies",
+      "metaDescription": "Custom website design for schools and academies with course directories, admissions inquiry forms, faculty profiles, and academic calendars. From $200.",
+      "question": "Can we organize multiple programs such as early years, primary, or short tech courses?",
+      "answer": "I design and develop clear, well-organized websites for schools and academies that help parents and students explore programs, check admissions deadlines, meet faculty, and submit enrollment inquiries effortlessly.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Programs & Curriculum Directory",
+        "Admissions & Campus Tour Form",
+        "Faculty & Leadership Profiles",
+        "Academic Calendar & Notices",
+        "Campus Life & Facilities Gallery",
+        "Fee & Scholarship Overview"
+      ],
+      "faqs": [
+        {
+          "question": "Can we organize multiple programs such as early years, primary, or short tech courses?",
+          "answer": "Yes. Course and grade directories are grouped cleanly by track or age group with dedicated overview sections for each."
+        },
+        {
+          "question": "Can prospective parents request a prospectus or book a campus tour online?",
+          "answer": "Yes. We include a dedicated admissions inquiry form and optional downloadable syllabus or prospectus links."
+        },
+        {
+          "question": "Is the website easy for parents to read on budget smartphones?",
+          "answer": "Yes. Every page is lightweight, responsive, and designed with clear contrast and legible font sizes across all screen widths."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-startups",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-startups",
+      "category": "Websites for",
+      "microLabel": "Startup Marketing & Launch Websites",
+      "title": "Website Design for Startups | Emad Khan",
+      "heading": "Websites for Startups",
+      "metaDescription": "Custom website design for startups with crisp product storytelling, waitlist or demo capture, pricing tables, and fast launch timelines. Starting from $200.",
+      "question": "Can you work from rough founder notes if we don't have a Figma design yet?",
+      "answer": "I design and develop sharp, credible websites for startups that explain your product in plain English, showcase real interface flows, and convert visitors, early adopters, and investors into demo calls or signups.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Value-First Hero Section",
+        "Feature & Workflow Breakdown",
+        "Transparent Pricing Matrix",
+        "Waitlist & Demo Capture",
+        "Changelog & Roadmap Section",
+        "Launch-Ready Speed & SEO"
+      ],
+      "faqs": [
+        {
+          "question": "Can you work from rough founder notes if we don't have a Figma design yet?",
+          "answer": "Yes. I can take your product brief, screenshots, or pitch deck and handle both the visual layout and frontend development directly."
+        },
+        {
+          "question": "Can you also build our React web app or dashboard after the marketing site?",
+          "answer": "Yes. Because I am a React and frontend developer, I can extend your site into full interactive web apps and dashboards with consistent UI."
+        },
+        {
+          "question": "Will our team be able to edit copy and add pages easily later?",
+          "answer": "Yes. I write clean, readable, well-structured code with no bloated builders so any developer on your team can maintain or extend it effortlessly."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-travel-agencies",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-travel-agencies",
+      "category": "Websites for",
+      "microLabel": "Travel & Tour Operator Websites",
+      "title": "Website Design for Travel Agencies | Emad Khan",
+      "heading": "Websites for Travel Agencies",
+      "metaDescription": "Custom website design for travel agencies with destination packages, day-by-day itineraries, visa guidance, and custom trip inquiry forms. Starting from $200.",
+      "question": "Can we list both fixed-date group tours and custom private itineraries?",
+      "answer": "I design and develop inspiring, well-structured websites for travel agencies and tour operators that showcase destination packages, outline transparent day-by-day itineraries, and turn wanderlust into booked trip inquiries.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Destination & Package Cards",
+        "Day-by-Day Itinerary Layouts",
+        "Custom Trip Quote Form",
+        "Visa & Travel Essentials Guide",
+        "Group & Seasonal Departures",
+        "Direct Agent Contact Channels"
+      ],
+      "faqs": [
+        {
+          "question": "Can we list both fixed-date group tours and custom private itineraries?",
+          "answer": "Yes. Your site can display scheduled group departures alongside a tailored Custom Trip Request form for bespoke family or corporate travel."
+        },
+        {
+          "question": "Will large destination photo galleries load quickly on mobile?",
+          "answer": "Yes. Images are sized and optimized for responsive viewports so landscapes look crisp without bogging down cellular connections."
+        },
+        {
+          "question": "Can we update seasonal packages and departure dates easily?",
+          "answer": "Yes. Package cards follow a clean, consistent structure so swapping seasonal offers or adjusting starting fares is straightforward."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-wedding-photographers",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-wedding-photographers",
+      "category": "Websites for",
+      "microLabel": "Wedding Photography Websites",
+      "title": "Website Design for Wedding Photographers | Emad Khan",
+      "heading": "Websites for Wedding Photographers",
+      "metaDescription": "Custom website design for wedding photographers with full-story galleries, wedding collections, date availability checks, and fast mobile portfolios. From $200.",
+      "question": "Will my wedding photos stay sharp without ugly compression artifacts?",
+      "answer": "I design and develop romantic, distraction-free websites for wedding photographers that let full wedding stories shine, communicate your candid or editorial style clearly, and make checking wedding date availability effortless.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Full Wedding Story Galleries",
+        "Collections & Investment Guide",
+        "Date Availability Inquiry Form",
+        "Approach & Photographer Bio",
+        "Destination & Multi-Day Info",
+        "Crisp Responsive Image Delivery"
+      ],
+      "faqs": [
+        {
+          "question": "Will my wedding photos stay sharp without ugly compression artifacts?",
+          "answer": "Yes. Images are prepared carefully for web display with clean responsive framing so details, dresses, and natural tones look refined while loading quickly."
+        },
+        {
+          "question": "Can couples check if their wedding date is open directly from the site?",
+          "answer": "Yes. Your tailored inquiry form captures the wedding date, venue, and coverage needs so you can reply immediately with availability and your full guide."
+        },
+        {
+          "question": "Can the site support multi-day weddings or paired photo and video collections?",
+          "answer": "Yes. Collection cards can clearly present single-day, elopement, multi-day cultural weddings, or combined photo-and-film options."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    },
+    {
+      "slug": "websites-for-yoga-studios",
+      "url": "https://emad-portfolio-omega.vercel.app/websites-for-yoga-studios",
+      "category": "Websites for",
+      "microLabel": "Yoga & Mindfulness Studio Websites",
+      "title": "Website Design for Yoga Studios | Emad Khan",
+      "heading": "Websites for Yoga Studios",
+      "metaDescription": "Custom website design for yoga studios with weekly class schedules, class style guides, intro passes, teacher bios, and trial booking. Starting from $200.",
+      "question": "Can you connect our existing class booking tool like Mindbody, Momence, or Arketa?",
+      "answer": "I design and develop serene, easy-to-navigate websites for yoga studios and independent teachers that explain class styles clearly for beginners, present weekly timetables cleanly on mobile, and turn visitors into intro-pass bookings.",
+      "priceText": "Business Website from $200",
+      "features": [
+        "Mobile-First Class Schedule",
+        "Class Styles & Levels Guide",
+        "Memberships & Intro Passes",
+        "Meet the Teachers",
+        "Workshops, Retreats & Teacher Training",
+        "New Student First-Visit Guide"
+      ],
+      "faqs": [
+        {
+          "question": "Can you connect our existing class booking tool like Mindbody, Momence, or Arketa?",
+          "answer": "Yes. We can link or embed your booking schedule cleanly so students reserve mats directly while enjoying a fast, welcoming main website."
+        },
+        {
+          "question": "Can we feature special weekend workshops and retreats alongside regular classes?",
+          "answer": "Yes. A dedicated workshops and events section lets you spotlight seasonal sessions, guest teachers, and retreats without cluttering daily timetables."
+        },
+        {
+          "question": "Will beginners immediately understand which classes are right for them?",
+          "answer": "Yes. Clear style descriptions, intensity notes, and a First Visit guide remove guesswork and encourage nervous beginners to book."
+        }
+      ],
+      "source": "static",
+      "status": "published"
+    }
+  ]
+}
